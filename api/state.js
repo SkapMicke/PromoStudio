@@ -1,0 +1,2 @@
+import {requireAuth,load,save,hydrate,info,cleanState,err} from "../lib/server.js";
+export default async function handler(req,res){if(!requireAuth(req,res))return;res.setHeader("Cache-Control","no-store");try{let r=await load();if(req.method==="POST"){if(req.body.revision!==r.updated_at)throw Error("Databasen ändrades samtidigt. Anslut på nytt.");r=await save(cleanState(req.body.state),r.updated_at)}else if(req.method!=="GET")return res.status(405).end();res.json({state:await hydrate(r.state),info:info(),revision:r.updated_at})}catch(e){err(res,e)}}

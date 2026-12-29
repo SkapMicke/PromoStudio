@@ -1,0 +1,118 @@
+{
+  "band": "Martinoz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 26,
+  "website": "https://martinoz.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=61583641977587",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.sv.se/avdelningar/sv-kalmar-lan/martinoz",
+      "source_url": "https://www.sv.se/avdelningar/sv-kalmar-lan/martinoz"
+    }
+  ],
+  "checked_source_pages": [
+    "https://martinoz.se/",
+    "https://www.sv.se/avdelningar/sv-kalmar-lan/martinoz",
+    "https://martinoz.se/press.html"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/Logga.jpg",
+      "category": "Logotyper",
+      "bytes": 174206,
+      "dimensions": [
+        1950,
+        479
+      ],
+      "sha256": "a13e1bc0707000010873c71b61a70ac8b8820db0f64e9e953d9adc0fd353bc1e",
+      "source_page": "https://martinoz.se/press.html",
+      "download_url": "https://martinoz.se/press/Logga.jpeg",
+      "original_name": "Logga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Martinoz_1.jpg",
+      "category": "Pressbilder",
+      "bytes": 1334892,
+      "dimensions": [
+        2649,
+        4489
+      ],
+      "sha256": "1f5cf8bc380bdac0563083688d5e1bbc17ecff555f8746af995c9b62f970a86d",
+      "source_page": "https://martinoz.se/press.html",
+      "download_url": "https://martinoz.se/press/Martinoz_1.jpg",
+      "original_name": "Martinoz_1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Martinoz_2.jpg",
+      "category": "Pressbilder",
+      "bytes": 1742266,
+      "dimensions": [
+        2833,
+        5105
+      ],
+      "sha256": "991161ec5bf02032ae5416e85088b2f7a42ac0df4fd77fa17b375e0569d1eb9a",
+      "source_page": "https://martinoz.se/press.html",
+      "download_url": "https://martinoz.se/press/Martinoz_2.jpg",
+      "original_name": "Martinoz_2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Martino.jpg",
+      "category": "Pressbilder",
+      "bytes": 712568,
+      "dimensions": [
+        1795,
+        4212
+      ],
+      "sha256": "36a5562cc75d95aeb232643cb99b4092bdb2299433efa895639767a2b815d7a5",
+      "source_page": "https://martinoz.se/press.html",
+      "download_url": "https://martinoz.se/press/Martino.jpg",
+      "original_name": "Martino.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Henrik.jpg",
+      "category": "Pressbilder",
+      "bytes": 958395,
+      "dimensions": [
+        2073,
+        4595
+      ],
+      "sha256": "a373745e31c9f362ccf7b3b64075c456f99e5ec2e943c8b96cf632d19a88fd9d",
+      "source_page": "https://martinoz.se/press.html",
+      "download_url": "https://martinoz.se/press/Henrik.jpg",
+      "original_name": "Henrik.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/66780--f12x0y0041949w1h0537889-Martinoz pressbild.jpg",
+      "category": "Pressbilder",
+      "bytes": 158131,
+      "dimensions": [
+        1000,
+        750
+      ],
+      "sha256": "2cc5c7666bd0bd06cca6e1f59f892c71d79a84582dfc026a296d7670fa4db90f",
+      "source_page": "https://www.sv.se/avdelningar/sv-kalmar-lan/martinoz",
+      "download_url": "https://www.sv.se/storage/7AB52D04E0850DCE20C3177DDD44EE162D564C25EC2F1F2CFBD142602249B972/86cbd82a95e546d987c9f04a70d2ac91/1000-750-1-jpeg.Jpeg/media/bcbb684ed47148c48269f03c266f0a0c/66780--f12x0y0041949w1h0537889-Martinoz%20pressbild.jpeg",
+      "original_name": "66780--f12x0y0041949w1h0537889-Martinoz pressbild.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

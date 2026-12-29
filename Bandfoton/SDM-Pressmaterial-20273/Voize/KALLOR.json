@@ -1,0 +1,66 @@
+{
+  "band": "Voize",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 15,
+  "website": "https://voize.se/",
+  "facebook": "https://www.facebook.com/dansbandetvoize/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://voize.se/",
+    "https://voize.se/press-arr-21881040",
+    "https://voize.se/bandet-21493879",
+    "https://voize.se/kontakt-21477244",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/VOIZELOGGA.jpg",
+      "category": "Logotyper",
+      "bytes": 211445,
+      "dimensions": [
+        2817,
+        1162
+      ],
+      "sha256": "862bc8040e3636c3ffcb7cc1b3272b4cc6485909ccf33440cf7049e1f5f65d8e",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/VOIZELOGGA.jpg",
+      "original_name": "VOIZELOGGA.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/3a170e43-4871-48d9-b194-6f0f2f864d66.jpg",
+      "category": "Pressbilder",
+      "bytes": 6104921,
+      "dimensions": [
+        3543,
+        2362
+      ],
+      "sha256": "5ab3553e24902648582c30469c6189f9c19f3f8f75ec786fe375aeaf4ddc2dd9",
+      "source_page": "https://voize.se/press-arr-21881040",
+      "download_url": "https://files.builder.misssite.com/3a/17/3a170e43-4871-48d9-b194-6f0f2f864d66.jpg",
+      "original_name": "3a170e43-4871-48d9-b194-6f0f2f864d66.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/7d8bb286-9d80-435f-9233-d4dc39bfb3bc.jpg",
+      "category": "Pressbilder",
+      "bytes": 2254073,
+      "dimensions": [
+        2304,
+        1140
+      ],
+      "sha256": "959a158b98e3c108eaef9409ce928e7acaf8d55c63690d17b26504ca4de074c1",
+      "source_page": "https://voize.se/press-arr-21881040",
+      "download_url": "https://files.builder.misssite.com/7d/8b/7d8bb286-9d80-435f-9233-d4dc39bfb3bc.jpg",
+      "original_name": "7d8bb286-9d80-435f-9233-d4dc39bfb3bc.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

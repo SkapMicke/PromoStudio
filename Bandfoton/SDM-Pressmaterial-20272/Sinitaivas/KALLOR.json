@@ -1,0 +1,65 @@
+{
+  "band": "Sinitaivas",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://sinitaivas.com/",
+  "facebook": "https://www.facebook.com/sinitaivasorkesteri",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://sinitaivas.com/",
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/sinitaivas/",
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/sinitaivas/",
+    "https://sinitaivas.com/media/"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Sinitaivas-©Mika-Toivanen-2024-1-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 245457,
+      "dimensions": [
+        2560,
+        1919
+      ],
+      "sha256": "dd04693d9f7a447dd2f473f4ead349eced9c0beb5f87839d4158d6faf7ad70cd",
+      "source_page": "https://sinitaivas.com/media/",
+      "download_url": "https://sinitaivas.com/site-assets/uploads/2024/06/Sinitaivas-%C2%A9Mika-Toivanen-2024-1-scaled.jpg",
+      "original_name": "Sinitaivas-©Mika-Toivanen-2024-1-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Sinitaivas-©Mika-Toivanen-2024-2-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 447661,
+      "dimensions": [
+        2560,
+        1757
+      ],
+      "sha256": "ee80e037ac14363d3e51b6b57e968455c151229460017caddc677558284943e9",
+      "source_page": "https://sinitaivas.com/media/",
+      "download_url": "https://sinitaivas.com/site-assets/uploads/2024/06/Sinitaivas-%C2%A9Mika-Toivanen-2024-2-scaled.jpg",
+      "original_name": "Sinitaivas-©Mika-Toivanen-2024-2-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/SinitaivaatMASTERsLowReso-11.jpg",
+      "category": "Pressbilder",
+      "bytes": 3571324,
+      "dimensions": [
+        2500,
+        1874
+      ],
+      "sha256": "122c2bce9c8cae47870bde438e52dee5744ac0a7f4a6910e10d23d27ae3b4b7b",
+      "source_page": "https://sinitaivas.com/media/",
+      "download_url": "https://sinitaivas.com/site-assets/uploads/2021/07/SinitaivaatMASTERsLowReso-11.jpg",
+      "original_name": "SinitaivaatMASTERsLowReso-11.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

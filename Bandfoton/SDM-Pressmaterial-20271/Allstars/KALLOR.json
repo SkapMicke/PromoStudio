@@ -1,0 +1,154 @@
+{
+  "band": "Allstars",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 34,
+  "website": "https://allstarsband.se/",
+  "facebook": "https://www.facebook.com/allstarsdansband",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://allstarsband.se/",
+    "https://www.dropbox.com/sh/h4lecvkoxpt802m/AABKboqKYmQ9ra04gEGCUGZga?dl=0",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/allstars_liggande_sv.jpg",
+      "category": "Pressbilder",
+      "bytes": 2631435,
+      "dimensions": [
+        3508,
+        2480
+      ],
+      "sha256": "c9dbccfd7c31fd8c3d293b523f714ec82abb0eb7e6b1c123f238728f2b4234ae",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_liggande_sv.jpg",
+      "original_name": "allstars_liggande_sv.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_vit_300.jpg",
+      "category": "Logotyper",
+      "bytes": 1933238,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "bd752e0716090dda83b78d8c4d8a0e1126301f30218d793bc33c8993a815cfe5",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_vit_300.jpg",
+      "original_name": "allstars_logo_vit_300.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_vit.ai",
+      "category": "Logotyper",
+      "bytes": 1171329,
+      "dimensions": null,
+      "sha256": "317f7de4be396c06912a7cfe229d90f26ca0bef19db0c99d6bd79ae9f3ea2c55",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_vit.ai",
+      "original_name": "allstars_logo_vit.ai",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_vit_300.png",
+      "category": "Logotyper",
+      "bytes": 385356,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "cd8e7de8b0bfc5fb5947db8d1af06291ea2b2963a424c4ce5e1b2885d804e04e",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_vit_300.png",
+      "original_name": "allstars_logo_vit_300.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_gra_300.jpg",
+      "category": "Logotyper",
+      "bytes": 2139820,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "ede39bbb7ac838b5fd55b35d60c20ff5d0b816d81248862b6c8f2d86bbce30c5",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_gra_300.jpg",
+      "original_name": "allstars_logo_gra_300.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_gra_300.png",
+      "category": "Logotyper",
+      "bytes": 401568,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "92f97922dd2d58b88650607441d297ee52ec314c66e1dead219ef42a90bbd0b8",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_gra_300.png",
+      "original_name": "allstars_logo_gra_300.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_outline_300.jpg",
+      "category": "Logotyper",
+      "bytes": 2594859,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "a6659a3e8e876ea3bead1ff452ad6992119e27c3349207b3b646e445d3f3329f",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_outline_300.jpg",
+      "original_name": "allstars_logo_outline_300.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_outline_300.png",
+      "category": "Logotyper",
+      "bytes": 638071,
+      "dimensions": [
+        8268,
+        3368
+      ],
+      "sha256": "03efbeab14d00aa72c3ea2111991ed58e40cfd69cfc51d987be2d837a676ca3a",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_outline_300.png",
+      "original_name": "allstars_logo_outline_300.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/allstars_logo_vit_svart_outline.ai",
+      "category": "Logotyper",
+      "bytes": 1191142,
+      "dimensions": null,
+      "sha256": "cfb02d90c097eaee7ada2bb19905f6fd18537f539594c4fa0c3881b647d29443",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/allstars_logo_vit_svart_outline.ai",
+      "original_name": "allstars_logo_vit_svart_outline.ai",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

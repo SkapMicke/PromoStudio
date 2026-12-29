@@ -1,0 +1,386 @@
+{
+  "band": "Streaplers",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 56,
+  "website": "https://streaplers.se/",
+  "facebook": "https://www.facebook.com/streaplers/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://streaplers.se/streaplers/press/",
+    "https://streaplers.se/",
+    "https://streaplers.se/kontakt/",
+    "https://streaplers.se/stort-grattis-maxi-pa-din-dag/",
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/Streaplers_logo_PNG.png",
+      "category": "Logotyper",
+      "bytes": 433503,
+      "dimensions": [
+        2500,
+        909
+      ],
+      "sha256": "9796de52b7489daa6782de5db15718dd3ee0260a2391807f65cc6a55dd48c428",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Streaplers_logo_PNG.png?etag=%2240475f-65fc4a31%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,909&quality=85",
+      "original_name": "Streaplers_logo_PNG.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Logo_Streaplers.png",
+      "category": "Logotyper",
+      "bytes": 425069,
+      "dimensions": [
+        2500,
+        813
+      ],
+      "sha256": "e14b346852516ad1f7cbc77212a26ea37a87a2bf91e21d1e9f79821a3c6f3a36",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Logo_Streaplers.png?etag=%2231aa30-65fc4a67%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,813&quality=85",
+      "original_name": "Logo_Streaplers.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/logga-högöpplöst.png",
+      "category": "Logotyper",
+      "bytes": 345178,
+      "dimensions": [
+        1772,
+        940
+      ],
+      "sha256": "e2cc297c7e6c7cdd0d63db421ee2ac1dc17a129c8cff4867dcb20b3ae8cb87ba",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/logga-ho%CC%88go%CC%88pplo%CC%88st.png?etag=%221448ac-65fc4a69%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "logga-högöpplöst.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/Streaplers no logo.png",
+      "category": "Pressbilder",
+      "bytes": 1208416,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "f343f55346821b0d2d1b3692b2ab2adbd47af199b1b66869de05972d832d4303",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Streaplers%20no%20logo.png?etag=%2241c86f-68d2728b%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Streaplers no logo.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Streaplers logo.png",
+      "category": "Logotyper",
+      "bytes": 1149758,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "98bd43b4bfbc958c5ec7b39b05ede77fa8359bb2940afb210846f77a94fc3070",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/streaplers",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Streaplers%20logo.png?etag=%2242355b-68d27294%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Streaplers logo.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Logo_Streaplers_4b388961.png",
+      "category": "Logotyper",
+      "bytes": 3254832,
+      "dimensions": [
+        3549,
+        1154
+      ],
+      "sha256": "4b38896163a216428ed7aa10118a7c0b1e466e94de73059f3ed25ca671e3c240",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/03/Logo_Streaplers.png",
+      "original_name": "Logo_Streaplers.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logga-högöpplöst_ecd166e0.png",
+      "category": "Logotyper",
+      "bytes": 1329324,
+      "dimensions": [
+        1772,
+        940
+      ],
+      "sha256": "ecd166e07cce1e63d5d1123d891b9d8f51fbcd73f408e69cfc6996a54e7e3630",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2023/09/logga-högöpplöst.png",
+      "original_name": "logga-högöpplöst.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Ny_Logo_Streaplers_2020_2.png",
+      "category": "Logotyper",
+      "bytes": 2290437,
+      "dimensions": [
+        2970,
+        1080
+      ],
+      "sha256": "278337ce9811f963153ca57da5d3a8b7088293f29dfb269c188879274395fd90",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2020/04/Ny_Logo_Streaplers_2020_2.png",
+      "original_name": "Ny_Logo_Streaplers_2020_2.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/DSC_1322-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 1523239,
+      "dimensions": [
+        2560,
+        1852
+      ],
+      "sha256": "c69aa5c0ece46b6586e0b9563875b03b87e8ec03da56a196522e03f2afef07a1",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2026/02/DSC_1322-scaled.jpg",
+      "original_name": "DSC_1322-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Streaplers-Max-Lindqvist.jpg",
+      "category": "Pressbilder",
+      "bytes": 352004,
+      "dimensions": [
+        624,
+        886
+      ],
+      "sha256": "fd6576bd00dfe4e59d8fab2a3cb7115e6075333fc721e7e746b93eb0d631520e",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2026/02/Streaplers-Max-Lindqvist.jpg",
+      "original_name": "Streaplers-Max-Lindqvist.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Streaplers-Max-Lindqvist-BW.jpg",
+      "category": "Pressbilder",
+      "bytes": 171239,
+      "dimensions": [
+        624,
+        886
+      ],
+      "sha256": "d8db52bf74361cfa48261658b854680e8e1a5bd9a095ad9cbf456235c39604fd",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2026/02/Streaplers-Max-Lindqvist-BW.jpg",
+      "original_name": "Streaplers-Max-Lindqvist-BW.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.59-1.jpg",
+      "category": "Pressbilder",
+      "bytes": 74066,
+      "dimensions": [
+        427,
+        640
+      ],
+      "sha256": "a7d5ec6fb8bed87ee606d6405b7f0cf1102b1a39b51c608785784d4587e36334",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.59-1.jpg",
+      "original_name": "Image-2022-08-08-at-14.59-1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.59-4.jpg",
+      "category": "Pressbilder",
+      "bytes": 84301,
+      "dimensions": [
+        467,
+        640
+      ],
+      "sha256": "38db399e464d88de377c96bb5823d0bc9d6e94e8888215c6423a6370fad10eb5",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.59-4.jpg",
+      "original_name": "Image-2022-08-08-at-14.59-4.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.59.jpg",
+      "category": "Pressbilder",
+      "bytes": 73627,
+      "dimensions": [
+        467,
+        640
+      ],
+      "sha256": "5e4362e5452938ce30ad8c9fbbe9214f016575e6c31a96915d6eaa2b7e1fb8b2",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.59.jpg",
+      "original_name": "Image-2022-08-08-at-14.59.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.59-5.jpg",
+      "category": "Pressbilder",
+      "bytes": 63751,
+      "dimensions": [
+        489,
+        640
+      ],
+      "sha256": "14d28003f57190afeab20a1d538e78ef0ebf947d272479fddd7810207855d20a",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.59-5.jpg",
+      "original_name": "Image-2022-08-08-at-14.59-5.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.58.jpg",
+      "category": "Pressbilder",
+      "bytes": 51777,
+      "dimensions": [
+        489,
+        640
+      ],
+      "sha256": "537852714826257dcecbcc9343667a9b9a14c4b26f883164733b1c701ba6e803",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.58.jpg",
+      "original_name": "Image-2022-08-08-at-14.58.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Kjetil2-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 435096,
+      "dimensions": [
+        1709,
+        2560
+      ],
+      "sha256": "907da5d097089f017eb15c11759213251390e43b818e3d6b2482c8fc0d29f1e4",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2024/04/Kjetil2-scaled.jpg",
+      "original_name": "Kjetil2-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Kenny3-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 632529,
+      "dimensions": [
+        1887,
+        2560
+      ],
+      "sha256": "7a92cfa6dbc1b0d5e03959018bc7dcc23d93ff405c042479bc13b025b22bfef3",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2024/04/Kenny3-scaled.jpg",
+      "original_name": "Kenny3-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Per1-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 454511,
+      "dimensions": [
+        1810,
+        2560
+      ],
+      "sha256": "88b071c341c406af747cae1c1ab9c7b5e1d1e15c64c3bca3a630fad64dab4491",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2024/04/Per1-scaled.jpg",
+      "original_name": "Per1-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/stefan-scaled-e1736337338547.jpg",
+      "category": "Pressbilder",
+      "bytes": 144361,
+      "dimensions": [
+        947,
+        1312
+      ],
+      "sha256": "87d4cdabe815d342b76e4f598ffee965faadeb4779f87cc59bf0720ffac1e4c1",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2024/04/stefan-scaled-e1736337338547.jpg",
+      "original_name": "stefan-scaled-e1736337338547.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/DSC_7523.jpg",
+      "category": "Pressbilder",
+      "bytes": 13240251,
+      "dimensions": [
+        7756,
+        5103
+      ],
+      "sha256": "91f1ca75e102434c2a1a9c03d931763ccc4c9515f6a4c93d168b07fac50b9f82",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2026/02/DSC_7523.jpg",
+      "original_name": "DSC_7523.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/v0626-Streaplers-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 1412115,
+      "dimensions": [
+        2560,
+        1878
+      ],
+      "sha256": "400feb92679cd2dd073194094dfd40ee15bae6066012785c22c1b1e413bf3492",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2026/02/v0626-Streaplers-scaled.jpg",
+      "original_name": "v0626-Streaplers-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Image-2022-08-08-at-14.59-6.jpg",
+      "category": "Pressbilder",
+      "bytes": 85988,
+      "dimensions": [
+        427,
+        640
+      ],
+      "sha256": "510e9f6b88f949a7e6d27bfc95e33b0aee027548aa7f59c374ed00ab064bdac8",
+      "source_page": "https://streaplers.se/streaplers/press/",
+      "download_url": "https://streaplers.se/wp-content/uploads/2014/04/Image-2022-08-08-at-14.59-6.jpg",
+      "original_name": "Image-2022-08-08-at-14.59-6.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

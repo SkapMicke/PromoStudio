@@ -1,0 +1,81 @@
+{
+  "band": "Lasse Stefanz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 4,
+  "website": "http://www.lassestefanz.se/",
+  "facebook": "https://www.facebook.com/clublassestefanz/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.lassestefanz.se/",
+    "https://www.lassestefanz.se/kontakt",
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lasse-stefanz",
+    "https://nojesmetro.se/artist/Lasse-Stefanz"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/LS press 2026 -Till arrangör.png",
+      "category": "Pressbilder",
+      "bytes": 1039816,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "sha256": "83efc9a52a43b1aceede194b2ea0f45280b60dbe9e1225542701832642f2bf2b",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lasse-stefanz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/LS%20press%202026%20-Till%20arrango%CC%88r.png?etag=%2237a39c-6a521772%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "LS press 2026 -Till arrangör.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/LasseStefanz_Guld_logo_.png",
+      "category": "Logotyper",
+      "bytes": 410709,
+      "dimensions": [
+        2500,
+        887
+      ],
+      "sha256": "b791759f0d5d0b54b420662ab44a488a0b8a0b1f53c668f932fe423e0c7e2c33",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lasse-stefanz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/LasseStefanz_Guld_logo_.png?etag=%22288f6c-65c1364d%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,887&quality=85",
+      "original_name": "LasseStefanz_Guld_logo_.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/Pressbild LS Guldlogga.jpg",
+      "category": "Pressbilder",
+      "bytes": 3156980,
+      "dimensions": [
+        3661,
+        3661
+      ],
+      "sha256": "4e2182f8c2e90084b01b8ea147c54d173dba02da3233770ea372f069e4d3a09e",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lasse-stefanz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Pressbild%20LS%20Guldlogga.jpg?etag=%22b80059-66ba084e%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "Pressbild LS Guldlogga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/LS press 2026 utan logga.png",
+      "category": "Pressbilder",
+      "bytes": 2392648,
+      "dimensions": [
+        3000,
+        2000
+      ],
+      "sha256": "c9de08fc97586898a6cbe9f1f464fd3d48ed92171e5a5a3b8280071a20d4a032",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lasse-stefanz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/LS%20press%202026%20utan%20logga.png?etag=%226587b4-6a882055%22&sourceContentType=image%2Fpng&quality=85&progressive",
+      "original_name": "LS press 2026 utan logga.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

@@ -1,0 +1,46 @@
+{
+  "band": "Tomaz & Co",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 17,
+  "website": "http://www.tomaz.se/",
+  "facebook": "https://www.facebook.com/Tomaz-Co-828465087271872/?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.tomaz.se/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/thumbnail_Tomas_&_Co_WolframVectorV2HOG.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 159270,
+      "dimensions": [
+        924,
+        155
+      ],
+      "sha256": "491f1f49af9a080b2e9dc5238ccb4c1ff6af40f5b663a22ab86e1ea82a198d03",
+      "source_page": "http://www.tomaz.se/",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/tomaz.se/media/tomaz.se/onewebmedia/thumbnail_Tomas_&_Co_WolframVectorV2HOG.png?etag=W%2F%2233ea8-187e82b13f0%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=924%2B166&extract=0%2B0%2B924%2B155",
+      "original_name": "thumbnail_Tomas_&_Co_WolframVectorV2HOG.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/TomazoGunnar_v5___serialized3.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 484668,
+      "dimensions": [
+        496,
+        496
+      ],
+      "sha256": "384553cb0ef08769c3b175b89fad376234e23040b24dc0d3da2b272446981da3",
+      "source_page": "http://www.tomaz.se/",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/tomaz.se/media/tomaz.se/onewebmedia/TomazoGunnar_v5___serialized3.jpg?etag=W%2F%221e0496-1a0583afd00%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=496%2B496",
+      "original_name": "TomazoGunnar_v5___serialized3.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

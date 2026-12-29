@@ -1,0 +1,48 @@
+{
+  "band": "Lasse Trofasts",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://lassetrofast.se/lassetrofasts.html",
+  "facebook": null,
+  "profiles": [],
+  "checked_source_pages": [
+    "https://lassetrofast.se/lassetrofasts.html",
+    "https://lassetrofast.se/pressbilder.html",
+    "https://lassetrofast.se/kontakt.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/lasse_trofasts.png",
+      "category": "Pressbilder",
+      "bytes": 389005,
+      "dimensions": [
+        449,
+        349
+      ],
+      "sha256": "4657a3796ca9950e6e0dac0ac4031bb32d6f925dfe2f547cdecce01392ea5099",
+      "source_page": "https://lassetrofast.se/pressbilder.html",
+      "download_url": "https://lassetrofast.se/images/lasse_trofasts.png",
+      "original_name": "lasse_trofasts.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logga2.png",
+      "category": "Logotyper",
+      "bytes": 17753,
+      "dimensions": [
+        424,
+        93
+      ],
+      "sha256": "89b05e4df7b37c678dfa7b407e1a615c3b43edb51aeb40f1e448988af13c83d1",
+      "source_page": "https://lassetrofast.se/pressbilder.html",
+      "download_url": "https://lassetrofast.se/images/logga2.png",
+      "original_name": "logga2.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

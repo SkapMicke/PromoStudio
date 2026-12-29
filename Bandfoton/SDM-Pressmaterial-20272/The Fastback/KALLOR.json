@@ -1,0 +1,36 @@
+{
+  "band": "The Fastback",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "festivalens artistprofil",
+      "url": "https://eksjostadsfest.se/artist/the-fastback/",
+      "source_url": "https://eksjostadsfest.se/artist/the-fastback/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://eksjostadsfest.se/artist/the-fastback/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/fastback-web2.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 122515,
+      "dimensions": [
+        1200,
+        848
+      ],
+      "sha256": "09a1fd0ec8a2049905dd1ac57b2a0237b2288a366d15348ab9569aa881582ccb",
+      "source_page": "https://eksjostadsfest.se/artist/the-fastback/",
+      "download_url": "https://eksjostadsfest.se/wp-content/uploads/2023/06/fastback-web2.jpg",
+      "original_name": "fastback-web2.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

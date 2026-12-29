@@ -1,0 +1,69 @@
+{
+  "band": "Lasse Hoikka & Souvarit",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 4,
+  "website": "https://www.souvarit.info/",
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://gramofoni.fi/souvarit/",
+      "source_url": "https://gramofoni.fi/souvarit/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.souvarit.info/",
+    "https://gramofoni.fi/souvarit/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/lasse-hoikka-souvarit-kortti-4x5-1.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 257335,
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "sha256": "96ff4f6c774f6cf1a1661e129f0ff9b8f63db39c769cfc5163e756c0107d860e",
+      "source_page": "https://gramofoni.fi/souvarit/",
+      "download_url": "https://gramofoni.fi/wp-content/uploads/2026/10/lasse-hoikka-souvarit-kortti-4x5-1.jpg",
+      "original_name": "lasse-hoikka-souvarit-kortti-4x5-1.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/LH-Souvarit-A3-juliste.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1893078,
+      "dimensions": [
+        1500,
+        2121
+      ],
+      "sha256": "5ae93b3abf91e42da195299f8e0b5c6bcfc014d73f84b367a9529a3d33b2b3aa",
+      "source_page": "https://gramofoni.fi/souvarit/",
+      "download_url": "https://gramofoni.fi/wp-content/uploads/2026/10/LH-Souvarit-A3-juliste.jpg",
+      "original_name": "LH-Souvarit-A3-juliste.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/LHoikka_Souvarit_Digijulkka_2025-scaled.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 489561,
+      "dimensions": [
+        2560,
+        1707
+      ],
+      "sha256": "962970d8425598e84a87cc253d6c8238056976e8b091edeeb33ded3f3c840ad0",
+      "source_page": "https://gramofoni.fi/souvarit/",
+      "download_url": "https://gramofoni.fi/wp-content/uploads/2026/10/LHoikka_Souvarit_Digijulkka_2025-scaled.jpg",
+      "original_name": "LHoikka_Souvarit_Digijulkka_2025-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

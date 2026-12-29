@@ -1,0 +1,96 @@
+{
+  "band": "Eloge",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 10,
+  "website": "http://www.elogeorkester.se/",
+  "facebook": "https://www.facebook.com/ELOGE.dansmusik",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.elogeorkester.se/",
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/eloge/",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/ELOGE-bild-1.jpg",
+      "category": "Pressbilder",
+      "bytes": 104707,
+      "dimensions": [
+        684,
+        684
+      ],
+      "sha256": "6753aa98b2da71c60910a547aae7ea5b7f218e0380c22b0f3b33162f17e822c2",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/ELOGE-bild-1.jpeg",
+      "original_name": "ELOGE-bild-1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ELOGE 6000x3375.jpg",
+      "category": "Pressbilder",
+      "bytes": 262910,
+      "dimensions": [
+        2500,
+        1406
+      ],
+      "sha256": "5b6b7be7cd38d227ecbd67e80aa89f115b140f035998070d82c4db9caacf15cb",
+      "source_page": "http://www.elogeorkester.se/",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/elogeorkester.se/media/elogeorkester.se/onewebmedia/ELOGE%206000x3375.jpg?etag=W%2F%22dfaf2-19e26b844d8%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=2500,1406&quality=85",
+      "original_name": "ELOGE 6000x3375.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ELOGE Evenemang FB 2026.jpg",
+      "category": "Pressbilder",
+      "bytes": 343219,
+      "dimensions": [
+        2496,
+        1664
+      ],
+      "sha256": "b1d9b3c990ef09b973878d19ab106842173cec4bc0236de408de4b547675aa86",
+      "source_page": "http://www.elogeorkester.se/",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/elogeorkester.se/media/elogeorkester.se/onewebmedia/ELOGE%20Evenemang%20FB%202026.jpg?etag=W%2F%224e198-19e26b8c1d8%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "ELOGE Evenemang FB 2026.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Eloge_vektor_png.png",
+      "category": "Logotyper",
+      "bytes": 1005534,
+      "dimensions": [
+        5500,
+        2850
+      ],
+      "sha256": "ccbc1475e6a72622b5576bba1145ab1d09877c61739d2f6719c7a4c2b9512b4d",
+      "source_page": "http://www.elogeorkester.se/",
+      "download_url": "https://www.elogeorkester.se/onewebmedia/Eloge_vektor_png.png",
+      "original_name": "Eloge_vektor_png.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/18895_elogeX.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 51110,
+      "dimensions": [
+        760,
+        576
+      ],
+      "sha256": "2fd86c058227c3e3998b4285b8147bfe6d266d5c674a6f8d7753b5654b25984f",
+      "source_page": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/eloge/",
+      "download_url": "https://www.vikingline.se/cdn-cgi/image/w=1024,h=576,q=80,f=jpeg,fit=contain,g=auto/images/entertainment/artistimg/18895_elogeX.jpg",
+      "original_name": "18895_elogeX.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

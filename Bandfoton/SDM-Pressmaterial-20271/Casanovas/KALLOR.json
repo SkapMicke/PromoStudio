@@ -1,0 +1,226 @@
+{
+  "band": "Casanovas",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 51,
+  "website": "https://casanovas.se/casanovas/",
+  "facebook": "https://www.facebook.com/casanovasdans/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://casanovas.se/casanovas/",
+    "https://casanovas.se/press/",
+    "https://casanovas.se/kontakt/",
+    "https://www.nojeskallan.se/band-a-d.html",
+    "https://nojesmetro.se/artist/Casanovas"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/casanovas_press26.jpg",
+      "category": "Pressbilder",
+      "bytes": 5545163,
+      "dimensions": [
+        2400,
+        1792
+      ],
+      "sha256": "9fa9e604b063cbccea85cef00bb817de010d2d65e0d5605d91b7001c47eff37a",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/casanovas_press26.jpg",
+      "original_name": "casanovas_press26.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_rgb_22.jpg",
+      "category": "Logotyper",
+      "bytes": 3702236,
+      "dimensions": [
+        7647,
+        2269
+      ],
+      "sha256": "79aae2ca4a56d666260a3a18471069863aa7297a13f48b3063bf58c3802802de",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_rgb_22.jpg",
+      "original_name": "logo_rgb_22.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Casanovas-Promobild-fyrkantig-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 1067439,
+      "dimensions": [
+        2560,
+        2560
+      ],
+      "sha256": "e7131fe485acef51a774440962f63ffbb89f6ec5169755c09429a8a8e2f834da",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/Casanovas-Promobild-fyrkantig-scaled.jpg",
+      "original_name": "Casanovas-Promobild-fyrkantig-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Casanovas1_F-ThomasHarrysson_R-AtenziaRecords-1.jpg",
+      "category": "Pressbilder",
+      "bytes": 2090809,
+      "dimensions": [
+        4073,
+        2444
+      ],
+      "sha256": "12e07a48476315b9b879ac83811572e582b3ca5711764872412345f631abbb14",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/12/Casanovas1_F-ThomasHarrysson_R-AtenziaRecords-1.jpg",
+      "original_name": "Casanovas1_F-ThomasHarrysson_R-AtenziaRecords-1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Press_CASANOVAS_grupp_logo.jpg",
+      "category": "Pressbilder",
+      "bytes": 1499484,
+      "dimensions": [
+        2362,
+        2141
+      ],
+      "sha256": "73917d4021cb4eca19c219c6d4e16777c0f4a674a780cb3ff5dd7aac08f2ce49",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/Press_CASANOVAS_grupp_logo.jpg",
+      "original_name": "Press_CASANOVAS_grupp_logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/casanovas_press_2_clean_extra_fix_nologo_small-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 338521,
+      "dimensions": [
+        2560,
+        1827
+      ],
+      "sha256": "a0aaa1565870d5ea7190d8c5346bb29884653536766ddb739461435c28ad5fc4",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/casanovas_press_2_clean_extra_fix_nologo_small-scaled.jpg",
+      "original_name": "casanovas_press_2_clean_extra_fix_nologo_small-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/header_henrik_2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 721850,
+      "dimensions": [
+        2244,
+        860
+      ],
+      "sha256": "b2df46a18b3b09d575d8c0b0f50dd6780ca3cbd43a01bf009a8997339710a6bc",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/header_henrik_2022.jpg",
+      "original_name": "header_henrik_2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/header_jimmy_2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 319820,
+      "dimensions": [
+        2244,
+        860
+      ],
+      "sha256": "4452a3bdcf0e455f0ab3de37eb59949de33a0e43f1f748fdaf7d064e3cc6e9a3",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/header_jimmy_2022.jpg",
+      "original_name": "header_jimmy_2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/header_stefan_2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 302546,
+      "dimensions": [
+        2244,
+        860
+      ],
+      "sha256": "9d5e6188c1a1ff8d059b18c62b19e4a4a114ddf271be534fd6b6cdbc477e74fb",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/header_stefan_2022.jpg",
+      "original_name": "header_stefan_2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/header_victor_2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 719954,
+      "dimensions": [
+        2244,
+        860
+      ],
+      "sha256": "7d98f76d9253e13ae3472b34d8a9eb5a7327ec33ca9bf2ecf3856dfd40a9f029",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/header_victor_2022.jpg",
+      "original_name": "header_victor_2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/header_simon_2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 739075,
+      "dimensions": [
+        2244,
+        860
+      ],
+      "sha256": "510d7b4a7471f07a970e056020528d7483134d306e217e9a77681ec17895f7ce",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2022/08/header_simon_2022.jpg",
+      "original_name": "header_simon_2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Casanovas-logo-1.png",
+      "category": "Logotyper",
+      "bytes": 1107413,
+      "dimensions": [
+        4035,
+        1532
+      ],
+      "sha256": "6a0bbdcfa7beaa48fee55391bc507cd209d40fa6c49492162d9ad732439c7da4",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2018/11/Casanovas-logo-1.png",
+      "original_name": "Casanovas-logo-1.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Casanovas-logo_clean-1.png",
+      "category": "Logotyper",
+      "bytes": 530049,
+      "dimensions": [
+        4035,
+        1532
+      ],
+      "sha256": "e70711bc7be31877905e0bc0990dd00fd3df42e41455a74a8ea2e3ce4a095aa5",
+      "source_page": "https://casanovas.se/press/",
+      "download_url": "https://media.casanovas.se/2018/11/Casanovas-logo_clean-1.png",
+      "original_name": "Casanovas-logo_clean-1.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

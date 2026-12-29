@@ -1,0 +1,19 @@
+{
+  "band": "Jörnetorparn",
+  "status": "EJ_HITTAT",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100016925556131",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.123festmusik.se/speleman",
+      "source_url": "https://www.123festmusik.se/speleman"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.123festmusik.se/speleman"
+  ],
+  "files": [],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

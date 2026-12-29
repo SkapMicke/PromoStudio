@@ -1,0 +1,37 @@
+{
+  "band": "Visa Luttisen Trio",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 3,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/visa-luttisen-trio/",
+      "source_url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/visa-luttisen-trio/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/visa-luttisen-trio/",
+    "https://www.vikingline.fi/merella/viihde-ja-artistit/artistihaku/artist/visa-luttisen-trio/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/19706_Visa Luttinen.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 652943,
+      "dimensions": [
+        2292,
+        2292
+      ],
+      "sha256": "76c28714f9c1da53f28a49543188c04c32205be625ea56e5d8035c0ac88e6095",
+      "source_page": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/visa-luttisen-trio/",
+      "download_url": "https://www.vikingline.se/images/entertainment/artistimg/19706_Visa%20Luttinen.jpg",
+      "original_name": "19706_Visa Luttinen.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

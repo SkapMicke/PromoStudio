@@ -1,0 +1,67 @@
+{
+  "band": "Streaks",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 24,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100092241584488",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/streaks/",
+      "source_url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/streaks/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/streaks/",
+    "https://www.csproduktion.com/_files/ugd/58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+    "https://www.csproduktion.com/_files/ugd/741432_e2b01ae759b049e09225c78b50e22070.pdf"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/STREAK PRESSBILD 2025.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 4368407,
+      "dimensions": null,
+      "sha256": "7d1275bdbedfcc64a651e6ef6b15364163b4f76a73a909f26c329ca4b8edc4e0",
+      "source_page": "https://www.csproduktion.com/dansband",
+      "download_url": "https://www.dropbox.com/scl/fo/50pwis7s258e4f2q3nu2l/AMXrAk2PXssjWk7VAOlcUas?rlkey=b28n5a2p6ma6gb6n7y1db5xz1&st=lwb41m6k&dl=1",
+      "original_name": "STREAK PRESSBILD 2025.pdf",
+      "archive_member": "STREAK PRESSBILD 2025.pdf",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Streaks_inbaddad_pressbild_000.jpg",
+      "category": "Pressbilder",
+      "bytes": 4170494,
+      "dimensions": [
+        3543,
+        2151
+      ],
+      "sha256": "164258711756a5558accf1eb3ff65f11871dc888b9c4850de3708b968e2947ce",
+      "source_page": "https://www.csproduktion.com/dansband",
+      "download_url": "https://www.dropbox.com/scl/fo/50pwis7s258e4f2q3nu2l/AMXrAk2PXssjWk7VAOlcUas?rlkey=b28n5a2p6ma6gb6n7y1db5xz1&st=lwb41m6k&dl=1",
+      "original_name": "Streaks_inbaddad_pressbild_000.jpg",
+      "archive_member": "STREAK PRESSBILD 2025.pdf",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. Oförändrad inbäddad bild extraherad ur pressdokumentet."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/20957_STREAKS.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 85190,
+      "dimensions": [
+        948,
+        576
+      ],
+      "sha256": "1fdc6450b748042b19f5fbfc0f0b4299053e7319ec14a8ca5b44505344e5647e",
+      "source_page": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/streaks/",
+      "download_url": "https://www.birkagotland.se/cdn-cgi/image/w=1024,h=576,q=80,f=jpeg,fit=contain,g=auto/images/entertainment/artistimg/20957_STREAKS.jpg",
+      "original_name": "20957_STREAKS.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

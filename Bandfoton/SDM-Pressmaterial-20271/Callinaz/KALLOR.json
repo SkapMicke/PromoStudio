@@ -1,0 +1,114 @@
+{
+  "band": "Callinaz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 45,
+  "website": "http://www.callinaz.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=61573254576229",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.callinaz.se/press/",
+    "http://www.callinaz.se/",
+    "https://www.callinaz.se/bandet-2/",
+    "https://www.callinaz.se/kontakt/",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Callinaz-19.jpg",
+      "category": "Pressbilder",
+      "bytes": 23019559,
+      "dimensions": [
+        8914,
+        6441
+      ],
+      "sha256": "9a1aecb35eeddf202f4af0007d74445314d847537e8ad73a96a38ec9c3fb27d2",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Callinaz-19.jpg",
+      "original_name": "Callinaz-19.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Callinaz-19_2.jpg",
+      "category": "Pressbilder",
+      "bytes": 23209514,
+      "dimensions": [
+        8914,
+        6441
+      ],
+      "sha256": "3e8b4c896b30d080b959c9eea966590c9707b37e90416169959ed15073f810dd",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Callinaz-19_2.jpg",
+      "original_name": "Callinaz-19_2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Callinaz-19b.jpg",
+      "category": "Pressbilder",
+      "bytes": 20470603,
+      "dimensions": [
+        8914,
+        6441
+      ],
+      "sha256": "77b68282643d8f441cb1584de984f1d524acc8809c42e3375f029fd4f9b6bf3e",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Callinaz-19b.jpg",
+      "original_name": "Callinaz-19b.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Callinaz-15_2.jpg",
+      "category": "Pressbilder",
+      "bytes": 8466899,
+      "dimensions": [
+        3788,
+        6029
+      ],
+      "sha256": "5817ef19f523673cf6170d0ec0d507c55e11fac600b42adcd79cbc849c250b59",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Callinaz-15_2.jpg",
+      "original_name": "Callinaz-15_2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Callinaz-15-storre.jpg",
+      "category": "Pressbilder",
+      "bytes": 23784439,
+      "dimensions": [
+        8504,
+        12738
+      ],
+      "sha256": "bcfbf6e5db76db411b937d32828ba1c64d4d53d799d102d4687adeda2ebf7ec4",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Callinaz-15-storre.jpg",
+      "original_name": "Callinaz-15-storre.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logga-callinaz.png",
+      "category": "Logotyper",
+      "bytes": 399680,
+      "dimensions": [
+        1328,
+        475
+      ],
+      "sha256": "f7f63be92ea66928caabdacf22681f494a1c9c101a9efcfd30da31f1decca42a",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/logga-callinaz.jpg",
+      "original_name": "logga-callinaz.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

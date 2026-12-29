@@ -1,0 +1,65 @@
+{
+  "band": "Guns Rosor",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://gunsrosor.n.nu/",
+  "facebook": "https://www.facebook.com/DansbandGunsRosor/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://gunsrosor.n.nu/pressbilder",
+    "https://gunsrosor.n.nu/",
+    "https://gunsrosor.n.nu/bilder-videon",
+    "https://gunsrosor.n.nu/bandet"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/guns-rosor-uusin.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 64816,
+      "dimensions": [
+        400,
+        566
+      ],
+      "sha256": "382828daf3ce381851f30c13884cf8b37ad868219232c8736eb6d61f2160d44d",
+      "source_page": "https://gunsrosor.n.nu/pressbilder",
+      "download_url": "https://images.staticjw.com/gun/9282/guns-rosor-uusin.jpg",
+      "original_name": "guns-rosor-uusin.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/guns_rosor_plansch-1.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 46968,
+      "dimensions": [
+        400,
+        558
+      ],
+      "sha256": "4812cb21bef317f1dcf0377c3ab522e749ad1e0ca79a188fb29a8d1c912f8fac",
+      "source_page": "https://gunsrosor.n.nu/pressbilder",
+      "download_url": "https://images.staticjw.com/gun/6973/guns_rosor_plansch-1.jpg",
+      "original_name": "guns_rosor_plansch-1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/gunsrosor_a3_vit-page-001.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 39341,
+      "dimensions": [
+        400,
+        558
+      ],
+      "sha256": "3133badebe32050a791a9fedf739bea867a74376a0d09d4d33547e5c2ac656b4",
+      "source_page": "https://gunsrosor.n.nu/pressbilder",
+      "download_url": "https://images.staticjw.com/gun/4783/gunsrosor_a3_vit-page-001.jpg",
+      "original_name": "gunsrosor_a3_vit-page-001.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

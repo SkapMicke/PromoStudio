@@ -1,0 +1,37 @@
+{
+  "band": "Trebello",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": "http://www.trebello.se/",
+  "facebook": "https://www.facebook.com/Trebelloband/",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://eventzone.se/trebello",
+      "source_url": "https://eventzone.se/trebello"
+    }
+  ],
+  "checked_source_pages": [
+    "http://www.trebello.se/",
+    "https://eventzone.se/trebello"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/c5pgq8mko5v7sesrbvjz.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 128162,
+      "dimensions": [
+        700,
+        525
+      ],
+      "sha256": "dbf01433374bd06fdb1e71105f1d7472fbfb30702c901bf79e3797d6f18d3b5f",
+      "source_page": "https://eventzone.se/trebello",
+      "download_url": "https://res.cloudinary.com/db2o7exxf/image/upload/c_fill,e_sharpen:100,f_auto,fl_strip_profile,g_faces:center,h_525,q_auto:good,w_700/v1795979774/c5pgq8mko5v7sesrbvjz?_a=BACMTiAE",
+      "original_name": "c5pgq8mko5v7sesrbvjz.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

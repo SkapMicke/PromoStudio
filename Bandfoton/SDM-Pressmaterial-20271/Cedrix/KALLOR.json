@@ -1,0 +1,32 @@
+{
+  "band": "Cedrix",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 48,
+  "website": "http://www.cedrix.se/",
+  "facebook": "https://www.facebook.com/Cedrixkentochmaria/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.cedrix.se/",
+    "http://www.cedrix.se/om-oss/",
+    "http://www.cedrix.se/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/kent-maria.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 624101,
+      "dimensions": [
+        1604,
+        1905
+      ],
+      "sha256": "947d1dc0821bd389a1403e08fe7a0278bd0ca99e175192f11c3c9a87f06afd2d",
+      "source_page": "http://www.cedrix.se/",
+      "download_url": "http://www.cedrix.se/wp-content/uploads/2021/02/kent-maria.jpg",
+      "original_name": "kent-maria.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

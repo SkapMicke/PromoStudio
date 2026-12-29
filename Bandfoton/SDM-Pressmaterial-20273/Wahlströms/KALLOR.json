@@ -1,0 +1,62 @@
+{
+  "band": "Wahlströms",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 13,
+  "website": null,
+  "facebook": "https://www.facebook.com/Wahlstroms-1147610965253212/?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/wahlstroms_press_grupp_logo_small.jpg",
+      "category": "Pressbilder",
+      "bytes": 9864496,
+      "dimensions": [
+        3543,
+        4451
+      ],
+      "sha256": "9a2e333e25f035eb46eb0b781877a736faf8ea2d5e2adf4549b1e6bdf1648f93",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/wahlstroms_press_grupp_logo_small.jpg",
+      "original_name": "wahlstroms_press_grupp_logo_small.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/wahlstroms_logo.jpg",
+      "category": "Logotyper",
+      "bytes": 156708,
+      "dimensions": [
+        1458,
+        538
+      ],
+      "sha256": "b5cdb0a83ea2599468921044568d4279b16b9fdbfae9b0e04bdd343f4396ce57",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/wahlstroms_logo.jpg",
+      "original_name": "wahlstroms_logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/wahlstroms_logo2.jpg",
+      "category": "Logotyper",
+      "bytes": 129761,
+      "dimensions": [
+        3253,
+        1218
+      ],
+      "sha256": "5937c152d0803064c6d433ecf694645b05b8703ef4821a13da4f77fd547d8d7c",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/wahlstroms_logo2.jpg",
+      "original_name": "wahlstroms_logo2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

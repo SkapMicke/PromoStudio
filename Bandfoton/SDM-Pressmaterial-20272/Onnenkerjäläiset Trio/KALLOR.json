@@ -1,0 +1,36 @@
+{
+  "band": "Onnenkerjäläiset Trio",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 3,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/onnenkerjalaiset-trio/",
+      "source_url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/onnenkerjalaiset-trio/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/onnenkerjalaiset-trio/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/17438_Onnenkerjäläiset_Trio.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 38709,
+      "dimensions": [
+        1024,
+        574
+      ],
+      "sha256": "1219366b66d21c2436a62384e20abecd6314876b3b2b7c46a76117207a648ad6",
+      "source_page": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/onnenkerjalaiset-trio/",
+      "download_url": "https://www.birkagotland.se/cdn-cgi/image/w=1024,h=576,q=80,f=jpeg,fit=contain,g=auto/images/entertainment/artistimg/17438_Onnenkerjäläiset_Trio.jpg",
+      "original_name": "17438_Onnenkerjäläiset_Trio.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

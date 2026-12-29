@@ -1,0 +1,69 @@
+{
+  "band": "Blixterz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": "https://www.facebook.com/blixterz",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz",
+    "https://www.ls-tonart.se/kontakt/viktig-information"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/Logo svart.png",
+      "category": "Logotyper",
+      "bytes": 30184,
+      "dimensions": [
+        1296,
+        1296
+      ],
+      "sha256": "1a091fccad7d837b66504a68e34cef48bfb8f8b7a1d6d9cfbf67b65927f7ce96",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Logo%20svart.png?etag=%222236b-65dc7cdb%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Logo svart.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Logo vit.png",
+      "category": "Logotyper",
+      "bytes": 31320,
+      "dimensions": [
+        1296,
+        1296
+      ],
+      "sha256": "17f84f8690977cb784d6d4cb9bf19efcc1cb2307bfae31f284e78f8a98d12fc5",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Logo%20vit.png?etag=%2222ec9-65dc7cdb%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Logo vit.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/press_blixters_grupp_logo.jpg",
+      "category": "Pressbilder",
+      "bytes": 412617,
+      "dimensions": [
+        1391,
+        1417
+      ],
+      "sha256": "d403aa4dda054fb69ec0aece9bf3cb8ec484cdbe8f9145634be128889148a284",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/blixterz",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/press_blixters_grupp_logo.jpeg?etag=%22362779-65dc7c9c%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "press_blixters_grupp_logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

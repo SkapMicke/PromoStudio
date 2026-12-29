@@ -1,0 +1,98 @@
+{
+  "band": "Sandraz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 20,
+  "website": "https://sandraz.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=61553494301564",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://sandraz.se/",
+    "https://sandraz.se/om-oss/",
+    "https://sandraz.se/galleri/",
+    "https://sandraz.se/kontakt/",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Sandraz1.jpg",
+      "category": "Pressbilder",
+      "bytes": 3813507,
+      "dimensions": [
+        5532,
+        5504
+      ],
+      "sha256": "00eeca3ebddd59eb3513f77af9333f8d3d112a2f2e4235104abc38f8bfdf3230",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Sandraz1.jpeg",
+      "original_name": "Sandraz1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Sandraz2.jpg",
+      "category": "Pressbilder",
+      "bytes": 3134499,
+      "dimensions": [
+        5556,
+        5504
+      ],
+      "sha256": "1dbb4a7c887f21f0d859f1715e823527a2418510d40b38d16836bd90478920ab",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Sandraz2.jpeg",
+      "original_name": "Sandraz2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Sandraz3.jpg",
+      "category": "Pressbilder",
+      "bytes": 3860359,
+      "dimensions": [
+        5814,
+        7327
+      ],
+      "sha256": "9a8d673f286154333e4db5e2101b0c2269fdafb96e39e93b207db05058c0bbad",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Sandraz3.jpeg",
+      "original_name": "Sandraz3.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/ROSA-LOGGA-Design-Ren.jpg",
+      "category": "Logotyper",
+      "bytes": 1184754,
+      "dimensions": [
+        6000,
+        3354
+      ],
+      "sha256": "2c0732ccaef17564e1711356f177f93197b09109faa8de41255fa1f2cc732717",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/ROSA-LOGGA-Design-Ren.jpg",
+      "original_name": "ROSA-LOGGA-Design-Ren.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/BRUN-LOGGA-Design-Ren.jpg",
+      "category": "Logotyper",
+      "bytes": 1109793,
+      "dimensions": [
+        6000,
+        3580
+      ],
+      "sha256": "606744baed53e761ca3100a19787f9bfea9fe6ff2f0f71947b4d92a42aaa603f",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/BRUN-LOGGA-Design-Ren.jpg",
+      "original_name": "BRUN-LOGGA-Design-Ren.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

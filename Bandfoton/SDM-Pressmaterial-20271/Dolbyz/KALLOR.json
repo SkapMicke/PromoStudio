@@ -1,0 +1,30 @@
+{
+  "band": "Dolbyz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 14,
+  "website": null,
+  "facebook": "https://www.facebook.com/dolbyz.med.mats.o.malin",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/dolbyz26_4.png",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 2710650,
+      "dimensions": [
+        1586,
+        992
+      ],
+      "sha256": "351250a9acc28bc37f6052a19de8aaa9e06e3c57cf33eae0b7311d5bae93798a",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/dolbyz26_4.png",
+      "original_name": "dolbyz26_4.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

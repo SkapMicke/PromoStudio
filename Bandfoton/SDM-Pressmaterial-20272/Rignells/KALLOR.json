@@ -1,0 +1,79 @@
+{
+  "band": "Rignells",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 48,
+  "website": "https://rignells.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=61566885995831",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/files/Press-release-2025_10_10_Rignells.pdf",
+    "https://rignells.se/",
+    "https://rignells.se/pressmaterial/",
+    "https://rignells.se/bokning/",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Pressbild-med-logga.jpg",
+      "category": "Pressbilder",
+      "bytes": 4304059,
+      "dimensions": [
+        5250,
+        7400
+      ],
+      "sha256": "3a36a784a95667ceb0cb66579247607a79b8028918c4de631d196fa2f2ba6d91",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Pressbild-med-logga.jpg",
+      "original_name": "Pressbild-med-logga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Pressbild-utan-logga.jpg",
+      "category": "Pressbilder",
+      "bytes": 4050276,
+      "dimensions": [
+        5250,
+        5703
+      ],
+      "sha256": "61b6c6a2e36a43633d00b6fd837eddc3b6388d30051124db08a998621d6b2216",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Pressbild-utan-logga.jpg",
+      "original_name": "Pressbild-utan-logga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Logga.png",
+      "category": "Logotyper",
+      "bytes": 185202,
+      "dimensions": [
+        2139,
+        1267
+      ],
+      "sha256": "bf9d704404c7ef098a6fc9a70e129f39e0bfc84deca6503470fb9e4da939be98",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Logga.png",
+      "original_name": "Logga.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/Press-release-2025_10_10_Rignells.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 714723,
+      "dimensions": null,
+      "sha256": "9c1eac9f8cb1f2525f622de929007e704f170ba45c1d2173f57574b056cf584b",
+      "source_page": "https://www.nojeskallan.se/files/Press-release-2025_10_10_Rignells.pdf",
+      "download_url": "https://www.nojeskallan.se/files/Press-release-2025_10_10_Rignells.pdf",
+      "original_name": "Press-release-2025_10_10_Rignells.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

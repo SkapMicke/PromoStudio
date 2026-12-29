@@ -1,0 +1,37 @@
+{
+  "band": "Finlanders",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 2,
+  "website": "https://www.finlanders.fi/",
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/finlanders/",
+      "source_url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/finlanders/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.finlanders.fi/",
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/finlanders/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/537_finlanders ny.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 96985,
+      "dimensions": [
+        812,
+        501
+      ],
+      "sha256": "1657f8e7beded9d64ce402f4604ca4e20aa56b4ba06e0ab77700e72dd60b81f6",
+      "source_page": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/finlanders/",
+      "download_url": "https://www.vikingline.se/images/entertainment/artistimg/537_finlanders%20ny.jpg",
+      "original_name": "537_finlanders ny.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

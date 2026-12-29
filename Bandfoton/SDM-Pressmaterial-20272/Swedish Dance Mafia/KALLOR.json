@@ -1,0 +1,24 @@
+{
+  "band": "Swedish Dance Mafia",
+  "status": "EJ_HITTAT",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": "https://www.facebook.com/swedishdancemafia/",
+  "profiles": [
+    {
+      "type": "egen länkprofil",
+      "url": "https://linktr.ee/sdmmusik",
+      "source_url": "https://linktr.ee/sdmmusik"
+    },
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/swedish-dance-mafia",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/swedish-dance-mafia"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/swedish-dance-mafia"
+  ],
+  "files": [],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

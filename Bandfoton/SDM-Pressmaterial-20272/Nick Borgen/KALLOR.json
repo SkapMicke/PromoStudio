@@ -1,0 +1,36 @@
+{
+  "band": "Nick Borgen",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "arrangörens artistprofil",
+      "url": "https://www.undacamping.com/sv/artist/nick-borgen",
+      "source_url": "https://www.undacamping.com/sv/artist/nick-borgen"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.undacamping.com/sv/artist/nick-borgen"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Nickeborgen.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 520374,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "5eee0859e2e67bf012a78ee545841b3c7a31222f08448204696bf22622ef8224",
+      "source_page": "https://www.undacamping.com/sv/artist/nick-borgen",
+      "download_url": "https://www.undacamping.com/images/events/artist/Nickeborgen.jpg",
+      "original_name": "Nickeborgen.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,91 @@
+{
+  "band": "Bennrix",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 16,
+  "website": null,
+  "facebook": "https://www.facebook.com/Bennrix-164614264390904/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/bennrix1_new.jpg",
+      "category": "Pressbilder",
+      "bytes": 1082140,
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "07c4152537c77521c0596d203a50d9fe55086146893462ecb80bfad1906d9e88",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bennrix1_new.jpg",
+      "original_name": "bennrix1_new.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/bennrix2.jpg",
+      "category": "Pressbilder",
+      "bytes": 397799,
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "ddff1877d3fbcac418b6d943b863ffe02f0209c97ded07a022ec0a05c613d3d7",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bennrix2.jpeg",
+      "original_name": "bennrix2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/bennrix3.jpg",
+      "category": "Pressbilder",
+      "bytes": 333706,
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "99e111f2ddd37eec86c370c29ddc07a9c45f5e96bf67832267f8e7216a2e9f36",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bennrix3.jpeg",
+      "original_name": "bennrix3.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/bennrix4-.jpg",
+      "category": "Pressbilder",
+      "bytes": 234521,
+      "dimensions": [
+        1280,
+        853
+      ],
+      "sha256": "b24ef31ad2a5ca4a26cbd3b6f21518efcf6582a734c80ea0c6d8de8ff00b9bb4",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bennrix4-.jpeg",
+      "original_name": "bennrix4-.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Bennrix-logo.pdf",
+      "category": "Logotyper",
+      "bytes": 1197931,
+      "dimensions": null,
+      "sha256": "2b18b51b7c9d55c1886185c3cf3383c0d510bde84aada68acde9b4ad38a2923d",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Bennrix-logo.pdf",
+      "original_name": "Bennrix-logo.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

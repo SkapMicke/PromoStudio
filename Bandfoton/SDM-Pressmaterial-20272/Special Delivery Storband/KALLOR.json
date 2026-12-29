@@ -1,0 +1,30 @@
+{
+  "band": "Special Delivery Storband",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": "http://www.stefananderssonmusic.com/ensembler/specialdelivery.html",
+  "facebook": null,
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.stefananderssonmusic.com/ensembler/specialdelivery.html"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Hela bandet.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 2382623,
+      "dimensions": [
+        5493,
+        3979
+      ],
+      "sha256": "d4c2e3916194a4aedeeff0ab0f49e39b26b61042413ef2dc0370edce5d390dda",
+      "source_page": "http://www.stefananderssonmusic.com/ensembler/specialdelivery.html",
+      "download_url": "http://www.stefananderssonmusic.com/ensembler/images/specialdelivery/Hela%20bandet.jpg",
+      "original_name": "Hela bandet.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,54 @@
+{
+  "band": "Trendz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 4,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61585780002596",
+  "profiles": [],
+  "checked_source_pages": [],
+  "files": [
+    {
+      "file": "Logotyper/741432_e2b01ae759b049e09225c78b50e22070.pdf",
+      "category": "Logotyper",
+      "bytes": 63442,
+      "dimensions": null,
+      "sha256": "7166aa72a02e16a9fa6d9aabbdf76ab06967748deb15451a650ea21fb9067f10",
+      "source_page": "https://www.csproduktion.com/dansband",
+      "download_url": "https://www.csproduktion.com/_files/ugd/741432_e2b01ae759b049e09225c78b50e22070.pdf",
+      "original_name": "741432_e2b01ae759b049e09225c78b50e22070.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 124049,
+      "dimensions": null,
+      "sha256": "4d6c0175748ffdcc241eac426cb6d39298acd6330d7bdfb84596335466f01721",
+      "source_page": "https://www.csproduktion.com/dansband",
+      "download_url": "https://www.csproduktion.com/_files/ugd/58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+      "original_name": "58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Trendz_inbaddad_pressbild_366_000.jpg",
+      "category": "Pressbilder",
+      "bytes": 129227,
+      "dimensions": [
+        1240,
+        1216
+      ],
+      "sha256": "510f84228a7139b992c9b2f28546e5486c368953884cf65e91f3bfe5af45c2a4",
+      "source_page": "https://www.csproduktion.com/dansband",
+      "download_url": "https://www.csproduktion.com/_files/ugd/58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+      "original_name": "Trendz_inbaddad_pressbild_366_000.jpg",
+      "archive_member": "58fdaa_c53d2a10cdc64e95a553e87342a5c7e8.pdf",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. Oförändrad inbäddad bild extraherad ur pressdokumentet."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

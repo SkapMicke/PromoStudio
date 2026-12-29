@@ -1,0 +1,33 @@
+{
+  "band": "Carisma",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 4,
+  "website": "http://www.carisma-musik.com/",
+  "facebook": "https://www.facebook.com/bandetcarisma/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.carisma-musik.com/",
+    "https://www.vikingline.fi/sv-fi/ombord/underhallning-och-artister/artister/artist/carisma/",
+    "http://www.carisma-musik.com/bandet.html",
+    "http://www.carisma-musik.com/bokning.html"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Bandet_profil_2025.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1427924,
+      "dimensions": [
+        1500,
+        1800
+      ],
+      "sha256": "9e7f0f7543c8b04d0d799959e9a25fe0c2726cde561b60c18ae594cc061dcc63",
+      "source_page": "http://www.carisma-musik.com/bandet.html",
+      "download_url": "http://www.carisma-musik.com/Bandet_profil_2025.jpg",
+      "original_name": "Bandet_profil_2025.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

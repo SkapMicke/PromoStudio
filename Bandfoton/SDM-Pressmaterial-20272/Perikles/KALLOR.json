@@ -1,0 +1,131 @@
+{
+  "band": "Perikles",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 17,
+  "website": "http://www.perikles.se/",
+  "facebook": "https://www.facebook.com/PeriklesPagar/?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.perikles.se/",
+    "https://www.perikles.se/media",
+    "https://www.perikles.se/omoss",
+    "https://www.perikles.se/kontakt",
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/perikles",
+    "https://nojesmetro.se/artist/Perikles"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/PERIKLES - Pressbild.jpg",
+      "category": "Pressbilder",
+      "bytes": 426762,
+      "dimensions": [
+        2200,
+        1351
+      ],
+      "sha256": "37abe39aa85dba6257f6f74ae21cc2ea35aabf07002e59a316acbe80ce8ccb37",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/perikles",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/PERIKLES%20-%20Pressbild.jpg?etag=%221a5400-664f0476%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "PERIKLES - Pressbild.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Logo_svart.png",
+      "category": "Logotyper",
+      "bytes": 8778,
+      "dimensions": [
+        1400,
+        250
+      ],
+      "sha256": "7e333d14ec2d34f6ed2a7f5c3724f59d47cd135c91e927ae8e104b36d33d0b69",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/perikles",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Logo_svart.png?etag=%2269bb-65fc454f%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Logo_svart.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/Logo_vit.png",
+      "category": "Logotyper",
+      "bytes": 8429,
+      "dimensions": [
+        1400,
+        250
+      ],
+      "sha256": "1fe064600f222c258e258628c579ce24310bedcd36cd8ea966b8961e30b39d97",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/perikles",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Logo_vit.png?etag=%226453-65fc45ca%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Logo_vit.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/main.jpg",
+      "category": "Pressbilder",
+      "bytes": 12122629,
+      "dimensions": [
+        4477,
+        3002
+      ],
+      "sha256": "00279e18045c0d94811fb103cf91e1c13735960a99e6e4a25b853f596d12005e",
+      "source_page": "https://www.perikles.se/media",
+      "download_url": "https://varskavisovainatt.se/onewebmedia/main.jpg",
+      "original_name": "main.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/main_logo.jpg",
+      "category": "Pressbilder",
+      "bytes": 11076055,
+      "dimensions": [
+        4477,
+        3002
+      ],
+      "sha256": "0017023bb9c122b60c8db054cc7c0a9afbaabd9b446906d31c39004f59b7d567",
+      "source_page": "https://www.perikles.se/media",
+      "download_url": "https://varskavisovainatt.se/onewebmedia/main_logo.jpg",
+      "original_name": "main_logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Logo_svart_f04b1364.png",
+      "category": "Logotyper",
+      "bytes": 27067,
+      "dimensions": [
+        1400,
+        250
+      ],
+      "sha256": "f04b1364a6e88a6abff5754e0be471550f9301f1cbb615c8d68c32a66a0a7dc9",
+      "source_page": "https://www.perikles.se/media",
+      "download_url": "http://varskavisovainatt.se/onewebmedia/Logo_svart.png",
+      "original_name": "Logo_svart.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Logo_vit_2aeca3cd.png",
+      "category": "Logotyper",
+      "bytes": 25683,
+      "dimensions": [
+        1400,
+        250
+      ],
+      "sha256": "2aeca3cde91f1c960f09da39a8e0ae901375554dabe8c5d3f20864a9e9109690",
+      "source_page": "https://www.perikles.se/media",
+      "download_url": "http://varskavisovainatt.se/onewebmedia/Logo_vit.png",
+      "original_name": "Logo_vit.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

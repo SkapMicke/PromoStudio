@@ -1,0 +1,38 @@
+{
+  "band": "Rolf Lennartz",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 5,
+  "website": "https://www.duo-comix.com/",
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://eventzone.se/rolf-lennartz-duo",
+      "source_url": "https://eventzone.se/rolf-lennartz-duo"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.duo-comix.com/",
+    "https://eventzone.se/rolf-lennartz-duo",
+    "https://www.duo-comix.com/om-oss"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/obdbabah98odkwoa3lrs.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 76597,
+      "dimensions": [
+        700,
+        525
+      ],
+      "sha256": "70432ee856efc381e561978b6d9da99fc043bd29644f2f257924f545d6ead02a",
+      "source_page": "https://eventzone.se/rolf-lennartz-duo",
+      "download_url": "https://res.cloudinary.com/db2o7exxf/image/upload/c_fill,e_sharpen:100,f_auto,fl_strip_profile,g_faces:center,h_525,q_auto:good,w_700/v1771666772/obdbabah98odkwoa3lrs?_a=BACMTiAE",
+      "original_name": "obdbabah98odkwoa3lrs.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

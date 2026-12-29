@@ -1,0 +1,30 @@
+{
+  "band": "Extract",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 2,
+  "website": "http://www.extract.se/",
+  "facebook": "https://www.facebook.com/100028971056678/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.extract.se/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/extract1224.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 199021,
+      "dimensions": [
+        1200,
+        800
+      ],
+      "sha256": "ae66b6a9042284004aa8c198725a2507728d53850cf0a69c93edaabaf26c6d1b",
+      "source_page": "http://www.extract.se/",
+      "download_url": "http://www.extract.se/images/extract1224.jpg",
+      "original_name": "extract1224.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

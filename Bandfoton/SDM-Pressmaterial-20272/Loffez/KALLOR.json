@@ -1,0 +1,37 @@
+{
+  "band": "Loffez",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 25,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61581935892512",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/loffez/",
+      "source_url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/loffez/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/loffez/",
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/loffez/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/20988_loffez.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 16237715,
+      "dimensions": [
+        5952,
+        8314
+      ],
+      "sha256": "b3671885d84c6e160b32ef285d9030f7ca0c61932a2e072c1b400c1ac188e6a6",
+      "source_page": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/loffez/",
+      "download_url": "https://www.birkagotland.se/images/entertainment/artistimg/20988_loffez.jpg",
+      "original_name": "20988_loffez.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

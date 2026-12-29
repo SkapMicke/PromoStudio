@@ -1,0 +1,205 @@
+{
+  "band": "Arvingarna",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://arvingarna.nu/historia/",
+  "facebook": "https://www.facebook.com/ArvingarnaOfficiella/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://arvingarna.nu/historia/",
+    "https://arvingarna.nu/press/",
+    "https://arvingarna.nu/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/Arvingarna-Sommarturne-poster-50x70cm-01.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 11466317,
+      "dimensions": [
+        5906,
+        8268
+      ],
+      "sha256": "f15340f9d42d717858f35dd7e1c8adeaad608b98eb2f67d771717070a4685d8b",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/02/Arvingarna-Sommarturne-poster-50x70cm-01.jpg",
+      "original_name": "Arvingarna-Sommarturne-poster-50x70cm-01.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/Arvingarna-Sommarturne-poster-50x70cm-012.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 12028370,
+      "dimensions": [
+        5906,
+        8268
+      ],
+      "sha256": "cc44aa85f31a503970f816e632c0fd5c7e044f9c4e29c5c26f1b0a1458e32e81",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/02/Arvingarna-Sommarturne-poster-50x70cm-012.jpg",
+      "original_name": "Arvingarna-Sommarturne-poster-50x70cm-012.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/6149.jpg",
+      "category": "Pressbilder",
+      "bytes": 10879238,
+      "dimensions": [
+        5464,
+        8192
+      ],
+      "sha256": "5e2936295c53737a828e9f3a1b1bbc76c5db2b9f92fc1eda461530ee1beccabb",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/6149.jpeg",
+      "original_name": "6149.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/6163.jpg",
+      "category": "Pressbilder",
+      "bytes": 11007398,
+      "dimensions": [
+        8192,
+        5464
+      ],
+      "sha256": "894905e42df116c8604c2844222db681569dc388d29842c73c83848e308bfe3d",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/6163.jpeg",
+      "original_name": "6163.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp guld-vit.png",
+      "category": "Logotyper",
+      "bytes": 145650,
+      "dimensions": [
+        3776,
+        2994
+      ],
+      "sha256": "b26599ac0dd8cd188721e5c0f75798d42114144ef3c7e48edcea11cf10a1c5d0",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp guld-vit.png",
+      "archive_member": "Arvingarna Logo Kit/PNG/Arvingarna A logotyp guld-vit.png",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp vit-svart.png",
+      "category": "Logotyper",
+      "bytes": 142079,
+      "dimensions": [
+        3776,
+        2994
+      ],
+      "sha256": "369748fbd61639d3d64b31b54442e8d0e73e7903f2b5fb0dfe9d4c0f5e81abd6",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp vit-svart.png",
+      "archive_member": "Arvingarna Logo Kit/PNG/Arvingarna A logotyp vit-svart.png",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp svart-vit.png",
+      "category": "Logotyper",
+      "bytes": 142918,
+      "dimensions": [
+        3776,
+        2994
+      ],
+      "sha256": "808408f0061a2955a5fc46f439a2213da05e084cf7cc9e31b3ccf5fc76fee9aa",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp svart-vit.png",
+      "archive_member": "Arvingarna Logo Kit/PNG/Arvingarna A logotyp svart-vit.png",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp svart-vit.eps",
+      "category": "Logotyper",
+      "bytes": 1029002,
+      "dimensions": [
+        516,
+        403
+      ],
+      "sha256": "1caca556825295138da9564a5048fd5f9570e77ef675dc3c3a903fe9f0a3e8db",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp svart-vit.eps",
+      "archive_member": "Arvingarna Logo Kit/EPS/Arvingarna A logotyp svart-vit.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp vit-svart.eps",
+      "category": "Logotyper",
+      "bytes": 1030454,
+      "dimensions": [
+        516,
+        403
+      ],
+      "sha256": "eb1092a752f0279a6fc10b3e91589174a6d78272ed6ec38ac22ddce52fcd4742",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp vit-svart.eps",
+      "archive_member": "Arvingarna Logo Kit/EPS/Arvingarna A logotyp vit-svart.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp guld-svart.eps",
+      "category": "Logotyper",
+      "bytes": 1041478,
+      "dimensions": [
+        516,
+        403
+      ],
+      "sha256": "5f677676c5a7523f1b88cef09452c2e9a627ea20ce078bb5ebce6b46adc0c0fe",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp guld-svart.eps",
+      "archive_member": "Arvingarna Logo Kit/EPS/Arvingarna A logotyp guld-svart.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Arvingarna A logotyp guld-vit.eps",
+      "category": "Logotyper",
+      "bytes": 1034290,
+      "dimensions": [
+        516,
+        403
+      ],
+      "sha256": "c39d5c1757eaf540ddcddb92ddf51e5ec546acce4c8d9965deeace942777f546",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2026/01/Arvingarna-Logo-Kit.zip",
+      "original_name": "Arvingarna A logotyp guld-vit.eps",
+      "archive_member": "Arvingarna Logo Kit/EPS/Arvingarna A logotyp guld-vit.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo-white.svg",
+      "category": "Logotyper",
+      "bytes": 8861,
+      "dimensions": null,
+      "sha256": "856db2fa2e735785320b4e28ca54ca5559b4c93367875f58a9c6a1d656fa24f4",
+      "source_page": "https://arvingarna.nu/press/",
+      "download_url": "https://arvingarna.nu/wp-content/uploads/2025/11/logo-white.svg",
+      "original_name": "logo-white.svg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

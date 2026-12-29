@@ -1,0 +1,111 @@
+{
+  "band": "Sounders",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 13,
+  "website": "http://www.sounders.se/",
+  "facebook": "https://www.facebook.com/Sounders-Dansorkester-209193555765085/?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.sounders.se/",
+    "https://www.sounders.se/pressmaterial/",
+    "https://www.sounders.se/galleri/",
+    "https://www.sounders.se/kontakt/",
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/sounders"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/sounderslogga-orginal-stor-.png",
+      "category": "Logotyper",
+      "bytes": 212588,
+      "dimensions": [
+        2500,
+        699
+      ],
+      "sha256": "76e6010bd3c31c5ef4b0f32b22c51692914266c36a2a7693e83214da09fac4e5",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/sounders",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/sounderslogga-orginal-stor-.png?etag=%2217c3ea-65fc51df%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,699&quality=85",
+      "original_name": "sounderslogga-orginal-stor-.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Logotyper/sounders-50.png",
+      "category": "Logotyper",
+      "bytes": 528524,
+      "dimensions": [
+        2500,
+        1850
+      ],
+      "sha256": "1f7fe3b8e68f05049df5f016b70bf4815d26e6e6914298b008bca5c4b2c891bd",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/sounders",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/sounders-50.png?etag=%22312624-679cb65c%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,1850&quality=85",
+      "original_name": "sounders-50.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/Sounders-3000x2000.jpg",
+      "category": "Pressbilder",
+      "bytes": 858395,
+      "dimensions": [
+        2000,
+        3000
+      ],
+      "sha256": "b3c7a61eee090024019d4a37b76aa02642073cc59f5ebecadecd1e8f55e59d30",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/sounders",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Sounders-3000x2000.jpg?etag=W%2F%22c2000-6af43514%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "Sounders-3000x2000.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Affischer_och_pressdokument/Komprimerad-Press-2025.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 46411,
+      "dimensions": null,
+      "sha256": "14cf98558ae024fe741c4377be21581d6cdd064e110670b9ee579bb11bff5359",
+      "source_page": "https://www.sounders.se/pressmaterial/",
+      "download_url": "https://www.sounders.se/wp-content/uploads/2025/01/Komprimerad-Press-2025.pdf",
+      "original_name": "Komprimerad-Press-2025.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/sounderslogga-orginal-stor-_eb8cfcaf.png",
+      "category": "Logotyper",
+      "bytes": 1557482,
+      "dimensions": [
+        4633,
+        1295
+      ],
+      "sha256": "eb8cfcaf81eca548463b91ec461e6f51725d264a7d486575c148fb56d775c8f3",
+      "source_page": "https://www.sounders.se/pressmaterial/",
+      "download_url": "https://www.sounders.se/wp-content/uploads/2022/01/sounderslogga-orginal-stor-.png",
+      "original_name": "sounderslogga-orginal-stor-.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Sounders-med-Henke-2022.jpg",
+      "category": "Pressbilder",
+      "bytes": 1844820,
+      "dimensions": [
+        1748,
+        2480
+      ],
+      "sha256": "bed6dcabd6f102badadaa7bcf477741de2282173519500409a0c48e12c2d7f37",
+      "source_page": "https://www.sounders.se/pressmaterial/",
+      "download_url": "https://www.sounders.se/wp-content/uploads/2023/05/Sounders-med-Henke-2022.jpg",
+      "original_name": "Sounders-med-Henke-2022.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

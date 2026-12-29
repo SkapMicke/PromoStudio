@@ -1,0 +1,48 @@
+{
+  "band": "Ingez",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 6,
+  "website": "http://www.ingez.se/",
+  "facebook": null,
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.ingez.se/",
+    "http://ingez.se/om-oss",
+    "http://ingez.se/kontakt"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/87db3bcb-d5bb-4dde-bf13-2884f32964ca.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 334420,
+      "dimensions": [
+        559,
+        372
+      ],
+      "sha256": "1d4a4e97b5b7a3c845af5fff1df1b42a4f6b91392e02fa77959a52dce6ded561",
+      "source_page": "http://www.ingez.se/",
+      "download_url": "http://files.builder.misssite.com/87/db/87db3bcb-d5bb-4dde-bf13-2884f32964ca.jpg",
+      "original_name": "87db3bcb-d5bb-4dde-bf13-2884f32964ca.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/9ba261fb-27f5-48e5-9e2d-f41a5647f274.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 59172,
+      "dimensions": [
+        330,
+        372
+      ],
+      "sha256": "38660681484edf4e5a13b3a33062a1f0534bc5073b798251a41cf31f45b17f6f",
+      "source_page": "http://www.ingez.se/",
+      "download_url": "http://files.builder.misssite.com/9b/a2/9ba261fb-27f5-48e5-9e2d-f41a5647f274.jpg",
+      "original_name": "9ba261fb-27f5-48e5-9e2d-f41a5647f274.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

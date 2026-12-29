@@ -1,0 +1,13 @@
+SDM AutoPromo – Pressmaterial 2027
+Genomgång 29 december 2026
+Samtliga 212 band och artister från användarens dansprogram har en egen mapp.
+59 band har nedladdat pressmaterial; 36 har endast separat presentationsmaterial, 117 saknar verifierat nedladdat material.
+178 filer i Pressbilder; 331 pressfiler totalt och 49 presentationsfiler.
+Pressbilder: publicerat press-/arrangörsmaterial.
+Logotyper: logotyper från press-/arrangörsmaterial.
+Affischer_och_pressdokument: affischer, PDF, pressinformation och annan närliggande originalfil.
+Presentationsmaterial_EJ_bekraftat_press: offentliga artist-/arrangörsbilder som inte har bekräftats som fria pressbilder. Kontakta rättighetshavaren före användning.
+KALLOR.json innehåller filers ursprung, kontrolluppgifter och länkar; saknade pressfiler redovisas tydligt.
+Inga ansikten, färger, kläder eller motiv har ändrats. Vissa bilder är hämtade från äldre pressmaterial; verifiera aktualitet och medlemsuppsättning. Dubbletter och generiska/ovidkommande bilder har sorterats bort. Ett fåtal ursprungliga bildfiler har extraherats ur offentliga press-PDF:er.
+VIKTIGT: offentlig nedladdning innebär inte obegränsad rätt att använda, publicera eller bearbeta bilden. Kontrollera fotografkreditering och det specifika tillståndet. LS TonArt tillåter pressbilder i ursprunglig form för marknadsföring av aktuellt evenemang och beskärning/formatanpassning, men förbjuder AI-bearbetning/manipulation som ändrar motivets utseende. Se https://www.ls-tonart.se/kontakt/viktig-information.
+Huvudkällor: https://www.danslogen.se/dansband/alla, https://www.nojeskallan.se/, https://www.ls-tonart.se/vara-band/, bandens egna pressidor samt identifierade artistbokningssidor.

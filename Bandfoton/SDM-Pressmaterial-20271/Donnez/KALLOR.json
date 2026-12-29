@@ -1,0 +1,131 @@
+{
+  "band": "Donnez",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 35,
+  "website": "http://www.donnez.se/",
+  "facebook": "https://www.facebook.com/donnez.band/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.donnez.se/pressbilder",
+    "http://www.donnez.se/",
+    "http://www.donnez.se/pressbilder",
+    "http://www.donnez.se/bandet",
+    "http://www.donnez.se/bokning",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/JL8_5832-Redigera-Redigera-Redigera.jpg",
+      "category": "Pressbilder",
+      "bytes": 6303474,
+      "dimensions": [
+        4096,
+        2731
+      ],
+      "sha256": "e7002ffd7d3a16c8516256e4a50bd98036959723b7adaf9e1b219a4f5b48aeac",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/JL8_5832-Redigera-Redigera-Redigera.jpg",
+      "original_name": "JL8_5832-Redigera-Redigera-Redigera.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/JL8_5819-Redigera-Redigera-Redigera-Redigera.jpg",
+      "category": "Pressbilder",
+      "bytes": 6392402,
+      "dimensions": [
+        4096,
+        2730
+      ],
+      "sha256": "2a69d942d748d221c51039dd09eb8393c534e6ca5697dd1182ef317a0343cbcc",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/JL8_5819-Redigera-Redigera-Redigera-Redigera.jpg",
+      "original_name": "JL8_5819-Redigera-Redigera-Redigera-Redigera.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/bara-namnet-high-res.png",
+      "category": "Logotyper",
+      "bytes": 249988,
+      "dimensions": [
+        1874,
+        546
+      ],
+      "sha256": "d1e16367e69e452b212ed8c9a649988b8fb164b5f46f4321f28f48936d130ed1",
+      "source_page": "https://www.donnez.se/pressbilder",
+      "download_url": "https://www.donnez.se/files/galleri/bara-namnet-high-res.png",
+      "original_name": "bara-namnet-high-res.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/pressbildutanlogga.jpg",
+      "category": "Pressbilder",
+      "bytes": 618625,
+      "dimensions": [
+        2048,
+        1366
+      ],
+      "sha256": "ccd0d9f45dcca21f70f73cb3d2826e34b6dce605ee4ffeb6b5602787e9d9f42e",
+      "source_page": "https://www.donnez.se/pressbilder",
+      "download_url": "https://www.donnez.se/files/galleri/pressbildutanlogga.jpg",
+      "original_name": "pressbildutanlogga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/pressbildmedlogga.jpg",
+      "category": "Pressbilder",
+      "bytes": 3213348,
+      "dimensions": [
+        4132,
+        5073
+      ],
+      "sha256": "7a16a12560baf68eb34db409f46fcf8bcd13efeda82eae1de3bd29e2957202b3",
+      "source_page": "https://www.donnez.se/pressbilder",
+      "download_url": "https://www.donnez.se/files/galleri/pressbildmedlogga.jpg",
+      "original_name": "pressbildmedlogga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/donnez-logga-ra-tt.png",
+      "category": "Logotyper",
+      "bytes": 294632,
+      "dimensions": [
+        1000,
+        563
+      ],
+      "sha256": "76dfb34757b073729db0ecb2c00fca807d77c3863cbe8c7b463c8a9d276d0fb4",
+      "source_page": "https://www.donnez.se/pressbilder",
+      "download_url": "https://www.donnez.se/thumbs/1000x750r/galleri/donnez-logga-ra-tt.png",
+      "original_name": "donnez-logga-ra-tt.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/bara-logga-high-res.png",
+      "category": "Logotyper",
+      "bytes": 224752,
+      "dimensions": [
+        1000,
+        417
+      ],
+      "sha256": "7c7c4925d04437244f86656d7bdd05952cfc48cefcee6511bff4fc966d5f2dc1",
+      "source_page": "https://www.donnez.se/pressbilder",
+      "download_url": "https://www.donnez.se/thumbs/1000x750r/galleri/bara-logga-high-res.png",
+      "original_name": "bara-logga-high-res.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

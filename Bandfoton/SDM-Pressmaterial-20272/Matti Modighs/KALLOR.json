@@ -1,0 +1,36 @@
+{
+  "band": "Matti Modighs",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 2,
+  "website": null,
+  "facebook": "https://www.facebook.com/groups/1621551891445296/user/718238858/",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://eventzone.se/matti-modighs-orkester",
+      "source_url": "https://eventzone.se/matti-modighs-orkester"
+    }
+  ],
+  "checked_source_pages": [
+    "https://eventzone.se/matti-modighs-orkester"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/vgbwvilionbjcyo1tja4.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 76827,
+      "dimensions": [
+        700,
+        525
+      ],
+      "sha256": "d6ca5d4e78ee37190a1db094c1ab24f824b166d468917058c979c83f0174f37c",
+      "source_page": "https://eventzone.se/matti-modighs-orkester",
+      "download_url": "https://res.cloudinary.com/db2o7exxf/image/upload/c_fill,e_sharpen:100,f_auto,fl_strip_profile,g_faces:center,h_525,q_auto:good,w_700/v1736671271/vgbwvilionbjcyo1tja4?_a=BACMTiAE",
+      "original_name": "vgbwvilionbjcyo1tja4.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

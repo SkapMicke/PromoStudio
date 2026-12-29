@@ -1,0 +1,79 @@
+{
+  "band": "PHs",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 42,
+  "website": "https://www.perhakans.se/",
+  "facebook": "https://www.facebook.com/PHsdans/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.perhakans.se/",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/phs_1500x1000.png",
+      "category": "Pressbilder",
+      "bytes": 1541743,
+      "dimensions": [
+        1500,
+        1000
+      ],
+      "sha256": "a40592a625953f812b9afa20e2ecbb5c1866e82d355251152983353da15ec497",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/phs_1500x1000.png",
+      "original_name": "phs_1500x1000.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/fb_1920x1005.jpg",
+      "category": "Pressbilder",
+      "bytes": 469931,
+      "dimensions": [
+        1920,
+        1005
+      ],
+      "sha256": "01789b4e0b6f93324aa8104619965c6cbadf8b7ab59c74bb43d226f33f6a9908",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/fb_1920x1005.jpg",
+      "original_name": "fb_1920x1005.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/phs_1500x1000_ejlogga.png",
+      "category": "Pressbilder",
+      "bytes": 1411089,
+      "dimensions": [
+        1500,
+        1000
+      ],
+      "sha256": "628687e1d836f9a7d1007a5f7468c7b376a3ad7db7026ca5f9223c9604762365",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/phs_1500x1000_ejlogga.png",
+      "original_name": "phs_1500x1000_ejlogga.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logga2025_1500x1500.png",
+      "category": "Logotyper",
+      "bytes": 235992,
+      "dimensions": [
+        1500,
+        1500
+      ],
+      "sha256": "8065e2a66d7d7c1ee9681b671c9e60e1a09529555ee91f0f3ec6ac9e6fd0e58d",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/logga2025_1500x1500.png",
+      "original_name": "logga2025_1500x1500.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

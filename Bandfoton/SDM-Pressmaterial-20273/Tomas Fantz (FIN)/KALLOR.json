@@ -1,0 +1,116 @@
+{
+  "band": "Tomas Fantz (FIN)",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 5,
+  "website": "http://tomasfantz.fi/",
+  "facebook": "https://www.facebook.com/TomasFantz/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://tomasfantz.fi/",
+    "https://magnumlive.fi/sv/esiintyjat/tomas-fantz/",
+    "https://magnumlive.fi/esiintyjat/tomas-fantz/",
+    "http://tomasfantz.fi/pressmaterial/",
+    "http://tomasfantz.fi/bandet/",
+    "http://tomasfantz.fi/videoklipp/",
+    "http://tomasfantz.fi/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/TFZ-2025-b-med-bakgrund.png",
+      "category": "Pressbilder",
+      "bytes": 1030435,
+      "dimensions": [
+        650,
+        900
+      ],
+      "sha256": "9e0e7d1dd5b29aa3ca7cc1a24a0caaae23889f29a4b60e13994402af30dc26f1",
+      "source_page": "http://tomasfantz.fi/pressmaterial/",
+      "download_url": "http://tomasfantz.fi/wp-content/uploads/2025/04/TFZ-2025-b-med-bakgrund.png",
+      "original_name": "TFZ-2025-b-med-bakgrund.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/DSC03339-scaled.png",
+      "category": "Pressbilder",
+      "bytes": 3593885,
+      "dimensions": [
+        2560,
+        1922
+      ],
+      "sha256": "d18c1dec3dcaf89d153b1bbaa980926078e6638139d0f9abfe290f2715d623f9",
+      "source_page": "http://tomasfantz.fi/pressmaterial/",
+      "download_url": "http://tomasfantz.fi/wp-content/uploads/2025/04/DSC03339-scaled.png",
+      "original_name": "DSC03339-scaled.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/DSC03354-scaled.png",
+      "category": "Pressbilder",
+      "bytes": 3379435,
+      "dimensions": [
+        2560,
+        1922
+      ],
+      "sha256": "c50da977c97406240755c4d12a8526ee92966667607cb6f45bc1ded2cee0a00a",
+      "source_page": "http://tomasfantz.fi/pressmaterial/",
+      "download_url": "http://tomasfantz.fi/wp-content/uploads/2025/04/DSC03354-scaled.png",
+      "original_name": "DSC03354-scaled.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Tomas-Fantz_Logo_3D_RGB_Bla-2.png",
+      "category": "Logotyper",
+      "bytes": 54721,
+      "dimensions": [
+        1080,
+        513
+      ],
+      "sha256": "2ea67efbb82067217d6150f4317d955638fd647a778beb260baaf353add83827",
+      "source_page": "http://tomasfantz.fi/pressmaterial/",
+      "download_url": "http://tomasfantz.fi/wp-content/uploads/2024/03/Tomas-Fantz_Logo_3D_RGB_Bla-2.png",
+      "original_name": "Tomas-Fantz_Logo_3D_RGB_Bla-2.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Tomas-Fantz_Logo_3D_RGB_Ljus-1.png",
+      "category": "Logotyper",
+      "bytes": 36215,
+      "dimensions": [
+        1080,
+        513
+      ],
+      "sha256": "55ec204e8eb42dedb9a18b866b16219a6b58d51907631e5feb721b1df45d2b30",
+      "source_page": "http://tomasfantz.fi/pressmaterial/",
+      "download_url": "http://tomasfantz.fi/wp-content/uploads/2024/03/Tomas-Fantz_Logo_3D_RGB_Ljus-1.png",
+      "original_name": "Tomas-Fantz_Logo_3D_RGB_Ljus-1.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/tomas_fantz22kp.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 281106,
+      "dimensions": [
+        1198,
+        631
+      ],
+      "sha256": "c4fc4d04dcb80642ddc47f139afd66fa82e3ddbbaf7689378fc7720c9abc65d0",
+      "source_page": "https://magnumlive.fi/sv/esiintyjat/tomas-fantz/",
+      "download_url": "https://magnumlive.fi/wp-content/uploads/tomas_fantz22kp.jpeg",
+      "original_name": "tomas_fantz22kp.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

@@ -1,0 +1,129 @@
+{
+  "band": "Engdahls",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 78,
+  "website": "http://engdahls.info/",
+  "facebook": "https://www.facebook.com/bandetengdahls/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://engdahls.info/",
+    "https://engdahls.info/press",
+    "https://engdahls.info/kontakt",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/engdahls_press2022_2.jpg",
+      "category": "Pressbilder",
+      "bytes": 2465857,
+      "dimensions": [
+        3307,
+        3307
+      ],
+      "sha256": "05dffe7962812145e9b2cb39d5c5852222d3d1cee1a6b6f4a5c6cc03e98d5613",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/engdahls_press2022_2.jpg",
+      "original_name": "engdahls_press2022_2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Engdahls2022-pressbild_ejlogga.jpg",
+      "category": "Pressbilder",
+      "bytes": 8252011,
+      "dimensions": [
+        4429,
+        3000
+      ],
+      "sha256": "299b60784db6094b8a4d5c831689083275049c3a3cfe3b180355e72bec53b15a",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Engdahls2022-pressbild_ejlogga.jpg",
+      "original_name": "Engdahls2022-pressbild_ejlogga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Engdahls-logga.jpg",
+      "category": "Logotyper",
+      "bytes": 179756,
+      "dimensions": [
+        3508,
+        1036
+      ],
+      "sha256": "edf58fc8e983474fb3985423678b8a035b179b2a32933e7c1b28ca7f387e6cfc",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Engdahls-logga.jpg",
+      "original_name": "Engdahls-logga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/7fd1cb24-e734-431e-abc4-87338c400458.png",
+      "category": "Logotyper",
+      "bytes": 84484,
+      "dimensions": [
+        1754,
+        518
+      ],
+      "sha256": "58276da0853c205dca94483fc613ccba9dd2b481023dcef36fe87051031a7308",
+      "source_page": "https://engdahls.info/press",
+      "download_url": "https://files.builder.misssite.com/7f/d1/7fd1cb24-e734-431e-abc4-87338c400458.png",
+      "original_name": "7fd1cb24-e734-431e-abc4-87338c400458.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/59a8107b-3420-4038-a236-d976199b89ed.jpg",
+      "category": "Pressbilder",
+      "bytes": 1884549,
+      "dimensions": [
+        4835,
+        3275
+      ],
+      "sha256": "aaec2ac2db4c7a29383b104dcefbca4e558ca4e47d46713eefea5a5839088650",
+      "source_page": "https://engdahls.info/press",
+      "download_url": "https://files.builder.misssite.com/59/a8/59a8107b-3420-4038-a236-d976199b89ed.jpg",
+      "original_name": "59a8107b-3420-4038-a236-d976199b89ed.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/173e8479-a503-4839-947a-864fd8629c59.jpg",
+      "category": "Pressbilder",
+      "bytes": 844314,
+      "dimensions": [
+        3000,
+        3000
+      ],
+      "sha256": "038581cba514ed2c18fce0b3d9197da0207bab78466bcd56514a4931458af175",
+      "source_page": "https://engdahls.info/press",
+      "download_url": "https://files.builder.misssite.com/17/3e/173e8479-a503-4839-947a-864fd8629c59.jpg",
+      "original_name": "173e8479-a503-4839-947a-864fd8629c59.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/67ddbd61-85d3-423d-9707-1c62913a2933.jpg",
+      "category": "Logotyper",
+      "bytes": 329031,
+      "dimensions": [
+        3508,
+        1036
+      ],
+      "sha256": "010470c7c6d13657aea38c4cdb55e09288e29cc63f029acdaa65da1a122c703b",
+      "source_page": "https://engdahls.info/press",
+      "download_url": "https://files.builder.misssite.com/67/dd/67ddbd61-85d3-423d-9707-1c62913a2933.jpg",
+      "original_name": "67ddbd61-85d3-423d-9707-1c62913a2933.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

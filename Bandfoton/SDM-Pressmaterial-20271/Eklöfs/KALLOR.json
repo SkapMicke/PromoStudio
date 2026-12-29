@@ -1,0 +1,44 @@
+{
+  "band": "Eklöfs",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 29,
+  "website": "http://www.eklofs.com/",
+  "facebook": "https://www.facebook.com/patrick.eklof",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.eklofs.com/",
+    "http://www.eklofs.com/press.html"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/eklofsA3.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 1289585,
+      "dimensions": null,
+      "sha256": "b1e410629d7e3a1a134422878bf8945563b69bf0eed694d0014ec04b650909c9",
+      "source_page": "http://www.eklofs.com/press.html",
+      "download_url": "http://www.eklofs.com/eklofsA3.pdf",
+      "original_name": "eklofsA3.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logganSTOR.jpg",
+      "category": "Logotyper",
+      "bytes": 170611,
+      "dimensions": [
+        2362,
+        610
+      ],
+      "sha256": "8af8b1aa3dc68766ceed4a82a48b5add8db45ad0b9a57c6a486a2df4186b2ca3",
+      "source_page": "http://www.eklofs.com/press.html",
+      "download_url": "http://www.eklofs.com/logganSTOR.jpg",
+      "original_name": "logganSTOR.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

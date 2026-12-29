@@ -1,0 +1,96 @@
+{
+  "band": "Tommys",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 6,
+  "website": "http://www.tommys-musik.fi/",
+  "facebook": "https://www.facebook.com/Tommys-Official-190424077699333/?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.tommys-musik.fi/",
+    "http://www.tommys-musik.fi/press.php",
+    "http://www.tommys-musik.fi/medlemmar.php",
+    "http://www.tommys-musik.fi/media.php",
+    "http://www.tommys-musik.fi/kontakt.php",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/final_tommys_montage_stor_logo_21.2.2023.jpg",
+      "category": "Pressbilder",
+      "bytes": 16016634,
+      "dimensions": [
+        5906,
+        8268
+      ],
+      "sha256": "8c18ea6bc0a0a9b4313a24fbc64f360ce98812ebf9062933ac64497cb14f743b",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/final_tommys_montage_stor_logo_21.2.2023.jpg",
+      "original_name": "final_tommys_montage_stor_logo_21.2.2023.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/final_tommys_montage_utan_logo_21.2.2024.jpg",
+      "category": "Pressbilder",
+      "bytes": 14296703,
+      "dimensions": [
+        5906,
+        8268
+      ],
+      "sha256": "afa3a8220b7be2916b66d425e930310efc56b963b791586cfbc7b4f17384acba",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/final_tommys_montage_utan_logo_21.2.2024.jpg",
+      "original_name": "final_tommys_montage_utan_logo_21.2.2024.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Tommys.pdf",
+      "category": "Logotyper",
+      "bytes": 21534,
+      "dimensions": null,
+      "sha256": "1e63cd00427bbb7beec8cbe15d10e8abcb85e43c41b61c35098fb89b6909a1b0",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Tommys.pdf",
+      "original_name": "Tommys.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press_tommys.jpg",
+      "category": "Pressbilder",
+      "bytes": 7694131,
+      "dimensions": [
+        3888,
+        3267
+      ],
+      "sha256": "a48b85cd448ee3b42ed517756ac56faff8c13fd21605f765b96f56de05860e2e",
+      "source_page": "http://www.tommys-musik.fi/press.php",
+      "download_url": "http://www.tommys-musik.fi/press_tommys.jpg",
+      "original_name": "press_tommys.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press_tommys2.jpg",
+      "category": "Pressbilder",
+      "bytes": 5963992,
+      "dimensions": [
+        3888,
+        2885
+      ],
+      "sha256": "39bcff82d925d3a1839429732583d13527df8c6106cdbc3aa5dfc6e80bdb0818",
+      "source_page": "http://www.tommys-musik.fi/press.php",
+      "download_url": "http://www.tommys-musik.fi/press_tommys2.jpg",
+      "original_name": "press_tommys2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

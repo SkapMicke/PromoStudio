@@ -1,0 +1,15 @@
+{
+  "name": "sdm-autopromo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "generate:events": "node lib/build-events.js",
+    "generate:press": "node lib/build-press.js",
+    "dev:vercel": "npx vercel dev"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

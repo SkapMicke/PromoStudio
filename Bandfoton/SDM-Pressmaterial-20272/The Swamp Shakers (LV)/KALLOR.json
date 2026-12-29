@@ -1,0 +1,47 @@
+{
+  "band": "The Swamp Shakers (LV)",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": "https://www.facebook.com/PeteAndersonAndTheSwampShakers/",
+  "profiles": [
+    {
+      "type": "egen Bandcamp-profil",
+      "url": "https://theswampshakers.bandcamp.com/",
+      "source_url": "https://theswampshakers.bandcamp.com/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://gigmit-production.s3.amazonaws.com/uploads/media_item/1152591/The_Swamp_Shakers_BAND_info.pdf",
+    "https://houseofblues.se/wp-content/uploads/2023/04/The-Swamp-Shakers-BAND-info.pdf"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/The_Swamp_Shakers_BAND_info.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 878983,
+      "dimensions": null,
+      "sha256": "caeb16e1ea871f1bec26351da37a90a20a9e95cc574cc20216384461d43127d9",
+      "source_page": "https://gigmit-production.s3.amazonaws.com/uploads/media_item/1152591/The_Swamp_Shakers_BAND_info.pdf",
+      "download_url": "https://gigmit-production.s3.amazonaws.com/uploads/media_item/1152591/The_Swamp_Shakers_BAND_info.pdf",
+      "original_name": "The_Swamp_Shakers_BAND_info.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/The-Swamp-Shakers-BAND-info.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 362651,
+      "dimensions": null,
+      "sha256": "40510042afe3b655aa72c16e03ff6a4e817a76f046160af2d16c425b9c618b29",
+      "source_page": "https://houseofblues.se/wp-content/uploads/2023/04/The-Swamp-Shakers-BAND-info.pdf",
+      "download_url": "https://houseofblues.se/wp-content/uploads/2023/04/The-Swamp-Shakers-BAND-info.pdf",
+      "original_name": "The-Swamp-Shakers-BAND-info.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

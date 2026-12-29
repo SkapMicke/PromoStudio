@@ -1,0 +1,44 @@
+{
+  "band": "Lasse Sigfridsson",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "http://www.lassesigfridsson.se/",
+  "facebook": "https://www.facebook.com/Lasse-Sigfridsson-135003076558257/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.lassesigfridsson.se/",
+    "https://www.nojeskallan.se/artister-k-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/lassepress.jpg",
+      "category": "Pressbilder",
+      "bytes": 6505227,
+      "dimensions": [
+        4288,
+        2848
+      ],
+      "sha256": "a01603f4ccb603aa2a31b55c1dacd76dbc81b00a5a482b4bf332881584b3079d",
+      "source_page": "https://www.nojeskallan.se/artister-k-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/lassepress.jpg",
+      "original_name": "lassepress.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/lassefredriksson_logo2.pdf",
+      "category": "Logotyper",
+      "bytes": 1812210,
+      "dimensions": null,
+      "sha256": "ee05f90d45ac22f64212b81ae82a9d8d4436c51030315a517028fb9711650816",
+      "source_page": "https://www.nojeskallan.se/artister-k-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/lassefredriksson_logo2.pdf",
+      "original_name": "lassefredriksson_logo2.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

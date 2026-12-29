@@ -1,0 +1,243 @@
+{
+  "band": "Larz Kristerz",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 8,
+  "website": "https://larzkristerz.com/boka-larz-kristerz/",
+  "facebook": "https://www.facebook.com/LarzKristerz/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://larzkristerz.com/pressbilder/",
+    "https://larzkristerz.com/boka-larz-kristerz/",
+    "https://larzkristerz.com/pressbild-vit/",
+    "https://larzkristerz.com/kontakt/",
+    "https://larzkristerz.com/nojeskallan/",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/L-K-pressbild-2022-StUende-med-namn-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 697623,
+      "dimensions": [
+        2560,
+        1706
+      ],
+      "sha256": "25bfed3db253ca10e9e4a626714a35c1739b899b9ca5be11fef52f588bf85166",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/L-K-pressbild-2022-StUende-med-namn-scaled.jpg",
+      "original_name": "L-K-pressbild-2022-StUende-med-namn-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/L-K-pressbild-2022-StUende-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 563647,
+      "dimensions": [
+        2560,
+        1706
+      ],
+      "sha256": "da6ca727b2b3fd00a23ce55c18b5eec20ee0124614daee12acefdac3fe7113e6",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/L-K-pressbild-2022-StUende-scaled.jpg",
+      "original_name": "L-K-pressbild-2022-StUende-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/L-K-pressbild-2022-StUende-med-ritt-namn-svartvit-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 739725,
+      "dimensions": [
+        2560,
+        1706
+      ],
+      "sha256": "15454ab818d095aa1d0be95487a1f88c0f945926bb9125240a62d7dead08a438",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/L-K-pressbild-2022-StUende-med-ritt-namn-svartvit-scaled.jpg",
+      "original_name": "L-K-pressbild-2022-StUende-med-ritt-namn-svartvit-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Larz_Kristerz_logotyp-1.png",
+      "category": "Logotyper",
+      "bytes": 998334,
+      "dimensions": [
+        2280,
+        690
+      ],
+      "sha256": "08f50c4c47d901104fb83d1d197b0e39faa09e60a22541a29c611a90a98e1c1b",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Larz_Kristerz_logotyp-1.png",
+      "original_name": "Larz_Kristerz_logotyp-1.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Larz_Kristerz_logotyp-2.png",
+      "category": "Logotyper",
+      "bytes": 949093,
+      "dimensions": [
+        1433,
+        954
+      ],
+      "sha256": "29dec492cefb47911d8feff751e13a03bb594ea9ea54846d212c2b9557feafc4",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Larz_Kristerz_logotyp-2.png",
+      "original_name": "Larz_Kristerz_logotyp-2.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/LK-SP-2023-1.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 1001743,
+      "dimensions": [
+        842,
+        565
+      ],
+      "sha256": "f192788f588e660339af47abfe28d3ea96cd9290d4dfd4abfa72c7ff5ca1850c",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2024/07/LK-SP-2023-1.jpg",
+      "original_name": "LK-SP-2023-1.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Larz-Kristerz-logga-2026-vit-scaled.png",
+      "category": "Logotyper",
+      "bytes": 1755131,
+      "dimensions": [
+        2560,
+        853
+      ],
+      "sha256": "821d9186de3deff7a9b4bcb24df8645348ef311c3bf0f4428cdc320458cc3c8f",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2026/09/Larz-Kristerz-logga-2026-vit-scaled.png",
+      "original_name": "Larz-Kristerz-logga-2026-vit-scaled.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/LK-JPEG-5000-x-3000.jpg",
+      "category": "Pressbilder",
+      "bytes": 5114906,
+      "dimensions": [
+        5000,
+        3000
+      ],
+      "sha256": "2edb8c21a70d21ddd86b447c5cc0e6f973df6243b6d04ee0c8c005581359616d",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2025/11/LK-JPEG-5000-x-3000.jpg",
+      "original_name": "LK-JPEG-5000-x-3000.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/LK-2025-transparent.png",
+      "category": "Pressbilder",
+      "bytes": 11804823,
+      "dimensions": [
+        5000,
+        3000
+      ],
+      "sha256": "07bcd53f12ab0c00e611f026f95b0376fbb5e0584bfac0df4a356a9cc1bb33fb",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2025/11/LK-2025-transparent.png",
+      "original_name": "LK-2025-transparent.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/FREDRIK-LARZ-KRISTERZ.png",
+      "category": "Pressbilder",
+      "bytes": 2342995,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "b48a9aba9aa7497b1475b22ae1e791439ee0ab3902793a0a987c1842c295b508",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2025/09/FREDRIK-LARZ-KRISTERZ.png",
+      "original_name": "FREDRIK-LARZ-KRISTERZ.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/KENT-LARZ-KRISTERZ.png",
+      "category": "Pressbilder",
+      "bytes": 2341735,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "c4dc3845eac7a5ced22d2e25728135e9ae29a6e8041647f931a9d1fabd815fa1",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2019/02/KENT-LARZ-KRISTERZ.png",
+      "original_name": "KENT-LARZ-KRISTERZ.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/PETER-LARZ-KRISTERZ.png",
+      "category": "Pressbilder",
+      "bytes": 2053489,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "bf46af393d15023f768776f6efbb7be5ae2ccad30954f4e078b2429aaa2ecd35",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2019/02/PETER-LARZ-KRISTERZ.png",
+      "original_name": "PETER-LARZ-KRISTERZ.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/SOSA-LARZ-KRISTERZ.png",
+      "category": "Pressbilder",
+      "bytes": 2142922,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "655e58c9a1853accaf43f608c2a4d53601bd2c6442fd7cd946b02fd91b30a245",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2019/02/SOSA-LARZ-KRISTERZ.png",
+      "original_name": "SOSA-LARZ-KRISTERZ.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ANDERS-LARZ-KRISTERZ.png",
+      "category": "Pressbilder",
+      "bytes": 2190679,
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "sha256": "afb3ca64a2fdb2fcb8a309229adb69947aa599ff555b8bde6a192784dc0d2780",
+      "source_page": "https://larzkristerz.com/pressbilder/",
+      "download_url": "https://larzkristerz.com/wp-content/uploads/2019/02/ANDERS-LARZ-KRISTERZ.png",
+      "original_name": "ANDERS-LARZ-KRISTERZ.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

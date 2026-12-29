@@ -1,0 +1,38 @@
+{
+  "band": "Royz Rollerz",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 4,
+  "website": "https://royzrollerz.com/",
+  "facebook": "https://www.facebook.com/profile.php?id=61576308816696",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.cmg-live.com/royzrollerz",
+      "source_url": "https://www.cmg-live.com/royzrollerz"
+    }
+  ],
+  "checked_source_pages": [
+    "https://royzrollerz.com/",
+    "https://www.cmg-live.com/royzrollerz",
+    "https://royzrollerz.com/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/GRUPP_SOFFA5_cred_OSKAR_ENMALM.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1337359,
+      "dimensions": [
+        980,
+        622
+      ],
+      "sha256": "cf8d4fa4714708866f5f450cc22dc6ca9f331029f7d24d6c98022746bbfd41f0",
+      "source_page": "https://www.cmg-live.com/royzrollerz",
+      "download_url": "https://static.wixstatic.com/media/0bdb16_716019fb92a541aea357ee0bd726aad4~mv2.png/v1/crop/x_0,y_518,w_3574,h_2269/fill/w_980,h_622,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/GRUPP_SOFFA5_cred_OSKAR_ENMALM.png",
+      "original_name": "GRUPP_SOFFA5_cred_OSKAR_ENMALM.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,95 @@
+{
+  "band": "Matz Bladhs",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 34,
+  "website": "http://www.matz-bladhs.se/",
+  "facebook": "https://www.facebook.com/matzbladhs/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.matz-bladhs.se/gallery_83.html",
+    "https://www.matz-bladhs.se/files/Pressrelease_Matz_Bladhs_Leende_Dansmusik_2012.pdf",
+    "http://www.matz-bladhs.se/",
+    "https://www.matz-bladhs.se/empty_11.html",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/MB_hosten-23.jpg",
+      "category": "Pressbilder",
+      "bytes": 1133371,
+      "dimensions": [
+        1350,
+        1080
+      ],
+      "sha256": "a85bcdeeb3967640a63f43223300d056ff95ce3f5080e8fb1892831cf30b7fae",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/MB_hosten-23.jpg",
+      "original_name": "MB_hosten-23.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Guldlogga.png",
+      "category": "Logotyper",
+      "bytes": 4533262,
+      "dimensions": [
+        4335,
+        1401
+      ],
+      "sha256": "5b189761b3fcf6a818da44f62b0b36db8977331833c09048a64c6e29d5ff463a",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Guldlogga.png",
+      "original_name": "Guldlogga.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Guldlogga.jpg",
+      "category": "Logotyper",
+      "bytes": 2887704,
+      "dimensions": [
+        4335,
+        1401
+      ],
+      "sha256": "3e4919f11a48ee4be25b5875da43d96096b96b23005f1272265050401188042d",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Guldlogga.jpg",
+      "original_name": "Guldlogga.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/Pressrelease_Matz_Bladhs_Leende_Dansmusik_2012.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 7446609,
+      "dimensions": null,
+      "sha256": "c25a2b1a128659bbd46f17e654931e8a7b22939151319ebf95df384394a258c5",
+      "source_page": "https://www.matz-bladhs.se/files/Pressrelease_Matz_Bladhs_Leende_Dansmusik_2012.pdf",
+      "download_url": "https://www.matz-bladhs.se/files/Pressrelease_Matz_Bladhs_Leende_Dansmusik_2012.pdf",
+      "original_name": "Pressrelease_Matz_Bladhs_Leende_Dansmusik_2012.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Guldlogga_anpassad_22.png",
+      "category": "Logotyper",
+      "bytes": 187769,
+      "dimensions": [
+        800,
+        194
+      ],
+      "sha256": "74fa632f53450c8dfc7fac69a465344dc84b145b0263f87724d334b50df557b5",
+      "source_page": "https://www.matz-bladhs.se/gallery_83.html",
+      "download_url": "https://www.matz-bladhs.se/files/Guldlogga_anpassad_22.png",
+      "original_name": "Guldlogga_anpassad_22.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

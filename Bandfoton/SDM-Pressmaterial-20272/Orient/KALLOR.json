@@ -1,0 +1,73 @@
+{
+  "band": "Orient",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 51,
+  "website": "https://www.orientorkester.se/",
+  "facebook": "https://www.facebook.com/Orientorkester/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.orientorkester.se/",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/Orient-Affisch-2025-A3--297x420mm-.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 971151,
+      "dimensions": [
+        1414,
+        2000
+      ],
+      "sha256": "ec4a11294e4805887fe72a88a26a534e9ae92046107c823e7108c6f04751f03c",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Orient-Affisch-2025-A3--297x420mm-.jpg",
+      "original_name": "Orient-Affisch-2025-A3--297x420mm-.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/Orient-Affisch-2025--50-x-70-cm-.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 1502425,
+      "dimensions": [
+        1890,
+        2646
+      ],
+      "sha256": "83867945f32186d1ffa3e5c933e2e82ddf5cf30f8faa1a1560a839a903e94ef2",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Orient-Affisch-2025--50-x-70-cm-.jpg",
+      "original_name": "Orient-Affisch-2025--50-x-70-cm-.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Orient_loggo_vit.pdf",
+      "category": "Logotyper",
+      "bytes": 488998,
+      "dimensions": null,
+      "sha256": "baf7ea4ae58481ca73f889b5a88618a10c177e1b6079bfa48311171104b6d2d8",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Orient_loggo_vit.pdf",
+      "original_name": "Orient_loggo_vit.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Orient_loggo_svart.pdf",
+      "category": "Logotyper",
+      "bytes": 488999,
+      "dimensions": null,
+      "sha256": "358c16da249988feaa80d38e2916695f009030799503044ade388f9dc958fa57",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Orient_loggo_svart.pdf",
+      "original_name": "Orient_loggo_svart.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

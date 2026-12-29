@@ -1,0 +1,71 @@
+{
+  "band": "Martinez",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 72,
+  "website": "http://www.martinez.se/",
+  "facebook": "https://www.facebook.com/martinezorkester/",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez"
+    }
+  ],
+  "checked_source_pages": [
+    "http://www.martinez.se/",
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez",
+    "https://www.ls-tonart.se/kontakt/viktig-information",
+    "https://nojesmetro.se/artist/MARTINEZ"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/press_2017_logo.png",
+      "category": "Pressbilder",
+      "bytes": 257695,
+      "dimensions": [
+        2500,
+        694
+      ],
+      "sha256": "5acd10765ab72d7c9a51720a4e3d376c3c95d5b16052036146b52e28b0ae9788",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/press_2017_logo.png?etag=%221c67ce-65bbef83%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=2500,694&quality=85",
+      "original_name": "press_2017_logo.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/Martinez - Promo.jpg",
+      "category": "Pressbilder",
+      "bytes": 799836,
+      "dimensions": [
+        2181,
+        1890
+      ],
+      "sha256": "30ab105c53d2d92d54188489072ddc0c49d56e2a55868da8cd16f7873f3c454c",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Martinez%20-%20Promo.jpg?etag=%221dc868-664f061c%22&sourceContentType=image%2Fjpeg&quality=85",
+      "original_name": "Martinez - Promo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Pressbilder/MARTINEZ - Promo 2.jpg",
+      "category": "Pressbilder",
+      "bytes": 693279,
+      "dimensions": [
+        2500,
+        2500
+      ],
+      "sha256": "528eacc9ba846620615a28fe92574b5edf60b19bda60b37f17720f3974ee4fbd",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/martinez",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/MARTINEZ%20-%20Promo%202.jpg?etag=%221d465f-664f061a%22&sourceContentType=image%2Fjpeg&ignoreAspectRatio&resize=2500,2500&quality=85",
+      "original_name": "MARTINEZ - Promo 2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

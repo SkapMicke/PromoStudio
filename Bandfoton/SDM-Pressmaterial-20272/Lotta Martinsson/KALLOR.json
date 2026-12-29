@@ -1,0 +1,36 @@
+{
+  "band": "Lotta Martinsson",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning under artistnamnet Nancy Martin",
+      "url": "https://www.eventmarket.se/nancy_martin",
+      "source_url": "https://www.eventmarket.se/nancy_martin"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.eventmarket.se/nancy_martin"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/e88c1456bd0c2b5957578b985b4e51b6.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 184048,
+      "dimensions": [
+        720,
+        300
+      ],
+      "sha256": "40f85b161f2016922846786a10933ea232addfedfb401c09aea72690d8eef828",
+      "source_page": "https://www.eventmarket.se/nancy_martin",
+      "download_url": "https://www.eventmarket.se/images/eventmarket/market/e88c1456bd0c2b5957578b985b4e51b6.jpg",
+      "original_name": "e88c1456bd0c2b5957578b985b4e51b6.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,28 @@
+{
+  "band": "Bhonus",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": null,
+  "profiles": [],
+  "checked_source_pages": [],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/1774516234-0c4b64c2-affa-4921-bad3-e60a1d228c7e.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 279514,
+      "dimensions": [
+        1440,
+        1080
+      ],
+      "sha256": "b1a89319bd8287bd27296bc9aa0a1dbac4e7016262866536e159e4fed7e6a699",
+      "source_page": "https://www.nordstan.se/sv/evenemang/bhonus",
+      "download_url": "https://www.datocms-assets.com/138720/1774516234-0c4b64c2-affa-4921-bad3-e60a1d228c7e.jpg?ar64=NDoz&auto=format&crop=focalpoint&fit=crop&fp-x=0.48&fp-y=0.41&q=70&w=1440",
+      "original_name": "1774516234-0c4b64c2-affa-4921-bad3-e60a1d228c7e.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

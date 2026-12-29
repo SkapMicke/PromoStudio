@@ -1,0 +1,47 @@
+{
+  "band": "Cristina Taube med Pelle Olssons orkester",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://www.cristina-taube-med-pelle-olssons-orkester.se/",
+  "facebook": "https://www.facebook.com/CristinaTaubeMedPelleOlssonsOrkester/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.cristina-taube-med-pelle-olssons-orkester.se/",
+    "https://www.cristina-taube-med-pelle-olssons-orkester.se/boka/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Cristina_Taube-Pelle_Olssons_orkester-Karlsbergs_slott-scaled.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 529096,
+      "dimensions": [
+        2560,
+        1440
+      ],
+      "sha256": "2331b094045816020d04202853118a41a30ec0200cfd4955c1161d41ed82c818",
+      "source_page": "https://www.cristina-taube-med-pelle-olssons-orkester.se/",
+      "download_url": "https://www.cristina-taube-med-pelle-olssons-orkester.se/wp-content/uploads/Cristina_Taube-Pelle_Olssons_orkester-Karlsbergs_slott-scaled.jpeg",
+      "original_name": "Cristina_Taube-Pelle_Olssons_orkester-Karlsbergs_slott-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Cristina_Taube_Pelle_Olssons_orkester_solo-medium.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 294270,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "41ab1207aeae1cf9fe92dffa19f5af387e6ba375338592af6ab91f8d8929af7e",
+      "source_page": "https://www.cristina-taube-med-pelle-olssons-orkester.se/",
+      "download_url": "https://www.cristina-taube-med-pelle-olssons-orkester.se/wp-content/uploads/Cristina_Taube_Pelle_Olssons_orkester_solo-medium.jpg",
+      "original_name": "Cristina_Taube_Pelle_Olssons_orkester_solo-medium.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

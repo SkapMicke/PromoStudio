@@ -1,0 +1,20 @@
+{
+  "band": "Höilands",
+  "status": "EJ_HITTAT",
+  "event_count_2027": 20,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://nojesmetro.se/artist/H%C3%B6ilands",
+      "source_url": "https://nojesmetro.se/artist/H%C3%B6ilands"
+    }
+  ],
+  "checked_source_pages": [
+    "https://nojesmetro.se/artist/H%C3%B6ilands",
+    "https://www.nojesmetro.se/artist/H%C3%B6ilands"
+  ],
+  "files": [],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

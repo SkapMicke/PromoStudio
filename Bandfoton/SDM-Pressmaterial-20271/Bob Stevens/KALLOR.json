@@ -1,0 +1,47 @@
+{
+  "band": "Bob Stevens",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 37,
+  "website": "https://bobstevens.se/",
+  "facebook": "https://www.facebook.com/Bob-Stevens-150959454936915/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://bobstevens.se/",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/bob_stevens_press26.jpg",
+      "category": "Pressbilder",
+      "bytes": 1647386,
+      "dimensions": [
+        1920,
+        1280
+      ],
+      "sha256": "683ea9b148ac94507c5a7ed1de7c130d67bba6a64cfaa55c1f633d5660c96a82",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bob_stevens_press26.jpg",
+      "original_name": "bob_stevens_press26.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_2019.png",
+      "category": "Logotyper",
+      "bytes": 4586806,
+      "dimensions": [
+        8067,
+        2930
+      ],
+      "sha256": "5b28759202acfdf191f6cb92ee6094cfdb40141b2888705ef290e20e150d5487",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_2019.png",
+      "original_name": "logo_2019.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

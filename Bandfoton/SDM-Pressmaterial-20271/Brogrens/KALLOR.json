@@ -1,0 +1,48 @@
+{
+  "band": "Brogrens",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 17,
+  "website": "https://www.brogrensdansband.se/",
+  "facebook": "https://www.facebook.com/Brogrens.Dansband",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.brogrensdansband.se/press/",
+    "https://www.brogrensdansband.se/",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/brogrens26.jpg",
+      "category": "Pressbilder",
+      "bytes": 1321561,
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "sha256": "2914ddc1a625fca2d5592a08da0ca058c0c79ad77542713f8a91f65a78506362",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/brogrens26.jpg",
+      "original_name": "brogrens26.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/20260107_110507.jpg",
+      "category": "Pressbilder",
+      "bytes": 553319,
+      "dimensions": [
+        1920,
+        1920
+      ],
+      "sha256": "7e0342415aaacce61bfc3ba65602fa9c0c26b2adf806154d982b4052db1fa5e2",
+      "source_page": "https://www.brogrensdansband.se/press/",
+      "download_url": "https://71d82995a6.clvaw-cdnwnd.com/58bbcb6d3bb431ddf348184d03accc9d/200000241-8c6838c685/20260107_110507.jpeg?ph=71d82995a6",
+      "original_name": "20260107_110507.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

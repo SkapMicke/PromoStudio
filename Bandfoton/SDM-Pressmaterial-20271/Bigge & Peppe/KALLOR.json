@@ -1,0 +1,37 @@
+{
+  "band": "Bigge & Peppe",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 4,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61572868562991",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/bigge-peppe-1",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/bigge-peppe-1"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/bigge-peppe-1",
+    "https://eventzone.se/bigge-peppe"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/tve39nitvxbaiwafckov.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 101507,
+      "dimensions": [
+        700,
+        525
+      ],
+      "sha256": "59e4e4afbd19c2681cb99560ffde91b69c2724a68ac516be7a882245154a6870",
+      "source_page": "https://eventzone.se/bigge-peppe",
+      "download_url": "https://res.cloudinary.com/db2o7exxf/image/upload/c_fill,e_sharpen:100,f_auto,fl_strip_profile,g_faces:center,h_525,q_auto:good,w_700/v1761230136/tve39nitvxbaiwafckov?_a=BACMTiAE",
+      "original_name": "tve39nitvxbaiwafckov.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

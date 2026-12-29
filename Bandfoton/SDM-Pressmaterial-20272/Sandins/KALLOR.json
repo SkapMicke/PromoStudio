@@ -1,0 +1,128 @@
+{
+  "band": "Sandins",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 21,
+  "website": "https://www.sandins.nu/",
+  "facebook": "https://www.facebook.com/dansbandet.sandins",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.sandins.nu/",
+    "https://www.sandins.nu/press/",
+    "https://www.sandins.nu/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/Logo_m_sol_CMYK_effekt(1).png",
+      "category": "Logotyper",
+      "bytes": 870948,
+      "dimensions": [
+        8268,
+        3893
+      ],
+      "sha256": "19bfaac8062793b45fe2c0991bf4031b9b7ee3a20733173d6bd7790d2a5b50f3",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://www.sandins.nu/Logo_m_sol_CMYK_effekt(1).png",
+      "original_name": "Logo_m_sol_CMYK_effekt(1).png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press_rgb-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 672434,
+      "dimensions": [
+        2560,
+        1810
+      ],
+      "sha256": "25f1877e8b0589e2d411e2cb17b3470d31c13bae810f601215ece1a3272be96a",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2016/09/press_rgb-scaled.jpg",
+      "original_name": "press_rgb-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press_cmyk-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 721514,
+      "dimensions": [
+        2560,
+        1810
+      ],
+      "sha256": "150f86e2211117a2615ab144771e1d755a37e37d3b987b2c5959e382558ca77c",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2016/09/press_cmyk-scaled.jpg",
+      "original_name": "press_cmyk-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Sandins_Malung-scaled.jpg",
+      "category": "Pressbilder",
+      "bytes": 418801,
+      "dimensions": [
+        1707,
+        2560
+      ],
+      "sha256": "97bf097f0f00c94d010fef70a57cec426f5fc7513843c52793164cab58f78f92",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2025/03/Sandins_Malung-scaled.jpg",
+      "original_name": "Sandins_Malung-scaled.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Sandins-Sins-guld.png",
+      "category": "Logotyper",
+      "bytes": 120296,
+      "dimensions": [
+        1400,
+        355
+      ],
+      "sha256": "d022b55d91f4a125b80d2df01b7f8afa286182f77c5acdb402cbbb3d243be38d",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2016/09/Sandins-Sins-guld.png",
+      "original_name": "Sandins-Sins-guld.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/sandins_logotype.png",
+      "category": "Logotyper",
+      "bytes": 109429,
+      "dimensions": [
+        754,
+        355
+      ],
+      "sha256": "1de799dbe216309bae1d1dce8d65ac930cb138b395ea5c42377ab61548c38a49",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2016/09/sandins_logotype.png",
+      "original_name": "sandins_logotype.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Motala-9-Juli-nr-3-20220709_Print-59.png",
+      "category": "Pressbilder",
+      "bytes": 4949113,
+      "dimensions": [
+        2048,
+        1281
+      ],
+      "sha256": "658ed80d0bcdb990421ceb565525e53b7bc173145d79fdb7a76e5c057d7ffdde",
+      "source_page": "https://www.sandins.nu/press/",
+      "download_url": "https://usercontent.one/wp/www.sandins.nu/wp-content/uploads/2022/10/Motala-9-Juli-nr-3-20220709_Print-59.png",
+      "original_name": "Motala-9-Juli-nr-3-20220709_Print-59.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

@@ -1,0 +1,222 @@
+{
+  "band": "Micke Ahlgrens",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 35,
+  "website": "http://www.mickeahlgrens.se/",
+  "facebook": "https://www.facebook.com/MickeAhlgrens/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.mickeahlgrens.se/",
+    "https://www.mickeahlgrens.se/press",
+    "https://www.mickeahlgrens.se",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Micke-Ahlgrens-2024-pressbild-med-logo.jpg",
+      "category": "Pressbilder",
+      "bytes": 1703339,
+      "dimensions": [
+        3500,
+        2124
+      ],
+      "sha256": "33796fe38b0c2f489a30657c1a0b82ae823ed1984b3617eba59dfa4dc5396136",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Micke-Ahlgrens-2024-pressbild-med-logo.jpg",
+      "original_name": "Micke-Ahlgrens-2024-pressbild-med-logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Micke-Ahlgrens-2024-pressbild.jpg",
+      "category": "Pressbilder",
+      "bytes": 4500359,
+      "dimensions": [
+        3500,
+        2132
+      ],
+      "sha256": "6ecf87bd793283b1b8bb8feba2800f4a0cd9807a506dad7923fc6aff19c4d8b7",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Micke-Ahlgrens-2024-pressbild.jpg",
+      "original_name": "Micke-Ahlgrens-2024-pressbild.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Micke-Ahlgrens-logo-gul.png",
+      "category": "Logotyper",
+      "bytes": 58472,
+      "dimensions": [
+        1072,
+        430
+      ],
+      "sha256": "d76d94231bc524ca3591422bbb6929319ff1a2ec47a41e5299a7580e999b6b91",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Micke-Ahlgrens-logo-gul.png",
+      "original_name": "Micke-Ahlgrens-logo-gul.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/MickeAhlgrens_logga_RGB.jpg",
+      "category": "Logotyper",
+      "bytes": 521727,
+      "dimensions": [
+        2142,
+        860
+      ],
+      "sha256": "7ae8d319d33b1fead412b7caf7f0e309542ac0233d87b226d6e689aaac53d2c8",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/MickeAhlgrens_logga_RGB.jpg",
+      "original_name": "MickeAhlgrens_logga_RGB.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Micke-Ahlgrens-logo-gul.svg",
+      "category": "Logotyper",
+      "bytes": 16559,
+      "dimensions": null,
+      "sha256": "6851780fbfb4c46874cbddfa5a4652b19f426420ec60d225d2e193ee4dad0db8",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Micke-Ahlgrens-logo-gul.svg",
+      "original_name": "Micke-Ahlgrens-logo-gul.svg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ahlgrens bla kort.jpeg",
+      "category": "Pressbilder",
+      "bytes": 608399,
+      "dimensions": [
+        2500,
+        2087
+      ],
+      "sha256": "c34e40272af0d9faa0878e5b59b655eb049368f957fbf18e97aed042ed7b9d89",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "ahlgrens bla kort.jpeg",
+      "archive_member": "ahlgrens bla kort.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ahlgrens bla.jpeg",
+      "category": "Pressbilder",
+      "bytes": 786503,
+      "dimensions": [
+        2500,
+        2500
+      ],
+      "sha256": "889d643bad4bb5831391b29a38b98121b34c79e0685fe1695779c9576cf6a119",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "ahlgrens bla.jpeg",
+      "archive_member": "ahlgrens bla.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ahlgrens flash kort.jpeg",
+      "category": "Pressbilder",
+      "bytes": 617466,
+      "dimensions": [
+        2500,
+        2117
+      ],
+      "sha256": "45ce15b48a7977c5acc5aed707dfb2b1b0e4cc0dfd3d2972d721f5815a4e5c58",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "ahlgrens flash kort.jpeg",
+      "archive_member": "ahlgrens flash kort.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/ahlgrens vit kort.jpeg",
+      "category": "Pressbilder",
+      "bytes": 590363,
+      "dimensions": [
+        2500,
+        2063
+      ],
+      "sha256": "b49600d1e122202823ba3ea0daf3baa8dcadf7b84fb8a77fc27856c7e3a54ffb",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "ahlgrens vit kort.jpeg",
+      "archive_member": "ahlgrens vit kort.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press1 - 4018x2860 -300DPI.jpeg",
+      "category": "Pressbilder",
+      "bytes": 673573,
+      "dimensions": [
+        2500,
+        1752
+      ],
+      "sha256": "54c4b790a59c2b2216c44a0bab9d3169334251c8de1291e8994fc2cbda63443a",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "press1 - 4018x2860 -300DPI.jpeg",
+      "archive_member": "press1 - 4018x2860 -300DPI.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press2 - 3838x2804 - 300DPI.jpeg",
+      "category": "Pressbilder",
+      "bytes": 637890,
+      "dimensions": [
+        2500,
+        1826
+      ],
+      "sha256": "d3f0783383f88daf4ba14bfa2acf8cec9e143d7931031e5878204302071b671d",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_1fd92330022342c0baf7e81ae66ef511.zip?dn=Pressbilder-MA.zip",
+      "original_name": "press2 - 3838x2804 - 300DPI.jpeg",
+      "archive_member": "press2 - 3838x2804 - 300DPI.jpeg",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Micke Ahlgrens logo gul CMYK.eps",
+      "category": "Logotyper",
+      "bytes": 1643754,
+      "dimensions": [
+        514,
+        207
+      ],
+      "sha256": "5e05852a848a98a28008c67d3fef56453611e2542cd77c592808d8d88d4b6861",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_e30407d6878143188b4ddca0576c8ddf.zip?dn=MickeAhlgrenLogos.zip",
+      "original_name": "Micke Ahlgrens logo gul CMYK.eps",
+      "archive_member": "Micke Ahlgrens logo gul CMYK.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Micke Ahlgrens logo gul.eps",
+      "category": "Logotyper",
+      "bytes": 1065651,
+      "dimensions": [
+        514,
+        331
+      ],
+      "sha256": "31fb44794b6bdbed5cc0f85bcb8da6af78a8e2aa721acbac721ecd95e4ca0336",
+      "source_page": "https://www.mickeahlgrens.se/press",
+      "download_url": "https://www.mickeahlgrens.se/_files/archives/072132_e30407d6878143188b4ddca0576c8ddf.zip?dn=MickeAhlgrenLogos.zip",
+      "original_name": "Micke Ahlgrens logo gul.eps",
+      "archive_member": "Micke Ahlgrens logo gul.eps",
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

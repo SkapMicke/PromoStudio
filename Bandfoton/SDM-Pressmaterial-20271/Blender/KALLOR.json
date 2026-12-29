@@ -1,0 +1,116 @@
+{
+  "band": "Blender",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 45,
+  "website": "http://www.blender.se/",
+  "facebook": "https://www.facebook.com/blender.fansida/",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/blender/",
+      "source_url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/blender/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://blender.se/press/",
+    "http://www.blender.se/",
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/blender/",
+    "https://blender.se/blender-pressbilder-ny/",
+    "https://blender.se/kontakt/",
+    "https://www.nojeskallan.se/band-a-d.html",
+    "https://nojesmetro.se/artist/Blender"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Blender-1x.jpg",
+      "category": "Pressbilder",
+      "bytes": 8387472,
+      "dimensions": [
+        4896,
+        5452
+      ],
+      "sha256": "b2bd0617c769b0797269bc3e5cf4e92695dd536df8e7d85b32b29ec78940b4d9",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Blender-1x.jpg",
+      "original_name": "Blender-1x.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Blender-2x.jpg",
+      "category": "Pressbilder",
+      "bytes": 7893391,
+      "dimensions": [
+        4896,
+        5445
+      ],
+      "sha256": "29688cddb7a9b5ba5a815cd7fc87cfef4a95569ee283c5cf485de43abcb3a6d8",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Blender-2x.jpg",
+      "original_name": "Blender-2x.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Blender-3x.jpg",
+      "category": "Pressbilder",
+      "bytes": 7230448,
+      "dimensions": [
+        4896,
+        4929
+      ],
+      "sha256": "20de08880729c8350253a4f29f716085fb2b647ae5ec662ce3dac6c3daa479cd",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Blender-3x.jpg",
+      "original_name": "Blender-3x.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Blender-4x.jpg",
+      "category": "Pressbilder",
+      "bytes": 5056999,
+      "dimensions": [
+        4996,
+        2486
+      ],
+      "sha256": "ebf1e7d890548d416a3ef58dd2e8b006ffd4e10fdcec04542efae18796e96792",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Blender-4x.jpg",
+      "original_name": "Blender-4x.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/blender-logotype-2014.ai",
+      "category": "Logotyper",
+      "bytes": 276828,
+      "dimensions": null,
+      "sha256": "b71397095b2321e5462c17acc66ab133d871274daa14f5423193daffd1b6fea0",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/blender-logotype-2014.ai",
+      "original_name": "blender-logotype-2014.ai",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/blender-logotype-2014.svg",
+      "category": "Logotyper",
+      "bytes": 12970,
+      "dimensions": null,
+      "sha256": "f40499864cfee7fd7a1a88231a4dc94fdd32ca4e3b85946dbe8e35cbde97b313",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/blender-logotype-2014.svg",
+      "original_name": "blender-logotype-2014.svg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

@@ -1,0 +1,31 @@
+{
+  "band": "Christerz",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 11,
+  "website": "https://christerz.se/",
+  "facebook": "https://www.facebook.com/Christerz-707965805919617",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://christerz.se/",
+    "https://christerz.se/OM-OSS/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/picture-400_2.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 23961,
+      "dimensions": [
+        400,
+        395
+      ],
+      "sha256": "789dd19a97f55d400bf17d237e22ff6bf4a945bb0d5fb41b4a53837b486e53e7",
+      "source_page": "https://christerz.se/",
+      "download_url": "https://christerz.se/.cm4all/uproc.php/0/picture-400_2.jpg",
+      "original_name": "picture-400_2.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,34 @@
+{
+  "band": "Looking Back Band",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": "https://lookingbackband.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=100063610261094&fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://lookingbackband.se/",
+    "https://lookingbackband.se/om-bandet/",
+    "https://lookingbackband.se/bokning/",
+    "https://lookingbackband.se/contact/",
+    "https://lookingbackband.se/contact"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/looking back image 2026.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1397366,
+      "dimensions": [
+        3000,
+        2486
+      ],
+      "sha256": "41bfda5dd8f483c651445ddb00f650878e178c8d08d5930f7edd59e779300065",
+      "source_page": "https://lookingbackband.se/om-bandet/",
+      "download_url": "https://lookingbackband.se/wwwdocs/_sites_media/260427-567/uploads/bilder/Blandat/looking%20back%20image%202026.jpg",
+      "original_name": "looking back image 2026.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

@@ -1,0 +1,30 @@
+{
+  "band": "Rixons",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 19,
+  "website": "http://www.rixons.se/",
+  "facebook": "https://www.facebook.com/people/Rixons/100069288224177/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.rixons.se/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Rixons20261025.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 253849,
+      "dimensions": [
+        1280,
+        1600
+      ],
+      "sha256": "d76a4b0a53b56a3c8720f72d2697a57786fccd8f07ad78c4c509668d4ba3502a",
+      "source_page": "http://www.rixons.se/",
+      "download_url": "http://www.rixons.se/images/Rixons20261025.jpg",
+      "original_name": "Rixons20261025.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

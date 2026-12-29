@@ -1,0 +1,53 @@
+{
+  "band": "Lövgrens Duo",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 4,
+  "website": null,
+  "facebook": "https://www.facebook.com/profile.php?id=100048665483460",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lovgrens",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lovgrens"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lovgrens",
+    "https://www.ls-tonart.se/kontakt/viktig-information"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Lövgrens.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 802996,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "sha256": "ca43b347b38daa2bbfebf32c1ac387e5c90fa0b2b1c9764046728ef25aba7794",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lovgrens",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Lo%CC%88vgrens.png?etag=%221f1740-69899d31%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Lövgrens.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Lövgrens duo.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1910343,
+      "dimensions": [
+        1000,
+        1000
+      ],
+      "sha256": "b826e557c8b7c2448d0d7d2df9d416f624da6206be7c062b194252c6028bcaf9",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/lovgrens",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Lo%CC%88vgrens%20duo.png?etag=%22f1788-69899e26%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=1000%2B1000",
+      "original_name": "Lövgrens duo.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

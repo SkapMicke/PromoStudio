@@ -1,0 +1,128 @@
+{
+  "band": "Excess",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 31,
+  "website": "https://www.excess.se/empty_15.html",
+  "facebook": "https://www.facebook.com/excessdansband/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.excess.se/filearea_10.html",
+    "https://www.excess.se/empty_15.html",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/excess_pressbild_logo.jpg",
+      "category": "Pressbilder",
+      "bytes": 444185,
+      "dimensions": [
+        1681,
+        2048
+      ],
+      "sha256": "8874f3b88a89e2b0f44b967bbf033d86f4b7f00c5eb713d0dcd112ce6631491d",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_pressbild_logo.jpg",
+      "original_name": "excess_pressbild_logo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/excess_pressbild_clean2.jpg",
+      "category": "Pressbilder",
+      "bytes": 33149550,
+      "dimensions": [
+        8268,
+        10068
+      ],
+      "sha256": "21c97dfbf1e8d10a86ab51a65f438116508ffa3f0634a206f5b45f2fd7a91773",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_pressbild_clean2.jpg",
+      "original_name": "excess_pressbild_clean2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/excess_logo_2019_clean_small.jpg",
+      "category": "Logotyper",
+      "bytes": 380274,
+      "dimensions": [
+        1772,
+        623
+      ],
+      "sha256": "68d890311eb8087c5829aace888686a710fd4ccff7fbf8050bd618fff4bb261c",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_logo_2019_clean_small.jpg",
+      "original_name": "excess_logo_2019_clean_small.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/excess_logo_2019_clean_small.png",
+      "category": "Logotyper",
+      "bytes": 647548,
+      "dimensions": [
+        1772,
+        623
+      ],
+      "sha256": "cf3a6b87a2429205889f84fc11b933fd1a97a41de198f003a8f0dddbe170f59c",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_logo_2019_clean_small.png",
+      "original_name": "excess_logo_2019_clean_small.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/excess_logo_2019_effects_small.jpg",
+      "category": "Logotyper",
+      "bytes": 153379,
+      "dimensions": [
+        1772,
+        623
+      ],
+      "sha256": "b93c3b1ffea058d29f04a76c9280dbb02367af1a7de1acb65f68ce5afd28fea6",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_logo_2019_effects_small.jpg",
+      "original_name": "excess_logo_2019_effects_small.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/excess_logo_2019_effects_small.png",
+      "category": "Logotyper",
+      "bytes": 1345287,
+      "dimensions": [
+        1772,
+        623
+      ],
+      "sha256": "9f65e393ce418398b63d0288c785ff6a0d594b124bf8bc9e3389cef8d299abfa",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/excess_logo_2019_effects_small.png",
+      "original_name": "excess_logo_2019_effects_small.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/excess_logo_2019_effects_small_anpassad_3.png",
+      "category": "Logotyper",
+      "bytes": 130390,
+      "dimensions": [
+        800,
+        200
+      ],
+      "sha256": "bbb8fb52674f6035c698a8ba16e355e5881f966f1ef707b57cbdf152549776bd",
+      "source_page": "https://www.excess.se/filearea_10.html",
+      "download_url": "https://www.excess.se/files/800x200/excess_logo_2019_effects_small_anpassad_3.png",
+      "original_name": "excess_logo_2019_effects_small_anpassad_3.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

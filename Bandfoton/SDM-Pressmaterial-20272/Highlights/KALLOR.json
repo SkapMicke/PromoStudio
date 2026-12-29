@@ -1,0 +1,114 @@
+{
+  "band": "Highlights",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 14,
+  "website": "https://bandethighlights.se/om-oss/",
+  "facebook": "https://www.facebook.com/Highlights-113599162052758/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://bandethighlights.se/om-oss/",
+    "https://bandethighlights.se/press/",
+    "https://bandethighlights.se/media/",
+    "https://bandethighlights.se/kontakt/",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/press_1_utkast_staende.jpg",
+      "category": "Pressbilder",
+      "bytes": 3409448,
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "128f5ddfe80c7bbe0098c927e27132a0ce6d3728cc0cf36842dd331d1c88b6fa",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/press_1_utkast_staende.jpg",
+      "original_name": "press_1_utkast_staende.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/press_1_utkast_liggande.jpg",
+      "category": "Pressbilder",
+      "bytes": 2454774,
+      "dimensions": [
+        2703,
+        1956
+      ],
+      "sha256": "f8930d99d46069eb30275618342be0e2821398bb55880bd6df5f329ee3ef7450",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/press_1_utkast_liggande.jpg",
+      "original_name": "press_1_utkast_liggande.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_highlights_2019.jpg",
+      "category": "Logotyper",
+      "bytes": 539129,
+      "dimensions": [
+        1551,
+        813
+      ],
+      "sha256": "bb9e1d04dee319cca32aaae15d636f5a59b142801fdba428370810ff684b94b5",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_highlights_2019.jpg",
+      "original_name": "logo_highlights_2019.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_highlights_2019.png",
+      "category": "Logotyper",
+      "bytes": 474741,
+      "dimensions": [
+        1551,
+        813
+      ],
+      "sha256": "40a2a672d0a2406336af6b3e5639235e1da7226c7cfef98814c4588eeead6570",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_highlights_2019.png",
+      "original_name": "logo_highlights_2019.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_emblem_hl_2019.jpg",
+      "category": "Logotyper",
+      "bytes": 489533,
+      "dimensions": [
+        980,
+        813
+      ],
+      "sha256": "25eb98efb1c55370dd8bd59137100a12e249df73a898f3dffc2b7cce19ed71c5",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_emblem_hl_2019.jpg",
+      "original_name": "logo_emblem_hl_2019.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo_emblem_hl_2019.png",
+      "category": "Logotyper",
+      "bytes": 445432,
+      "dimensions": [
+        980,
+        813
+      ],
+      "sha256": "3578d4d1a5c6d2a729e718a491a9d83da214d26915faef0f92de6c5eb4829b44",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/logo_emblem_hl_2019.png",
+      "original_name": "logo_emblem_hl_2019.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

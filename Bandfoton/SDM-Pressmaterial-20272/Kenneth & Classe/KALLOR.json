@@ -1,0 +1,46 @@
+{
+  "band": "Kenneth & Classe",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 40,
+  "website": "http://www.kennethoclasse.se/",
+  "facebook": "https://www.facebook.com/Kenneth-Classe-361997237528655/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.kennethoclasse.se/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/block_03_04_bandmedlem2-1024x846.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 46270,
+      "dimensions": [
+        1024,
+        846
+      ],
+      "sha256": "86db2ad6d2a1d4413b9c5fcd5883ab5fc9716e16cff6ce06de9af9fbd6204280",
+      "source_page": "http://www.kennethoclasse.se/",
+      "download_url": "https://kennethoclasse.se/wp-content/uploads/block_03_04_bandmedlem2-1024x846.jpg",
+      "original_name": "block_03_04_bandmedlem2-1024x846.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/block_03_04_bandmedlem-1024x846.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 56014,
+      "dimensions": [
+        1024,
+        846
+      ],
+      "sha256": "d5f10253134456264e3678bcbf93cae34f28c9f365ef5ac2bb487b3f44ede9b3",
+      "source_page": "http://www.kennethoclasse.se/",
+      "download_url": "https://kennethoclasse.se/wp-content/uploads/block_03_04_bandmedlem-1024x846.jpg",
+      "original_name": "block_03_04_bandmedlem-1024x846.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

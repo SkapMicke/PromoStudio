@@ -1,0 +1,31 @@
+{
+  "band": "Ola & Jag",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 47,
+  "website": "http://www.olaojag.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=100090660518223",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.olaojag.se/",
+    "http://www.olaojag.se/press.html"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/olaojag-webbild.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 23982,
+      "dimensions": [
+        347,
+        303
+      ],
+      "sha256": "6a6b42a60a3c52016ba15a20981a09c6672ba81484212b88031a4e1b7f272a5b",
+      "source_page": "http://www.olaojag.se/press.html",
+      "download_url": "http://www.olaojag.se/olaojag-webbild.jpg",
+      "original_name": "olaojag-webbild.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

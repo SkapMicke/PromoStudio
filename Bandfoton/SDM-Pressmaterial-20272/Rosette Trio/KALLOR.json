@@ -1,0 +1,38 @@
+{
+  "band": "Rosette Trio",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 3,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/rosette-trio/",
+      "source_url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/rosette-trio/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/rosette-trio/",
+    "https://www.vikingline.fi/sv-fi/ombord/underhallning-och-artister/artister/artist/rosette-trio/",
+    "https://www.vikingline.fi/merella/viihde-ja-artistit/artistihaku/artist/rosette-trio/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/1956_Rosette trio.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 496650,
+      "dimensions": [
+        2048,
+        1365
+      ],
+      "sha256": "354cb3287b53b9ce999a764d6db37cf37d0a7cae4a4d3f906b6c81c7115db9b6",
+      "source_page": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/rosette-trio/",
+      "download_url": "https://www.birkagotland.se/images/entertainment/artistimg/1956_Rosette%20trio.jpg",
+      "original_name": "1956_Rosette trio.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

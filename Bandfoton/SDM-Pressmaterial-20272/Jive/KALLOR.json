@@ -1,0 +1,70 @@
+{
+  "band": "Jive",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 57,
+  "website": null,
+  "facebook": "https://www.facebook.com/dansbandetjive/?fref=ts",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/jive/",
+      "source_url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/jive/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/jive/",
+    "https://www.vikingline.ax/ombord/artister-och-noje/artister/artist/jive",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/press_jive.jpg",
+      "category": "Pressbilder",
+      "bytes": 3357570,
+      "dimensions": [
+        5906,
+        4497
+      ],
+      "sha256": "4f959766ff619f4f184c543f9d9fd173364defbb5f8412f9e206bb662f89d4f5",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/press_jive.jpg",
+      "original_name": "press_jive.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/jive_logo_2025.png",
+      "category": "Logotyper",
+      "bytes": 2729530,
+      "dimensions": [
+        3543,
+        1202
+      ],
+      "sha256": "511d5597890b307f59aaeafde264118d9619523001ea68a8f41fa06b37557ec0",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/jive_logo_2025.png",
+      "original_name": "jive_logo_2025.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/1066_jive.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 46376,
+      "dimensions": [
+        627,
+        576
+      ],
+      "sha256": "823e52254272ba7f00e1738080815a25cde586bddc2b6549f7dc335f8effb20c",
+      "source_page": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/jive/",
+      "download_url": "https://www.vikingline.se/cdn-cgi/image/w=1024,h=576,q=80,f=jpeg,fit=contain,g=auto/images/entertainment/artistimg/1066_jive.jpg",
+      "original_name": "1066_jive.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

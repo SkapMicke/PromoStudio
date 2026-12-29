@@ -1,0 +1,34 @@
+{
+  "band": "Strike",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 32,
+  "website": "https://www.strikeorkester.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=61551712152847",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.strikeorkester.se/",
+    "https://markuz.se/dansband/boka-dansband/strike/",
+    "https://www.strikeorkester.se/foto-press/",
+    "https://www.strikeorkester.se/bandet/",
+    "https://www.strikeorkester.se/kontakt/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Strike c.png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 142452,
+      "dimensions": [
+        700,
+        226
+      ],
+      "sha256": "a2a8a2ff691fa8d52ab4a41cc37648c4868054931299a1d1ce4042201bd8734e",
+      "source_page": "https://www.strikeorkester.se/kontakt/",
+      "download_url": "https://b94d872c15.clvaw-cdnwnd.com/0012a14a1d91eafc599bd266fbc398a7/200000022-7b3d57b3d9/700/Strike%20c.png?ph=b94d872c15",
+      "original_name": "Strike c.png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

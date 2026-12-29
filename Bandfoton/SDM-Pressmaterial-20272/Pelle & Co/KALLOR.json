@@ -1,0 +1,131 @@
+{
+  "band": "Pelle & Co",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 18,
+  "website": "https://www.pelleco.se/",
+  "facebook": "https://www.facebook.com/people/Pelle-Co/61591962877434/",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.pelleco.se/",
+    "https://www.nojeskallan.se/band-n-oe.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Bandbild-m-logga-2400x1618.png",
+      "category": "Pressbilder",
+      "bytes": 4107307,
+      "dimensions": [
+        2400,
+        1618
+      ],
+      "sha256": "525e0411de9075f396e5d017a97683914bdc2388956f6f430b8743dfe1b9d80a",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Bandbild-m-logga-2400x1618.png",
+      "original_name": "Bandbild-m-logga-2400x1618.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Bandbild-u-logga-2400x1366.png",
+      "category": "Pressbilder",
+      "bytes": 3442846,
+      "dimensions": [
+        2400,
+        1366
+      ],
+      "sha256": "79630027d2328019bfd98b024217ff4a3b6766037d2a543190db4b581ffaa0e6",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Bandbild-u-logga-2400x1366.png",
+      "original_name": "Bandbild-u-logga-2400x1366.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/p-co.pdf",
+      "category": "Logotyper",
+      "bytes": 394850,
+      "dimensions": null,
+      "sha256": "a28451e07d5a2212da9d46e3e24573db2ddf0d1ff8ea5ec0dc4d4d00daadf8a2",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/p-co.pdf",
+      "original_name": "p-co.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/pelle-co.pdf",
+      "category": "Logotyper",
+      "bytes": 371218,
+      "dimensions": null,
+      "sha256": "4c319c1384bc261af7f133c0225051d0e13dd8f5d67bdca63009704423d033d5",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/pelle-co.pdf",
+      "original_name": "pelle-co.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/p-co.png",
+      "category": "Logotyper",
+      "bytes": 284230,
+      "dimensions": [
+        3068,
+        2946
+      ],
+      "sha256": "6c7f5e9ba6107d40288f181449c860c3a5d3cb1b18776d45a4ccd4159f480ec4",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/p-co.png",
+      "original_name": "p-co.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/pelle-co.png",
+      "category": "Logotyper",
+      "bytes": 222127,
+      "dimensions": [
+        6921,
+        1706
+      ],
+      "sha256": "6849900874238093a408fdd4f38668b43adf70f5ea3360a51f8500abdf42f624",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/pelle-co.png",
+      "original_name": "pelle-co.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/p-co.ai",
+      "category": "Logotyper",
+      "bytes": 1802579,
+      "dimensions": null,
+      "sha256": "3ffe71d27b7ff36197ae1974aa855fd47e643866f70c98a533dd737276bb14bb",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/p-co.ai",
+      "original_name": "p-co.ai",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/pelle-co.ai",
+      "category": "Logotyper",
+      "bytes": 3501521,
+      "dimensions": null,
+      "sha256": "1e97b03eaebe394cce81426451c44fef0e3cd8a7b4f1a365759ff72bcc3817d9",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/pelle-co.ai",
+      "original_name": "pelle-co.ai",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

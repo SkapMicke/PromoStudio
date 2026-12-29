@@ -1,0 +1,56 @@
+{
+  "band": "Robert Nilssons Orkester",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 4,
+  "website": "https://www.rnorkester.se/",
+  "facebook": "https://www.facebook.com/profile.php?id=100094177794189",
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://eventzone.se/robert-nilssons-orkester",
+      "source_url": "https://eventzone.se/robert-nilssons-orkester"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.rnorkester.se/",
+    "https://eventzone.se/robert-nilssons-orkester",
+    "https://www.rnorkester.se/?page_id=11",
+    "https://www.rnorkester.se/?page_id=84",
+    "https://www.rnorkester.se/?page_id=113"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/IMG_2347.jpg",
+      "category": "Logotyper",
+      "bytes": 537953,
+      "dimensions": [
+        1003,
+        1017
+      ],
+      "sha256": "a93de57974dfa8a4e79dacfaeb983ffdb6ae63219556cda29e0acedbd2929ea0",
+      "source_page": "https://www.rnorkester.se/?page_id=11",
+      "download_url": "https://www-static.rnorkester.se/wp-content/uploads/2024/04/IMG_2347.jpeg",
+      "original_name": "IMG_2347.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/aiawxgxkrrj2m6ipodf5.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 119072,
+      "dimensions": [
+        700,
+        525
+      ],
+      "sha256": "52f32f4142b207036c2ef84be08c57c11ee68e927145664546ce28dfc4725812",
+      "source_page": "https://eventzone.se/robert-nilssons-orkester",
+      "download_url": "https://res.cloudinary.com/db2o7exxf/image/upload/c_fill,e_sharpen:100,f_auto,fl_strip_profile,g_faces:center,h_525,q_auto:good,w_700/v1783791615/aiawxgxkrrj2m6ipodf5?_a=BACMTiAE",
+      "original_name": "aiawxgxkrrj2m6ipodf5.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

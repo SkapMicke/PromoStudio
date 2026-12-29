@@ -1,0 +1,48 @@
+{
+  "band": "Scotts",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 3,
+  "website": "http://www.scotts.nu/",
+  "facebook": "https://www.facebook.com/scotts.nu/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.scotts.nu/",
+    "https://www.nojeskallan.se/band-n-oe.html",
+    "https://nojesmetro.se/artist/Scotts"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Scotts2016-UtanBakgrund.png",
+      "category": "Pressbilder",
+      "bytes": 4462618,
+      "dimensions": [
+        2560,
+        1389
+      ],
+      "sha256": "1dd03b964a47c699e33908877f06fd86cc2d0a3dc95bb8713f40c0ad6f8b0bd3",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Scotts2016-UtanBakgrund.png",
+      "original_name": "Scotts2016-UtanBakgrund.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/loggascotts.jpg",
+      "category": "Logotyper",
+      "bytes": 55691,
+      "dimensions": [
+        1964,
+        326
+      ],
+      "sha256": "c2c5d28713f1c41f3f9d57f36d4035139762c1c9e48bfb2bb6c01a9c8ad2abc9",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/loggascotts.jpg",
+      "original_name": "loggascotts.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

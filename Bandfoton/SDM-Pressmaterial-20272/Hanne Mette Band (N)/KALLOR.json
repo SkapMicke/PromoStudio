@@ -1,0 +1,71 @@
+{
+  "band": "Hanne Mette Band (N)",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "http://www.hannemette.com/",
+  "facebook": "https://www.facebook.com/hannemetteband",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.euromusic.no/presse/hanne-mette-band.html",
+    "https://www.hannemette.com/HANNE%20METTE%20BAND%20presseskriv%20juni%202017.pdf",
+    "http://www.hannemette.com/",
+    "https://www.euromusic.no/presse.html",
+    "https://www.euromusic.no/presse/contrazt.html",
+    "https://www.euromusic.no/presse/holsmve.html",
+    "https://www.euromusic.no/presse/ole-ivars.html",
+    "https://www.euromusic.no/presse/dansebandet.html",
+    "https://www.euromusic.no/presse/anne-nordsti.html",
+    "https://www.euromusic.no/presse/ingemars.html",
+    "http://www.hannemette.com/presse.html",
+    "http://www.hannemette.com/om-oss.html",
+    "http://www.hannemette.com/kontakt.html"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/HANNE METTE BAND presseskriv juni 2017.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 307252,
+      "dimensions": null,
+      "sha256": "c203b9a35d95d5e6726f63aa323c059b5c2c33d0de4466fa2aacea21560dc8b5",
+      "source_page": "https://www.hannemette.com/HANNE%20METTE%20BAND%20presseskriv%20juni%202017.pdf",
+      "download_url": "https://www.hannemette.com/HANNE%20METTE%20BAND%20presseskriv%20juni%202017.pdf",
+      "original_name": "HANNE METTE BAND presseskriv juni 2017.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/hannemettepresse.jpg",
+      "category": "Pressbilder",
+      "bytes": 1048576,
+      "dimensions": [
+        1274,
+        1626
+      ],
+      "sha256": "efebd34de3f27222aa2cd8065c8dd2235c2c28137bbb43c7699d1892e19bb7da",
+      "source_page": "https://www.euromusic.no/presse/hanne-mette-band.html",
+      "download_url": "https://www.euromusic.no/images/hannemettepresse.jpg",
+      "original_name": "hannemettepresse.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/042a9157.jpg",
+      "category": "Pressbilder",
+      "bytes": 1603425,
+      "dimensions": [
+        2250,
+        1500
+      ],
+      "sha256": "45ab05652bd5adb8ab57a4a53218e97fce23f36687ebf4bc7778e68e2fda0a01",
+      "source_page": "http://www.hannemette.com/presse.html",
+      "download_url": "http://www.hannemette.com/images/uploads/042a9157.jpg",
+      "original_name": "042a9157.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

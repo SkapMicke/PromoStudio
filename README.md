@@ -1,0 +1,32 @@
+# SDM AutoPromo
+En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Alla tre designer skapas direkt vid visning och export, inte som förlagrade PNG-filer.
+
+## Spelprogram
+Sidan visar spelningarna från `SDM-Danslogen-Spelningar-2027.json` utan manuell import. För att sidan även ska fungera öppnad direkt som en lokal fil används en genererad kopia i `dist/spelningar-data.js`. När JSON-filen ändras, kör `npm run generate:events` och ladda om sidan. Vercel kör kommandot vid varje ny driftsättning. Ändringar i JSON-filen syns inte förrän kopian har genererats om.
+
+Spelningarna redigeras i JSON-filen, inte på sidan. Bandprofiler och bilder sparas separat lokalt i webbläsaren; befintliga lokala spelningar skrivs inte över. Spelprogrammet är en ögonblicksbild och uppdateras inte automatiskt från Danslogen. Vid publicering ingår spelningarnas band, datum, plats, ort och tid i den offentliga webbplatsen.
+
+Klicka på en reklambild för att förhandsvisa och ändra dess bakgrundsfärg. Valet gäller bara den designen och spelningen, följer med vid PNG-export och försvinner när sidan laddas om. Originalfärgen kan återställas i färgväljaren.
+
+## Pressmaterial
+Bandens bekräftade pressmaterial i `Bandfoton/SDM-Pressmaterial-20271`, `SDM-Pressmaterial-20272` och `SDM-Pressmaterial-20273` kopplas automatiskt till bandprofilerna och reklambilderna. För varje band väljs den första bilden i kategorin `Pressbilder` och en logotyp i `Logotyper` enligt bandets `KALLOR.json`; PNG föredras för logotyper. Endast filer markerade som bekräftat pressmaterial används, inte material i `Presentationsmaterial_EJ_bekraftat_press`. Den första designen använder pressbild, den andra logotyp och den tredje båda. Om en designs huvudbild saknas visas standardutseendet; i den tredje designen visas logotypen ändå om den finns. Egna bilder och logotyper som valts i en bandprofil har företräde.
+
+När pressmaterialet eller spelprogrammets band ändras, kör `npm run generate:press` och ladda om sidan. Kommandot kopierar utvalda filer till `dist/pressmaterial-auto` och skapar `dist/pressmaterial-data.js`; originalen ändras inte. Automatiken väljer inte nödvändigtvis den senaste bilden. Kontrollera källornas användningsvillkor och eventuell fotografkreditering.
+
+Vid publicering måste den genererade förteckningen och alla dess bildfiler följa med projektet: de blir offentligt tillgängliga. Vercels byggkommando genererar bara spelprogrammet, inte pressmaterialet; kör därför `npm run generate:press` före varje publicering med ändrat pressmaterial och inkludera de genererade filerna. De utvalda kopiorna är för närvarande cirka 209 MiB, så kontrollera även plattformens uppladdnings- och lagringsgränser.
+
+## Driftsättning i Vercel
+1. Skapa ett Git-repo och lägg in projektfilerna, inklusive JSON-filen. Importera det i Vercel (Framework: Other). Output directory är `dist`; byggkommandot finns i `vercel.json`.
+2. Skapa eller använd ett befintligt Supabase-projekt. Kör `supabase/schema.sql` i SQL Editor. Tabellen har RLS, inga anon/authenticated-rättigheter. Skapa en privat bucket för bilder eller ange namnet på din befintliga privata SDM-bucket.
+3. Lägg till miljövariablerna från `.env.example` under Vercel Settings → Environment Variables. Använd två olika starka slumpmässiga nycklar (minst 16 tecken). Supabase service role-nyckeln är endast server-side. Deploya om.
+4. Gränssnittet använder webbläsarens lokala data. Anslutning till produktionsarbetsytan, filimport och det privata bildarkivet är inte tillgängliga från sidan. Befintliga lokala data påverkas inte av att dessa funktioner har tagits bort från gränssnittet.
+5. Vercel Cron anropar /api/cron dagligen 05:00 UTC. CRON_SECRET krävs. Cron är avstängd funktionellt tills tillstånd och källa är konfigurerade. En konfigurerad server kan fortsätta synka sin databas oberoende av gränssnittet, men sidan visar inte den datan.
+
+## Danslogen
+Kontrollerat 29 december 2026: https://www.danslogen.se/dansprogram har dansprogram och information om inställda danser. https://www.danslogen.se/kontakta har kontaktuppgifter. Inget dokumenterat öppet API eller tillstånd för automatisk hämtning/återpublicering kunde bekräftas. Kontakta Danslogen för skriftligt tillstånd och ett godkänt CSV/JSON-flöde. Automatisk HTML-skrapning av webbplatsens privata/odokumenterade struktur är inte implementerad. Inga anrop görs innan DANSLOGEN_ALLOWED=true samt DANSLOGEN_SOURCE_URL är satta. URL måste vara HTTPS på danslogen.se, inga redirects. Den godkända källan behöver ha CSV/JSON-fält:
+band,date,venue,city,time,status,source_id
+Datum ÅÅÅÅ-MM-DD, status active eller cancelled. Stabilt source_id krävs för pålitlig korrigering av datum/plats; utan det används band+datum+plats. Explicit inställd dans döljer affischer; frånvaro i flöde tolkas inte som inställd.
+Om Danslogen erbjuder en annan struktur, anpassa lib/import.js med deras godkända format. Integrationen är inte liveverifierad.
+ 
+## Begränsningar
+Servern har en gemensam arbetsyta skyddad med administratörsnyckel, men gränssnittet ansluter inte till den. Lokala bilder är max 2 MB per fil och begränsas av webbläsarens lagringskvot. Inga PNG:er förlagras på servern, de renderas när en spelning visas och när en PNG hämtas.

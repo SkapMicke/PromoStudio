@@ -1,0 +1,69 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFile} from "node:fs/promises";
+import vm from "node:vm";
+
+const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
+
+function renderer(){
+  const drawn=[],loaded=[],fills=[],texts=[];
+  class Image {
+    set src(value){
+      this.value=value;
+      this.width=100;
+      this.height=100;
+      loaded.push(value);
+      queueMicrotask(()=>value==="broken"?this.onerror():this.onload());
+    }
+  }
+  const noop=()=>{};
+  const gradient={addColorStop:noop};
+  const ctx={
+    createLinearGradient:()=>gradient,createRadialGradient:()=>gradient,
+    measureText:()=>({width:0}),drawImage:image=>drawn.push(image.value),
+    fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,fillText:text=>texts.push([text,ctx.fillStyle]),save:noop,restore:noop,
+    beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop
+  };
+  const canvas={getContext:()=>ctx};
+  const context=vm.createContext({Image});
+  vm.runInContext(source,context);
+  return {drawn,loaded,fills,texts,render:(band,index,format,background)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background)};
+}
+
+test("poster designs draw only their assigned press material",async()=>{
+  for(const format of ["Affisch 4:5","Facebook"]){
+    for(const [index,expected] of [[0,["photo"]],[1,["logo"]],[2,["logo","photo"]]]){
+      const {drawn,loaded,render}=renderer();
+      await render({photo:"photo",logo:"logo"},index,format);
+      assert.deepEqual(drawn,expected);
+      assert.deepEqual([...loaded].sort(),[...expected].sort());
+    }
+  }
+});
+
+test("missing and unused material does not prevent rendering",async()=>{
+  for(const [band,index,expected] of [
+    [{logo:"logo"},0,[]],
+    [{photo:"photo"},1,[]],
+    [{logo:"logo"},2,["logo"]],
+    [{photo:"photo"},2,["photo"]],
+    [{photo:"photo",logo:"broken"},0,["photo"]],
+    [{photo:"broken",logo:"logo"},1,["logo"]]
+  ]){
+    const {drawn,render}=renderer();
+    await render(band,index);
+    assert.deepEqual(drawn,expected);
+  }
+});
+
+test("custom backgrounds apply to each design with readable text",async()=>{
+  for(const index of [0,1,2]){
+    for(const [background,foreground] of [["#ffffff","#171717"],["#000000","#fff9ea"]]){
+      const {fills,texts,render}=renderer();
+      await render({},index,"Affisch 4:5",background);
+      assert.equal(fills[0],background);
+      assert.equal(texts.find(([text])=>text==="BAND")[1],foreground);
+    }
+  }
+  await assert.rejects(renderer().render({},0,"Affisch 4:5","invalid"),/Ogiltig bakgrundsfärg/);
+});

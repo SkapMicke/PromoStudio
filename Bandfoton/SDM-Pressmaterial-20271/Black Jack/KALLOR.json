@@ -1,0 +1,175 @@
+{
+  "band": "Black Jack",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 37,
+  "website": "http://blackjackband.se/",
+  "facebook": "https://www.facebook.com/Black-Jack-173295179439/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://blackjackband.se/",
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/bj_poster_2026_fb2.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 2345476,
+      "dimensions": [
+        3224,
+        3320
+      ],
+      "sha256": "a6e33c241f0e0c8952f3fbb9585a355c616d2335f0e8a9ede0482f8a12f20aa1",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/bj_poster_2026_fb2.jpg",
+      "original_name": "bj_poster_2026_fb2.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logo-color-1600x600.png",
+      "category": "Logotyper",
+      "bytes": 91383,
+      "dimensions": [
+        1600,
+        600
+      ],
+      "sha256": "bb945a22f99ff5951640c942d9f1d95e4de8e086409b6d7a21b17aa8c3c5cf4b",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://www.blackjackband.se/images/press/logo-color-1600x600.png",
+      "original_name": "logo-color-1600x600.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_17_jhvfgl.jpg",
+      "category": "Pressbilder",
+      "bytes": 4933079,
+      "dimensions": [
+        4962,
+        3314
+      ],
+      "sha256": "e75e0a511d40f8ffc61cc518e278070f89da355320520c241013a594d0ef3ec5",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603872/BJ_17_jhvfgl.jpg",
+      "original_name": "BJ_17_jhvfgl.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_18_wbjsyj.jpg",
+      "category": "Pressbilder",
+      "bytes": 4393088,
+      "dimensions": [
+        4962,
+        3314
+      ],
+      "sha256": "16010677a37cc9f3b057976613a7e97b6370f925363e388bc9943ec4c6b25600",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603880/BJ_18_wbjsyj.jpg",
+      "original_name": "BJ_18_wbjsyj.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/GRUPP-BJ_07_hjz7kz.jpg",
+      "category": "Pressbilder",
+      "bytes": 6341708,
+      "dimensions": [
+        9429,
+        4000
+      ],
+      "sha256": "7383c58a95c6aea9a55071225fed882d89d95110e48dc24a4ceedeac64976891",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603874/GRUPP-BJ_07_hjz7kz.jpg",
+      "original_name": "GRUPP-BJ_07_hjz7kz.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_10_ek0d4y.jpg",
+      "category": "Pressbilder",
+      "bytes": 2598363,
+      "dimensions": [
+        4962,
+        3314
+      ],
+      "sha256": "5de44e55a125f7903bc6115fda0cb5335e5bd2e6f4e710188be1556106e16e54",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603871/BJ_10_ek0d4y.jpg",
+      "original_name": "BJ_10_ek0d4y.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_13_ssnvox.jpg",
+      "category": "Pressbilder",
+      "bytes": 3905638,
+      "dimensions": [
+        3311,
+        4962
+      ],
+      "sha256": "dc1207c3fc8e8705ef7fbeae56756e3e9eded9404a24b39a26ed50d718fc6b20",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603874/BJ_13_ssnvox.jpg",
+      "original_name": "BJ_13_ssnvox.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_12_zmdeu3.jpg",
+      "category": "Pressbilder",
+      "bytes": 2718317,
+      "dimensions": [
+        3314,
+        4962
+      ],
+      "sha256": "4fd3d6dcde76a23b4369d9916742fea15420e24006923e9f9747501f12cf2421",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603870/BJ_12_zmdeu3.jpg",
+      "original_name": "BJ_12_zmdeu3.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_11_oudya3.jpg",
+      "category": "Pressbilder",
+      "bytes": 4023181,
+      "dimensions": [
+        3314,
+        4962
+      ],
+      "sha256": "e1b97de167f873e946f36fa55bcec3c052863254b747b619b49a06ec16551edf",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603873/BJ_11_oudya3.jpg",
+      "original_name": "BJ_11_oudya3.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/BJ_14_lj3zdv.jpg",
+      "category": "Pressbilder",
+      "bytes": 3771339,
+      "dimensions": [
+        3314,
+        4962
+      ],
+      "sha256": "6473debbfce0ff7c3bdb75a0f58c581530afe1dbd79474fe3522f3d5b500f205",
+      "source_page": "http://blackjackband.se/",
+      "download_url": "https://res.cloudinary.com/dlcfxe19d/image/upload/v1774603874/BJ_14_lj3zdv.jpg",
+      "original_name": "BJ_14_lj3zdv.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

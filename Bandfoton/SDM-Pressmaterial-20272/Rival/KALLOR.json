@@ -1,0 +1,53 @@
+{
+  "band": "Rival",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 11,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning",
+      "url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/rival",
+      "source_url": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/rival"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.ls-tonart.se/vara-band/dansband-country/dansband/rival",
+    "https://www.ls-tonart.se/kontakt/viktig-information"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Dansbandet Viral - 3 (1).png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 1189350,
+      "dimensions": [
+        2048,
+        1536
+      ],
+      "sha256": "29508fda64e556e8bdfafe6a1e2daa6748ecf0cb98e8d913395d37855a126c5b",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/rival",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Dansbandet%20Viral%20-%203%20(1).png?etag=%223680b5-6a990265%22&sourceContentType=image%2Fpng&quality=85",
+      "original_name": "Dansbandet Viral - 3 (1).png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/Dansbandet Viral - 3 (2).png",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 2950678,
+      "dimensions": [
+        1320,
+        990
+      ],
+      "sha256": "84e7db80df3efa593341e646211fa4356219f5482ce3c9eb8cfc98acc35ea556",
+      "source_page": "https://www.ls-tonart.se/vara-band/dansband-country/dansband/rival",
+      "download_url": "https://impro.usercontent.one/appid/oneComWsb/domain/ls-tonart.se/media/ls-tonart.se/onewebmedia/Dansbandet%20Viral%20-%203%20(2).png?etag=%22365956-6a99032a%22&sourceContentType=image%2Fpng&ignoreAspectRatio&resize=1320%2B990",
+      "original_name": "Dansbandet Viral - 3 (2).png",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning. LS TonArt: endast originalform för marknadsföring av aktuellt evenemang; beskärning/formatanpassning tillåten, ingen AI-manipulation eller ändring av motivet. Källa: https://www.ls-tonart.se/kontakt/viktig-information"
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

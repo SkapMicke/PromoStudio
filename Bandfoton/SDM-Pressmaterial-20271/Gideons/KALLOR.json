@@ -1,0 +1,30 @@
+{
+  "band": "Gideons",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 7,
+  "website": "http://www.gideons.se/",
+  "facebook": "https://www.facebook.com/gideonsorkester",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.gideons.se/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/top23.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 155032,
+      "dimensions": [
+        1200,
+        190
+      ],
+      "sha256": "2e6b2af663be502ce7e1837a9eb4557a9991e33ddd948777df65a2a273a71403",
+      "source_page": "http://www.gideons.se/",
+      "download_url": "http://www.gideons.se/bilder/top23.jpg",
+      "original_name": "top23.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

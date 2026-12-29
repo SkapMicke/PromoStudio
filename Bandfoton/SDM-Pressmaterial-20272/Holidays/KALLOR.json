@@ -1,0 +1,232 @@
+{
+  "band": "Holidays",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 44,
+  "website": "http://www.holidaysorkester.com/",
+  "facebook": "https://www.facebook.com/Holidays-Orkester-173467029347672/",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/holidays-orkester/",
+      "source_url": "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/holidays-orkester/"
+    },
+    {
+      "type": "pressmeddelande",
+      "url": "https://www.nojeskallan.se/files/Press-release-2025_10_31_Holidays.pdf",
+      "source_url": "https://www.nojeskallan.se/files/Press-release-2025_10_31_Holidays.pdf"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/files/Press-release-2025_10_31_Holidays.pdf",
+    "http://www.holidaysorkester.com/",
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/holidays-orkester/",
+    "https://www.holidaysorkester.com/filearea_28.html",
+    "https://www.holidaysorkester.com/contact_9.html",
+    "https://www.nojeskallan.se/band-e-m.html"
+  ],
+  "files": [
+    {
+      "file": "Logotyper/holdiays2601_loggo.jpg",
+      "category": "Logotyper",
+      "bytes": 23084572,
+      "dimensions": [
+        8268,
+        8268
+      ],
+      "sha256": "4ef443c68209bb0a25e043f397d062027860f1de53fd65ae8141c62db13d2113",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/holdiays2601_loggo.jpg",
+      "original_name": "holdiays2601_loggo.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/holdiays2601_utan.jpg",
+      "category": "Pressbilder",
+      "bytes": 21681895,
+      "dimensions": [
+        8268,
+        8268
+      ],
+      "sha256": "6460f651faa571bbc1b54df86699e49cadb72f184c1a4ada4b9d7bc205de0927",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/holdiays2601_utan.jpg",
+      "original_name": "holdiays2601_utan.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Holidays-26.jpg",
+      "category": "Pressbilder",
+      "bytes": 4311077,
+      "dimensions": [
+        3543,
+        2540
+      ],
+      "sha256": "8b7a1fcec48aab006f35cc13c7ad336f4a413293dd79240830c5821f40fc7aac",
+      "source_page": "https://www.nojeskallan.se/band-e-m.html",
+      "download_url": "https://www.nojeskallan.se/files/Holidays-26.jpg",
+      "original_name": "Holidays-26.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Affischer_och_pressdokument/Press-release-2025_10_31_Holidays.pdf",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 696977,
+      "dimensions": null,
+      "sha256": "a297eaaa1d6e484d679aa65d6b41ccd1359ebcdada092be834f94e53efd4a045",
+      "source_page": "https://www.nojeskallan.se/files/Press-release-2025_10_31_Holidays.pdf",
+      "download_url": "https://www.nojeskallan.se/files/Press-release-2025_10_31_Holidays.pdf",
+      "original_name": "Press-release-2025_10_31_Holidays.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-174.jpg",
+      "category": "Logotyper",
+      "bytes": 3565466,
+      "dimensions": [
+        11811,
+        2068
+      ],
+      "sha256": "04662f41fd820c5bad6bf0716579693ed248535b928ad5ff49a44a68a301611c",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/4i2kidzer0ht2et/logotype-orange.jpg?dl=1",
+      "original_name": "Holidays-174.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-175.png",
+      "category": "Logotyper",
+      "bytes": 676805,
+      "dimensions": [
+        11811,
+        2068
+      ],
+      "sha256": "cf5ef8f319894d02a4e1784e60741952a845f046653d4d63d743c69b986c74f0",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/0lkg6t0lj222gy9/logotype-orange.png?dl=1",
+      "original_name": "Holidays-175.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-176.jpg",
+      "category": "Logotyper",
+      "bytes": 1837194,
+      "dimensions": [
+        11811,
+        2077
+      ],
+      "sha256": "5d8f7bcfef7cd25f29e9ac083b338579ed2b9a84eca5cf085491089505ff9a37",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/zyl1i14vh7y2bea/logotype-svart.jpg?dl=1",
+      "original_name": "Holidays-176.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-177.png",
+      "category": "Logotyper",
+      "bytes": 432659,
+      "dimensions": [
+        11811,
+        2077
+      ],
+      "sha256": "8674c53ffb25e19748e38f1f9fa5a9d4e88c6cb0eeb77802f8c25aa5943f5266",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/3draci2s49jsr8t/logotype-svart.png?dl=1",
+      "original_name": "Holidays-177.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-178.jpg",
+      "category": "Logotyper",
+      "bytes": 4497377,
+      "dimensions": [
+        6000,
+        2156
+      ],
+      "sha256": "5eca6c2e5999f0a1f67b077d87408c0801dea25d89013be0a73dd3d57f899667",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/oed1xe9iii7kspr/h-emblem-frg.jpg?dl=1",
+      "original_name": "Holidays-178.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-179.png",
+      "category": "Logotyper",
+      "bytes": 2078118,
+      "dimensions": [
+        11811,
+        4245
+      ],
+      "sha256": "a8308320d31e902e94f4dc6c486466d281379631e1d79fdbc59719b7849f0c4c",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/66qneco9xtegx8j/h-emblem-frg.png?dl=1",
+      "original_name": "Holidays-179.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-loggoemblem.pdf",
+      "category": "Logotyper",
+      "bytes": 551873,
+      "dimensions": null,
+      "sha256": "054c5736740f86b63617990861cfb0c585d3a831052f8769da2e3bb178299545",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.holidaysorkester.com/files/Holidays-loggoemblem.pdf",
+      "original_name": "Holidays-loggoemblem.pdf",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Holidays-181.png",
+      "category": "Logotyper",
+      "bytes": 734532,
+      "dimensions": [
+        3166,
+        1701
+      ],
+      "sha256": "c341dcd1fada2da7f656861311f087ebc72cd188aa7cfe18e1c1bf67ee12c069",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.dropbox.com/s/s21ycig0gwib8pb/Holidays-loggoemblem.png?dl=1",
+      "original_name": "Holidays-181.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/holidaysmain26.jpg",
+      "category": "Pressbilder",
+      "bytes": 359483,
+      "dimensions": [
+        2048,
+        1279
+      ],
+      "sha256": "5d726deb82c3074b475960868396ef92741ae25f173e7acefc052bc272200e96",
+      "source_page": "https://www.holidaysorkester.com/filearea_28.html",
+      "download_url": "https://www.holidaysorkester.com/files/holidaysmain26.jpg",
+      "original_name": "holidaysmain26.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

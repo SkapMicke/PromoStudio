@@ -1,0 +1,32 @@
+{
+  "band": "Icaros",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 1,
+  "website": "http://www.icarosdansorkester.com/",
+  "facebook": "https://www.facebook.com/icaros.dansorkester/",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.icarosdansorkester.com/",
+    "https://www.icarosdansorkester.com/kontakt-press/",
+    "https://www.icarosdansorkester.com/om-oss/"
+  ],
+  "files": [
+    {
+      "file": "Affischer_och_pressdokument/Icaros-Vykort-v2-19.jpg",
+      "category": "Affischer_och_pressdokument",
+      "bytes": 1286011,
+      "dimensions": [
+        1795,
+        1287
+      ],
+      "sha256": "27611f6ab6a68493d5f3126c16b2d11a455beb579d8e82605aac40b65f86a385",
+      "source_page": "https://www.icarosdansorkester.com/kontakt-press/",
+      "download_url": "https://www.icarosdansorkester.com/wp-content/uploads/2019/07/Icaros-Vykort-v2-19.jpg",
+      "original_name": "Icaros-Vykort-v2-19.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

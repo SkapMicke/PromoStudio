@@ -1,0 +1,30 @@
+{
+  "band": "Patrick Eklöf",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 40,
+  "website": "http://www.eklofs.com/eklof.html",
+  "facebook": "https://www.facebook.com/patrick.eklof",
+  "profiles": [],
+  "checked_source_pages": [
+    "http://www.eklofs.com/eklof.html"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/patasjalv2.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 231747,
+      "dimensions": [
+        480,
+        661
+      ],
+      "sha256": "d17a5b912a16b4e81206e93e78479036c1c5bdcb2b9ded5c6b580a768a0cfc11",
+      "source_page": "http://www.eklofs.com/eklof.html",
+      "download_url": "http://www.eklofs.com/patasjalv2.jpg",
+      "original_name": "patasjalv2.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

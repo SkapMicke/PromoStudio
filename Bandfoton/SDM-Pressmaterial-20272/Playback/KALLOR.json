@@ -1,0 +1,36 @@
+{
+  "band": "Playback",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 1,
+  "website": null,
+  "facebook": null,
+  "profiles": [
+    {
+      "type": "bokning (duo från Hallabro)",
+      "url": "https://www.123festmusik.se/jacobsonlive",
+      "source_url": "https://www.123festmusik.se/jacobsonlive"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.123festmusik.se/jacobsonlive"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/playback-3-12144.webp",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 15364,
+      "dimensions": [
+        541,
+        541
+      ],
+      "sha256": "5c7e95940e5c8a0995e5bc3d54123995b05e95d9b4f5f89e9bc8f207f5d9d744",
+      "source_page": "https://www.123festmusik.se/jacobsonlive",
+      "download_url": "https://res.cloudinary.com/partymusic/image/upload/f_auto/q_auto/c_scale,w_541/se/playback-3-12144.webp",
+      "original_name": "playback-3-12144.webp",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

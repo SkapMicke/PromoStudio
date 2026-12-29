@@ -1,0 +1,38 @@
+{
+  "band": "Janssons orkester",
+  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "event_count_2027": 5,
+  "website": null,
+  "facebook": "https://www.facebook.com/JanssonsOrkester?fref=ts",
+  "profiles": [
+    {
+      "type": "artistprofil",
+      "url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/janssons-orkester/",
+      "source_url": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/janssons-orkester/"
+    }
+  ],
+  "checked_source_pages": [
+    "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/janssons-orkester/",
+    "https://www.vikingline.fi/sv-fi/ombord/underhallning-och-artister/artister/artist/janssons-orkester/",
+    "https://www.birkagotland.se/ombord/artister-och-nojen/artistlista/artist/janssons-orkester/"
+  ],
+  "files": [
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/janssons2.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "bytes": 5722205,
+      "dimensions": [
+        5325,
+        7506
+      ],
+      "sha256": "a38e24e277b99be1de9037d6d993beda2d7c4c0e3bacdae53f937091342b4056",
+      "source_page": "https://www.vikingline.se/ombord/artister-och-noje/artistlista/artist/janssons-orkester/",
+      "download_url": "https://www.vikingline.se/images/entertainment/janssons2.jpg",
+      "original_name": "janssons2.jpg",
+      "archive_member": null,
+      "explicit_press": false,
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+    }
+  ],
+  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+}

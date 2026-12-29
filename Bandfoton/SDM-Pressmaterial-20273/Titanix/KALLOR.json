@@ -1,0 +1,96 @@
+{
+  "band": "Titanix",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 12,
+  "website": "https://titanix.se/kontakt/",
+  "facebook": "https://www.facebook.com/profile.php?id=100044385131051",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://titanix.se/kontakt/",
+    "https://www.nojeskallan.se/band-n-oe.html",
+    "https://nojesmetro.se/artist/Titanix"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/press2025_utan_logotype.jpg",
+      "category": "Pressbilder",
+      "bytes": 7628042,
+      "dimensions": [
+        4120,
+        3351
+      ],
+      "sha256": "0c1d075b7a208ad26f4bbc82f4206674e4c87adf31f0c82df002be49e22933f5",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/press2025_utan_logotype.jpg",
+      "original_name": "press2025_utan_logotype.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Press2025-1_med_logotype.jpg",
+      "category": "Pressbilder",
+      "bytes": 7503783,
+      "dimensions": [
+        3626,
+        3279
+      ],
+      "sha256": "d83fbcea24c41650ef520364fe9a8d37cf8174b877ed642f3bd7ad6948cdba9a",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Press2025-1_med_logotype.jpg",
+      "original_name": "Press2025-1_med_logotype.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Pressbilder/Press2025-1_utan_logotype.jpg",
+      "category": "Pressbilder",
+      "bytes": 7793104,
+      "dimensions": [
+        3626,
+        3279
+      ],
+      "sha256": "0e705d15635dd050f345138cd40af8a8a81cbe09015b7e6bc8b6fef81b1fd7b2",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Press2025-1_utan_logotype.jpg",
+      "original_name": "Press2025-1_utan_logotype.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logotype.jpg",
+      "category": "Logotyper",
+      "bytes": 1512117,
+      "dimensions": [
+        4410,
+        550
+      ],
+      "sha256": "129578f0b27f546b5272cbedf42e0dcb9e4ceaff78767c42632c0644dccc4055",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/logotype.jpg",
+      "original_name": "logotype.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/Roed-Logga-.jpg",
+      "category": "Logotyper",
+      "bytes": 1475749,
+      "dimensions": [
+        8246,
+        1097
+      ],
+      "sha256": "8cc6e4f8da4674eb5f19fee8f8505414d3b246c22a39fd60919767495850c6aa",
+      "source_page": "https://www.nojeskallan.se/band-n-oe.html",
+      "download_url": "https://www.nojeskallan.se/files/Roed-Logga-.jpg",
+      "original_name": "Roed-Logga-.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}

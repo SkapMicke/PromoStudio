@@ -1,0 +1,120 @@
+{
+  "band": "Canyons",
+  "status": "PRESSMATERIAL",
+  "event_count_2027": 6,
+  "website": null,
+  "facebook": "https://www.facebook.com/pages/Canyons/145789672166430?fref=ts",
+  "profiles": [],
+  "checked_source_pages": [
+    "https://www.nojeskallan.se/band-a-d.html"
+  ],
+  "files": [
+    {
+      "file": "Pressbilder/Canyons_Press_2026.jpg",
+      "category": "Pressbilder",
+      "bytes": 1218852,
+      "dimensions": [
+        2002,
+        2835
+      ],
+      "sha256": "d5ec04fb9291cb4bb9f3b5e5122e5c9467d583123be3c578eeb199544fbfffd0",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/Canyons_Press_2026.jpg",
+      "original_name": "Canyons_Press_2026.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_svart_transparent_6000px.png",
+      "category": "Logotyper",
+      "bytes": 1007465,
+      "dimensions": [
+        6000,
+        3061
+      ],
+      "sha256": "66c6d4a627063604d21354211e794f0c8d27ee79e55747b50566ee45b4421ca5",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_svart_transparent_6000px.png",
+      "original_name": "canyons_svart_transparent_6000px.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_svart_vit_bakgrund_6000px.png",
+      "category": "Logotyper",
+      "bytes": 1107260,
+      "dimensions": [
+        6000,
+        3061
+      ],
+      "sha256": "e431939f23901c986853635509d6a813249682f7fd17155e58155a9ea8a69381",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_svart_vit_bakgrund_6000px.png",
+      "original_name": "canyons_svart_vit_bakgrund_6000px.png",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_svart_vit_bakgrund_6000px.jpg",
+      "category": "Logotyper",
+      "bytes": 696775,
+      "dimensions": [
+        6000,
+        3061
+      ],
+      "sha256": "b6b48daf5f25b4094aac5383363ab38adaf92ea07a0fa69ad8ab857ed7be7742",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_svart_vit_bakgrund_6000px.jpg",
+      "original_name": "canyons_svart_vit_bakgrund_6000px.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_guld_mork_bakgrund_6000px.jpg",
+      "category": "Logotyper",
+      "bytes": 2415881,
+      "dimensions": [
+        6000,
+        3288
+      ],
+      "sha256": "7c1ef520e36a99c81e5365475402734c0dc7cedba4ae0f3da9eedec712b20f8d",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_guld_mork_bakgrund_6000px.jpg",
+      "original_name": "canyons_guld_mork_bakgrund_6000px.jpg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_svart_vektor.svg",
+      "category": "Logotyper",
+      "bytes": 70005,
+      "dimensions": null,
+      "sha256": "bc88aa0750e12dfdfcfef5bfb44ddf51282539d92555dbb2a4c78d74c15cf206",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_svart_vektor.svg",
+      "original_name": "canyons_svart_vektor.svg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/canyons_guld_vektor.svg",
+      "category": "Logotyper",
+      "bytes": 70353,
+      "dimensions": null,
+      "sha256": "1e8a10baf658210319db850fe3d42b6dbb9bdbe7a74074763f7f5f2eb12f5d5c",
+      "source_page": "https://www.nojeskallan.se/band-a-d.html",
+      "download_url": "https://www.nojeskallan.se/files/canyons_guld_vektor.svg",
+      "original_name": "canyons_guld_vektor.svg",
+      "archive_member": null,
+      "explicit_press": true,
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    }
+  ],
+  "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."
+}
