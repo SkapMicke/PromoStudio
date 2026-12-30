@@ -79,6 +79,13 @@ test("poster designs draw only their assigned press material",async()=>{
   }
 });
 
+test("Simon design uses only its matched group photo",async()=>{
+  const {drawn,loaded,render}=renderer();
+  await render({photo:"press-photo",logo:"logo",simonPhoto:"simon-photo"},3,"Facebook");
+  assert.deepEqual(drawn,["simon-photo"]);
+  assert.deepEqual(loaded,["simon-photo"]);
+});
+
 test("missing and unused material does not prevent rendering",async()=>{
   for(const [band,index,expected] of [
     [{logo:"logo"},0,[]],

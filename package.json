@@ -8,6 +8,8 @@
     "test": "node --test",
     "generate:events": "node lib/build-events.js",
     "generate:press": "node lib/build-press.js",
+    "generate:simon-photos": "node lib/build-simon-photos.js",
+    "generate:sources": "node lib/build-source-info.js",
     "dev:vercel": "npx vercel dev"
   },
   "engines": {

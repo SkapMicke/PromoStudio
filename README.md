@@ -1,5 +1,5 @@
-# SDM AutoPromo
-En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Alla tre designer skapas direkt vid visning och export, inte som förlagrade PNG-filer.
+# SimonsDansStudio
+En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Designerna skapas direkt vid visning och export, inte som förlagrade PNG-filer.
 
 ## Spelprogram
 Sidan visar spelningarna från `SDM-Danslogen-Spelningar-2027.json` utan manuell import. För att sidan även ska fungera öppnad direkt som en lokal fil används en genererad kopia i `dist/spelningar-data.js`. När JSON-filen ändras, kör `npm run generate:events` och ladda om sidan. Vercel kör kommandot vid varje ny driftsättning. Ändringar i JSON-filen syns inte förrän kopian har genererats om.
@@ -13,9 +13,13 @@ Klicka på en reklambild för att förhandsvisa och ändra dess bakgrundsfärg. 
 PNG-exporten skapas med tre gånger förhandsvisningens bredd och höjd för skarpare bilder (affisch 4:5 blir 3240 × 4050 pixlar). Det gäller alla designer, format och bildkällor, även egna bilder och logotyper. Resultatets detaljrikedom begränsas fortfarande av originalbildens kvalitet. Varje spelning har även en separat liggande Facebook-bild på 1200 × 630 pixlar.
 
 ## Pressmaterial
-Bandens bekräftade pressmaterial i `Bandfoton/SDM-Pressmaterial-20271`, `SDM-Pressmaterial-20272` och `SDM-Pressmaterial-20273` kopplas automatiskt till bandprofilerna och reklambilderna. För varje band väljs den första bilden i kategorin `Pressbilder` och en logotyp i `Logotyper` enligt bandets `KALLOR.json`; PNG föredras för logotyper. Endast filer markerade som bekräftat pressmaterial används, inte material i `Presentationsmaterial_EJ_bekraftat_press`. Den första designen använder pressbild, den andra logotyp och den tredje båda. Om en designs huvudbild saknas visas standardutseendet; i den tredje designen visas logotypen ändå om den finns. Egna bilder och logotyper som valts i en bandprofil har företräde.
+Bandens bekräftade pressmaterial i `Bandfoton/SDM-Pressmaterial-20271`, `SDM-Pressmaterial-20272` och `SDM-Pressmaterial-20273` kopplas automatiskt till bandprofilerna och reklambilderna. För varje band väljs den första bilden i kategorin `Pressbilder` och en logotyp i `Logotyper` enligt bandets `KALLOR.json`; PNG föredras för logotyper. Endast filer markerade som bekräftat pressmaterial används, inte material i `Presentationsmaterial_EJ_bekraftat_press`. De tre grunddesignerna använder pressbild, logotyp respektive båda. Om en designs huvudbild saknas visas standardutseendet; i den tredje designen visas logotypen ändå om den finns. Egna bilder och logotyper som valts i en bandprofil har företräde.
 
 När pressmaterialet eller spelprogrammets band ändras, kör `npm run generate:press` och ladda om sidan. Kommandot kopierar utvalda filer till `dist/pressmaterial-auto` och skapar `dist/pressmaterial-data.js`; originalen ändras inte. Automatiken väljer inte nödvändigtvis den senaste bilden. Kontrollera källornas användningsvillkor och eventuell fotografkreditering.
+
+Godkända gruppbilder från `Bandfoton/Simonsdansmedia` kan också användas i en separat design för band med en gruppbild. Kommandot `npm run generate:simon-photos` väljer en bild vars filnamn innehåller `grupp` eller `group` per bandmapp, kopierar den till `dist/simonphotos` och skapar `dist/simonphotos-data.js`. Endast de utvalda kopiorna behöver ingå i publiceringen.
+
+Kontakt-sidan visar källsidor för spelprogrammet och varje vald pressbild/logotyp, samt filnamn för Simons gruppbilder. Kör `npm run generate:sources` efter ändringar i källmaterialet; det uppdaterar `dist/source-info-data.js` och bygger om Simon-bildernas källista och kopior. Ta med den genererade källfilen och bildfilerna i `dist` vid publicering.
 
 Vid publicering måste den genererade förteckningen och alla dess bildfiler följa med projektet: de blir offentligt tillgängliga. Vercels byggkommando genererar bara spelprogrammet, inte pressmaterialet; kör därför `npm run generate:press` före varje publicering med ändrat pressmaterial och inkludera de genererade filerna. De utvalda kopiorna är för närvarande cirka 209 MiB, så kontrollera även plattformens uppladdnings- och lagringsgränser.
 
