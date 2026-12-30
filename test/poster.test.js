@@ -6,13 +6,14 @@ import vm from "node:vm";
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
 
 function renderer(){
-  const drawn=[],loaded=[],fills=[],texts=[];
+  const drawn=[],loaded=[],requests=[],fills=[],texts=[];
   class Image {
     set src(value){
       this.value=value;
       this.width=100;
       this.height=100;
       loaded.push(value);
+      requests.push({src:value,crossOrigin:this.crossOrigin});
       queueMicrotask(()=>value==="broken"?this.onerror():this.onload());
     }
   }
@@ -25,10 +26,25 @@ function renderer(){
     beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop
   };
   const canvas={getContext:()=>ctx};
-  const context=vm.createContext({Image});
+  const context=vm.createContext({Image,URL,document:{baseURI:"https://example.com/"}});
   vm.runInContext(source,context);
-  return {drawn,loaded,fills,texts,render:(band,index,format,background)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background)};
+  return {drawn,loaded,requests,fills,texts,render:(band,index,format,background)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background)};
 }
+
+test("HTTP images use CORS even with relative or protocol-relative URLs",async()=>{
+  const {render,requests}=renderer();
+  for(const photo of ["image.jpg","//other.example/image.jpg","HTTPS://other.example/image.jpg","data:image/png;base64,abc"]){
+    await render({photo},0);
+  }
+  assert.deepEqual(requests.map(r=>r.crossOrigin),["anonymous","anonymous","anonymous",undefined]);
+});
+
+test("failed image loads can be retried",async()=>{
+  const {render,loaded}=renderer();
+  await assert.rejects(render({photo:"broken"},0),/CORS/);
+  await assert.rejects(render({photo:"broken"},0),/CORS/);
+  assert.equal(loaded.length,2);
+});
 
 test("poster designs draw only their assigned press material",async()=>{
   for(const format of ["Affisch 4:5","Facebook"]){

@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "start": "node lib/serve.js",
     "test": "node --test",
     "generate:events": "node lib/build-events.js",
     "generate:press": "node lib/build-press.js",

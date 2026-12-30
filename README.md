@@ -4,6 +4,8 @@ En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Ve
 ## Spelprogram
 Sidan visar spelningarna från `SDM-Danslogen-Spelningar-2027.json` utan manuell import. För att sidan även ska fungera öppnad direkt som en lokal fil används en genererad kopia i `dist/spelningar-data.js`. När JSON-filen ändras, kör `npm run generate:events` och ladda om sidan. Vercel kör kommandot vid varje ny driftsättning. Ändringar i JSON-filen syns inte förrän kopian har genererats om.
 
+För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
+
 Spelningarna redigeras i JSON-filen, inte på sidan. Bandprofiler och bilder sparas separat lokalt i webbläsaren; befintliga lokala spelningar skrivs inte över. Spelprogrammet är en ögonblicksbild och uppdateras inte automatiskt från Danslogen. Vid publicering ingår spelningarnas band, datum, plats, ort och tid i den offentliga webbplatsen.
 
 Klicka på en reklambild för att förhandsvisa och ändra dess bakgrundsfärg. Valet gäller bara den designen och spelningen, följer med vid PNG-export och försvinner när sidan laddas om. Originalfärgen kan återställas i färgväljaren.
