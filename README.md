@@ -6,6 +6,12 @@ Sidan visar spelningarna från `SDM-Danslogen-Spelningar-2027.json` utan manuell
 
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
 
+## Installera på telefonen
+När webbplatsen är publicerad på en HTTPS-adress kan den läggas till som en webbapp på hemskärmen. Tryck på **Installera appen** på sidan eller använd webbläsarens meny. På iPhone och iPad öppnas sidan i Safari: tryck på Dela och välj **Lägg till på hemskärmen**; välj även Öppna som webbapp om alternativet visas. På Android används webbläsarens alternativ **Installera app** eller **Lägg till på startskärmen**.
+
+Appen hämtar sidan och bilderna över internet och fungerar inte garanterat offline. Lokalt sparade bandprofiler synkroniseras inte mellan enheter och kan vara separata mellan webbläsaren och en installerad webbapp.
+
+## Spelningar och reklambilder
 Spelningarna redigeras i JSON-filen, inte på sidan. Bandprofiler och bilder sparas separat lokalt i webbläsaren; befintliga lokala spelningar skrivs inte över. Spelprogrammet är en ögonblicksbild och uppdateras inte automatiskt från Danslogen. Vid publicering ingår spelningarnas band, datum, plats, ort och tid i den offentliga webbplatsen.
 
 Vyn **Dubbeldanser** samlar spelningar där exakt två olika band har samma datum, dansställe, ort och speltid. Varje nonstopkväll visas med en gemensam affisch där båda bandens namn och tillgängliga bilder/logotyper ingår. Saknas en designs bild för ett band används bandets övriga bildmaterial; i Simon-designen väljs i första hand bandets vanliga bild. Om inget bildmaterial finns visas bandets namn i en markerad ruta. Spelningar med olika tider, fler än två band eller utan angiven tid grupperas inte.
