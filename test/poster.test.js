@@ -6,7 +6,7 @@ import vm from "node:vm";
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
 
 function renderer(){
-  const drawn=[],loaded=[],requests=[],fills=[],texts=[];
+  const drawn=[],loaded=[],requests=[],fills=[],texts=[],scales=[];
   class Image {
     set src(value){
       this.value=value;
@@ -23,13 +23,35 @@ function renderer(){
     createLinearGradient:()=>gradient,createRadialGradient:()=>gradient,
     measureText:()=>({width:0}),drawImage:image=>drawn.push(image.value),
     fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,fillText:text=>texts.push([text,ctx.fillStyle]),save:noop,restore:noop,
-    beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop
+    beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
   };
   const canvas={getContext:()=>ctx};
   const context=vm.createContext({Image,URL,document:{baseURI:"https://example.com/"}});
   vm.runInContext(source,context);
-  return {drawn,loaded,requests,fills,texts,render:(band,index,format,background)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background)};
+  return {drawn,loaded,requests,fills,texts,scales,canvas,ctx,render:(band,index,format,background,scale)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale)};
 }
+
+test("high-resolution rendering preserves all designs and formats",async()=>{
+  for(const [format,width,height] of [
+    ["Affisch 4:5",1080,1350],["Instagram",1080,1080],["Story",1080,1920],
+    ["Facebook",1200,630],["Liggande",1920,1080]
+  ]){
+    for(const [index,expected] of [[0,["photo"]],[1,["logo"]],[2,["logo","photo"]]]){
+      const {render,canvas,ctx,scales,drawn}=renderer();
+      await render({photo:"photo",logo:"logo"},index,format,null,3);
+      assert.equal(canvas.width,width*3);
+      assert.equal(canvas.height,height*3);
+      assert.deepEqual(scales,[[3,3]]);
+      assert.equal(ctx.imageSmoothingQuality,"high");
+      assert.deepEqual(drawn,expected);
+    }
+  }
+  const {render,canvas,scales}=renderer();
+  await render({},0,"Facebook");
+  assert.equal(canvas.width,1200);
+  assert.equal(canvas.height,630);
+  assert.deepEqual(scales,[[1,1]]);
+});
 
 test("HTTP images use CORS even with relative or protocol-relative URLs",async()=>{
   const {render,requests}=renderer();

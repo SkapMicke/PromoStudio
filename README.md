@@ -10,6 +10,8 @@ Spelningarna redigeras i JSON-filen, inte på sidan. Bandprofiler och bilder spa
 
 Klicka på en reklambild för att förhandsvisa och ändra dess bakgrundsfärg. Valet gäller bara den designen och spelningen, följer med vid PNG-export och försvinner när sidan laddas om. Originalfärgen kan återställas i färgväljaren.
 
+PNG-exporten skapas med tre gånger förhandsvisningens bredd och höjd för skarpare bilder (affisch 4:5 blir 3240 × 4050 pixlar). Det gäller alla designer, format och bildkällor, även egna bilder och logotyper. Resultatets detaljrikedom begränsas fortfarande av originalbildens kvalitet. Varje spelning har även en separat liggande Facebook-bild på 1200 × 630 pixlar.
+
 ## Pressmaterial
 Bandens bekräftade pressmaterial i `Bandfoton/SDM-Pressmaterial-20271`, `SDM-Pressmaterial-20272` och `SDM-Pressmaterial-20273` kopplas automatiskt till bandprofilerna och reklambilderna. För varje band väljs den första bilden i kategorin `Pressbilder` och en logotyp i `Logotyper` enligt bandets `KALLOR.json`; PNG föredras för logotyper. Endast filer markerade som bekräftat pressmaterial används, inte material i `Presentationsmaterial_EJ_bekraftat_press`. Den första designen använder pressbild, den andra logotyp och den tredje båda. Om en designs huvudbild saknas visas standardutseendet; i den tredje designen visas logotypen ändå om den finns. Egna bilder och logotyper som valts i en bandprofil har företräde.
 

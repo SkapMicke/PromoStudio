@@ -23,6 +23,15 @@ else if(page==="archive"){c.innerHTML=head("Bildarkiv","Använd originalbilder u
 if(startupError||pressError)c.insertAdjacentHTML("afterbegin",'<div class="notice" role="alert">'+esc([startupError,pressError].filter(Boolean).join(" "))+'</div>');
 }
 function eventCard(e){const d=new Date(e.date+"T12:00:00"),band=bandWithPress(state.bands.find(b=>b.name.toLowerCase()===e.band.toLowerCase()));return '<article class="event"><div class="eventhead"><div class="eventtitle"><div class="dateTile"><b>'+d.getDate()+'</b><small>'+d.toLocaleDateString("sv-SE",{month:"short"})+'</small></div><div><h3>'+esc(e.band)+'</h3><p>'+esc(e.venue)+(e.city?" · "+esc(e.city):"")+(e.time?" · "+esc(e.time):"")+'</p><p>'+esc(posterDate(e.date))+'</p></div></div><div class="eventActions">'+(e.status!=="cancelled"&&!band?.photo?'<span class="pill warn">Bandfoto saknas</span>':"")+'<span class="pill '+(e.status==="cancelled"?"warn":"")+'">'+(e.status==="cancelled"?"Inställd":"3 designer")+'</span></div></div>'+(e.status==="cancelled"?"":'<div class="posters">'+STYLES.map((s,i)=>'<div class="poster"><button type="button" class="canvasWrap" data-act="editPoster:'+e.id+':'+i+'" aria-label="Ändra bakgrund för '+esc(s.name)+' – '+esc(e.band)+'"><canvas id="c-'+e.id+'-'+i+'"></canvas><span class="posterEditHint">Ändra bakgrund</span></button><div class="posterfoot"><div><strong>'+s.name+'</strong><small>'+s.desc+'</small></div><button data-act="download:'+e.id+':'+i+'" title="Ladda ned PNG">↓ PNG</button></div></div>').join("")+'</div>')+'</article>'}
+const eventCardWithFacebook=eventCard;
+eventCard=e=>{
+  let card=eventCardWithFacebook(e);
+  if(e.status==="cancelled")return card;
+  card=card.replace("3 designer","3 designer + Facebook");
+  const insertAt=card.lastIndexOf("</div></article>");
+  const facebook='<div class="poster facebookPoster"><div class="canvasWrap"><canvas id="facebook-'+esc(e.id)+'" data-event-id="'+esc(e.id)+'" aria-label="Liggande Facebook-bild för '+esc(e.band)+'"></canvas></div><div class="posterfoot"><div><strong>Facebook</strong><small>Liggande · 1200 × 630</small></div><button data-act="downloadFacebook:'+esc(e.id)+'" title="Ladda ned Facebook-bild">↓ PNG</button></div></div>';
+  return card.slice(0,insertAt)+facebook+card.slice(insertAt);
+};
 function modal(title,body,submit,onSave){$("#modalTitle").textContent=title;$("#modalBody").innerHTML=body;$("#submitDialog").textContent=submit;$("#dialogForm").onsubmit=async e=>{e.preventDefault();try{$("#submitDialog").disabled=true;const ok=await onSave(new FormData(e.target));if(ok!==false){$("#dialog").close();render()}}catch(err){toast(err.message)}finally{$("#submitDialog").disabled=false}};$("#dialog").showModal()}
 $("#closeDialog").onclick=$("#cancelDialog").onclick=()=>$("#dialog").close();
 function editPoster(e,index){
@@ -40,5 +49,34 @@ function readData(file){return new Promise((resolve,reject)=>{if(!file||!file.si
 function editBand(b={}){const linked=!!b.name&&state.events.some(e=>e.band.toLowerCase()===b.name.toLowerCase());modal(b.id?"Redigera bandprofil":"Ny bandprofil",'<div class="formgrid">'+field("name","Bandnamn",b.name,"text",true,linked)+field("color","Profilfärg",b.color||"#e5b968","color")+'<label class="full">Originalbild<input name="photo" type="file" accept="image/png,image/jpeg,image/webp"><small>JPG, PNG eller WebP, max 2 MB. Originalets proportioner bevaras.</small></label><label class="full">Logotyp<input name="logo" type="file" accept="image/png,image/jpeg,image/webp"></label></div>',"Spara profil",async f=>{let v={...b,id:b.id||id(),name:String(f.get("name")).trim(),color:f.get("color")};if(linked&&v.name!==b.name)throw Error("Bandnamnet hämtas från spelplanen.");if(state.bands.some(x=>x.id!==v.id&&x.name.toLowerCase()===v.name.toLowerCase()))throw Error("Bandet finns redan.");for(let k of ["photo","logo"]){const data=await readData(f.get(k));if(data){if(connected){const out=await api("upload",{data,path:"autopromo/"+v.id+"/"+k+"-"+id()});v[k+"Path"]=out.path;v[k]=out.url}else v[k]=data}}state.bands=state.bands.filter(x=>x.id!==v.id);state.bands.push(v);return await persist()})}
 function download(blob,name){const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function posterBlob(canvas){return new Promise((resolve,reject)=>{try{canvas.toBlob(blob=>blob?resolve(blob):reject(Error("Kunde inte skapa PNG-bilden.")))}catch(error){if(error.name==="SecurityError")reject(Error(location.protocol==="file:"?"Bilden kan inte exporteras när sidan öppnas direkt från disk. Starta sidan med npm start och öppna http://localhost:3000.":"Bilden kan inte exporteras eftersom en bildkälla inte tillåter det. Ladda upp bilden i bandprofilen eller använd en källa som tillåter CORS."));else reject(error)}})}
-$("#content").onclick=async ev=>{const b=ev.target.closest("[data-act]");if(!b)return;const [act,a,i]=b.dataset.act.split(":");try{switch(act){case "prev":listPage=Math.max(0,listPage-1);render();break;case "next":listPage++;render();break;case "newBand":editBand();break;case "editBand":editBand(state.bands.find(e=>e.id===a));break;case "editPoster":editPoster(state.events.find(e=>e.id===a),Number(i));break;case "bandEvents":{const band=state.bands.find(x=>x.id===a);if(!band)throw Error("Bandprofilen finns inte längre.");filters.band=band.name;filters.q="";filters.status="all";navigate("events");break}case "download":{const e=state.events.find(e=>e.id===a);const canvas=document.createElement("canvas");await renderPoster(canvas,e,bandWithPress(state.bands.find(b=>b.name.toLowerCase()===e.band.toLowerCase())),Number(i),filters.format,posterColors.get(e.id+":"+i));download(await posterBlob(canvas),e.band+"_"+e.date+"_"+STYLES[i].name+".png");break}case "listArchive":{if(!connected)throw Error("Bildarkivet är inte tillgängligt.");const out=await api("archive",{prefix:$("#archivePrefix").value});archive=out.files;render();if(!archive.length)toast("Inga bilder hittades i den mappen.");break}case "pickArchive":{let x=archive[Number(a)];modal("Välj bandprofil",'<label>Dansband<select name="bid">'+state.bands.map(b=>'<option value="'+esc(b.id)+'">'+esc(b.name)+'</option>').join("")+'</select></label>',"Använd originalbild",async f=>{let b=state.bands.find(b=>b.id===f.get("bid"));if(!b)throw Error("Skapa en bandprofil först.");b.photoPath=x.path;b.photo=x.url;return await persist()});break}}}catch(e){toast(e.message)}};
+$("#content").onclick=async ev=>{const b=ev.target.closest("[data-act]");if(!b)return;const [act,a,i]=b.dataset.act.split(":");try{switch(act){case "prev":listPage=Math.max(0,listPage-1);render();break;case "next":listPage++;render();break;case "newBand":editBand();break;case "editBand":editBand(state.bands.find(e=>e.id===a));break;case "editPoster":editPoster(state.events.find(e=>e.id===a),Number(i));break;case "bandEvents":{const band=state.bands.find(x=>x.id===a);if(!band)throw Error("Bandprofilen finns inte längre.");filters.band=band.name;filters.q="";filters.status="all";navigate("events");break}case "download":{const e=state.events.find(e=>e.id===a);const canvas=document.createElement("canvas");await renderPoster(canvas,e,bandWithPress(state.bands.find(b=>b.name.toLowerCase()===e.band.toLowerCase())),Number(i),filters.format,posterColors.get(e.id+":"+i),3);download(await posterBlob(canvas),e.band+"_"+e.date+"_"+STYLES[i].name+".png");break}case "listArchive":{if(!connected)throw Error("Bildarkivet är inte tillgängligt.");const out=await api("archive",{prefix:$("#archivePrefix").value});archive=out.files;render();if(!archive.length)toast("Inga bilder hittades i den mappen.");break}case "pickArchive":{let x=archive[Number(a)];modal("Välj bandprofil",'<label>Dansband<select name="bid">'+state.bands.map(b=>'<option value="'+esc(b.id)+'">'+esc(b.name)+'</option>').join("")+'</select></label>',"Använd originalbild",async f=>{let b=state.bands.find(b=>b.id===f.get("bid"));if(!b)throw Error("Skapa en bandprofil först.");b.photoPath=x.path;b.photo=x.url;return await persist()});break}}}catch(e){toast(e.message)}};
+$("#content").addEventListener("click",async ev=>{
+  const button=ev.target.closest('[data-act^="downloadFacebook:"]');
+  if(!button)return;
+  try{
+    const e=state.events.find(event=>event.id===button.dataset.act.split(":")[1]);
+    if(!e)throw Error("Spelningen finns inte längre.");
+    const canvas=document.createElement("canvas");
+    await renderPoster(canvas,e,bandWithPress(state.bands.find(b=>b.name.toLowerCase()===e.band.toLowerCase())),0,"Facebook",null,3);
+    download(await posterBlob(canvas),e.band+"_"+e.date+"_Facebook.png");
+  }catch(error){toast(error.message)}
+});
+const renderWithFacebook=render;
+render=()=>{
+  renderWithFacebook();
+  const posterStat=document.querySelectorAll(".stats .stat")[1];
+  if(posterStat){
+    posterStat.querySelector("b").textContent=String(state.events.filter(e=>e.status!=="cancelled"&&e.date>=days(0)).length*4);
+    posterStat.querySelector("small").textContent="Tre designer + Facebook per spelning";
+  }
+  for(const canvas of document.querySelectorAll(".poster canvas"))canvas.style.aspectRatio="auto";
+  for(const canvas of document.querySelectorAll(".facebookPoster canvas")){
+    canvas.parentElement.parentElement.style.gridColumn="1 / -1";
+    canvas.parentElement.parentElement.style.maxWidth="520px";
+    canvas.style.aspectRatio="auto";
+    const e=state.events.find(event=>event.id===canvas.dataset.eventId);
+    if(!e)continue;
+    renderPoster(canvas,e,bandWithPress(state.bands.find(b=>b.name.toLowerCase()===e.band.toLowerCase())),0,"Facebook").catch(error=>{console.error(error);toast(error.message)});
+  }
+};
 render();
