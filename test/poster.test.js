@@ -6,7 +6,7 @@ import vm from "node:vm";
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
 
 function renderer(options={}){
-  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[];
+  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[];
   class Image {
     set src(value){
       this.value=value;
@@ -18,12 +18,12 @@ function renderer(options={}){
     }
   }
   const noop=()=>{};
-  const gradient={addColorStop:noop};
+  const gradient=()=>{const stops=[];gradients.push(stops);return {addColorStop:(position,color)=>stops.push([position,color])}};
   const ctx={
-    createLinearGradient:()=>gradient,createRadialGradient:()=>gradient,
+    createLinearGradient:gradient,createRadialGradient:gradient,
     measureText:()=>({width:0}),drawImage:(image,x,y,w,h)=>{drawn.push(image.value);drawPositions.push({x,y,w,h})},
     fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,fillText:text=>texts.push([text,ctx.fillStyle]),save:noop,restore:noop,
-    beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
+    beginPath:noop,moveTo:noop,lineTo:noop,quadraticCurveTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
   };
   const createCanvas=()=>{const canvas={getContext:()=>({
     drawImage:image=>{canvas.value=image.value},
@@ -33,7 +33,7 @@ function renderer(options={}){
   const canvas={getContext:()=>ctx};
   const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(source,context);
-  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,render:(band,index,format,background,scale,event,backgroundImage)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage)};
+  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }
 
 test("high-resolution rendering preserves all designs and formats",async()=>{
@@ -202,4 +202,23 @@ test("background images fill each poster format without distortion or blank edge
     }
   }
   await assert.rejects(renderer().render({},0,"Facebook",null,1,undefined,"broken"),/bild kunde inte läsas/);
+});
+
+test("themed backgrounds remain distinct and retain poster content across formats and export scales",async()=>{
+  const backgrounds=new Set();
+  for(const theme of ["country","dansbana","natt"]){
+    for(const format of ["Affisch 4:5","Story","Facebook"]){
+      for(const index of [0,1,2,3]){
+        const preview=renderer(),exported=renderer();
+        await preview.render({photo:"photo",logo:"logo",simonPhoto:"simon"},index,format,null,1,undefined,null,theme);
+        await exported.render({photo:"photo",logo:"logo",simonPhoto:"simon"},index,format,null,3,undefined,null,theme);
+        assert.deepEqual(preview.gradients,exported.gradients);
+        assert.deepEqual(preview.drawn,exported.drawn);
+        assert.ok(preview.texts.some(([text,color])=>text==="BAND"&&color==="#fff9ea"));
+        if(format==="Affisch 4:5"&&index===0)backgrounds.add(JSON.stringify(preview.gradients[0]));
+      }
+    }
+  }
+  assert.equal(backgrounds.size,3);
+  await assert.rejects(renderer().render({},0,"Facebook",null,1,undefined,null,"unknown"),/Okänt bakgrundstema/);
 });
