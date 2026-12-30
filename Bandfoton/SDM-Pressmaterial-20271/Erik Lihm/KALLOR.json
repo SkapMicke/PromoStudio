@@ -8,6 +8,21 @@
   "checked_source_pages": [
     "http://www.eriklihm.se/"
   ],
-  "files": [],
+  "files": [
+    {
+      "file": "Pressbilder/erik-lihm-commons.jpg",
+      "category": "Pressbilder",
+      "explicit_press": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "author": "AleWi",
+        "changes": "Beskuren, anpassad för affisch",
+        "source": "https://commons.wikimedia.org/?curid=182960240"
+      },
+      "source_page": "https://commons.wikimedia.org/?curid=182960240",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Erik_Lihm%2C_Seglarbaren%2C_Birka_Gotland_Dansbandsveckan_-_20260120_-_15_%28cropped%29.jpg",
+      "note": "Historiskt konsertfoto från Wikimedia Commons, inte verifierat pressmaterial. CC BY-SA 4.0."
+    }
+  ],
   "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
 }

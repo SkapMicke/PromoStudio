@@ -1,6 +1,6 @@
 {
   "band": "Nick Borgen",
-  "status": "ENDAST_PRESENTATIONSMATERIAL",
+  "status": "LICENSIERAT_MATERIAL",
   "event_count_2027": 1,
   "website": null,
   "facebook": null,
@@ -16,6 +16,20 @@
   ],
   "files": [
     {
+      "file": "Pressbilder/nick-borgen-commons.jpg",
+      "category": "Pressbilder",
+      "explicit_press": false,
+      "license": {
+        "id": "CC-BY-2.0",
+        "author": "Anders Henrikson",
+        "changes": "Beskuren av Luca Lindholm",
+        "source": "https://commons.wikimedia.org/?curid=166122458"
+      },
+      "source_page": "https://commons.wikimedia.org/?curid=166122458",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Nick_Borgen_%288581807824%29_%28cropped%29.jpg",
+      "note": "Fotografi från 2013. CC BY 2.0; fotograf och licens ska anges vid användning."
+    },
+    {
       "file": "Presentationsmaterial_EJ_bekraftat_press/Nickeborgen.jpg",
       "category": "Presentationsmaterial_EJ_bekraftat_press",
       "bytes": 520374,
@@ -29,8 +43,9 @@
       "original_name": "Nickeborgen.jpg",
       "archive_member": null,
       "explicit_press": false,
-      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
     }
   ],
-  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+  "note": "Ett CC BY 2.0-licensierat fotografi från 2013 används med fotograf och licens angivna. Nyare pressbild har inte verifierats."
 }

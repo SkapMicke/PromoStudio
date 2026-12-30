@@ -13,6 +13,24 @@
   ],
   "files": [
     {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/guns-rosor-2024-svenska.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "explicit_press": true,
+      "user_authorized": true,
+      "source_page": "https://gunsrosor.n.nu/pressbilder",
+      "download_url": "https://images.staticjw.com/gun/4506/guns-rosor-nya-2024.jpg",
+      "note": "Bandets egen bildsida. Användningsrätten bekräftad av användaren."
+    },
+    {
+      "file": "Presentationsmaterial_EJ_bekraftat_press/guns-rosor-2023.jpg",
+      "category": "Presentationsmaterial_EJ_bekraftat_press",
+      "explicit_press": true,
+      "user_authorized": true,
+      "source_page": "https://gunsrosor.n.nu/pressbilder",
+      "download_url": "https://images.staticjw.com/gun/9673/image_6483441.jpg",
+      "note": "Bandets egen bildsida. Användningsrätten bekräftad av användaren."
+    },
+    {
       "file": "Affischer_och_pressdokument/guns-rosor-uusin.jpg",
       "category": "Affischer_och_pressdokument",
       "bytes": 64816,
@@ -26,7 +44,8 @@
       "original_name": "guns-rosor-uusin.jpg",
       "archive_member": null,
       "explicit_press": true,
-      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
     },
     {
       "file": "Affischer_och_pressdokument/guns_rosor_plansch-1.jpg",
@@ -42,7 +61,8 @@
       "original_name": "guns_rosor_plansch-1.jpg",
       "archive_member": null,
       "explicit_press": true,
-      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
     },
     {
       "file": "Affischer_och_pressdokument/gunsrosor_a3_vit-page-001.jpg",
@@ -58,7 +78,8 @@
       "original_name": "gunsrosor_a3_vit-page-001.jpg",
       "archive_member": null,
       "explicit_press": true,
-      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+      "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
     }
   ],
   "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."

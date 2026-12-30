@@ -21,7 +21,22 @@
       "original_name": "1774516234-0c4b64c2-affa-4921-bad3-e60a1d228c7e.jpg",
       "archive_member": null,
       "explicit_press": false,
-      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
+    },
+    {
+      "file": "Pressbilder/bhonus-commons.jpg",
+      "category": "Pressbilder",
+      "explicit_press": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "author": "AleWi",
+        "changes": "Anpassad för affisch",
+        "source": "https://commons.wikimedia.org/?curid=134713142"
+      },
+      "source_page": "https://commons.wikimedia.org/?curid=134713142",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Bhonus%2C_Orrskogen%2C_20230718_-_20.jpg",
+      "note": "Historiskt konsertfoto från Wikimedia Commons, inte verifierat pressmaterial. CC BY-SA 4.0."
     }
   ],
   "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."

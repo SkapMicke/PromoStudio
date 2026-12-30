@@ -6,6 +6,21 @@
   "facebook": "https://www.facebook.com/Boogarthistoria",
   "profiles": [],
   "checked_source_pages": [],
-  "files": [],
+  "files": [
+    {
+      "file": "Pressbilder/boogart-commons.jpg",
+      "category": "Pressbilder",
+      "explicit_press": false,
+      "license": {
+        "id": "CC-BY-SA-4.0",
+        "author": "Mats Höglund",
+        "changes": "Anpassad för affisch",
+        "source": "https://commons.wikimedia.org/?curid=53847351"
+      },
+      "source_page": "https://commons.wikimedia.org/?curid=53847351",
+      "download_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Boogart_p%C3%A5_Retromaran_2016.jpg",
+      "note": "Historiskt konsertfoto från Wikimedia Commons, inte verifierat pressmaterial. CC BY-SA 4.0."
+    }
+  ],
   "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
 }

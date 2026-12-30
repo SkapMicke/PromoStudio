@@ -1,11 +1,26 @@
 {
   "band": "Bendix",
-  "status": "EJ_HITTAT",
+  "status": "ANVANDARLEVERERAT",
   "event_count_2027": 13,
   "website": null,
   "facebook": "https://www.facebook.com/kvisten.se",
   "profiles": [],
   "checked_source_pages": [],
-  "files": [],
-  "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."
+  "files": [
+    {
+      "file": "Pressbilder/bendix.jpg",
+      "category": "Pressbilder",
+      "explicit_press": false,
+      "user_authorized": true,
+      "note": "Tillhandahållen av användaren, som bekräftat rätt att använda bilden i appen och på affischer."
+    },
+    {
+      "file": "Logotyper/logga.png",
+      "category": "Logotyper",
+      "explicit_press": false,
+      "user_authorized": true,
+      "note": "Tillhandahållen av användaren, som bekräftat rätt att använda bilden i appen och på affischer."
+    }
+  ],
+  "note": "Materialet har tillhandahållits av användaren; ingen separat presskälla har verifierats."
 }

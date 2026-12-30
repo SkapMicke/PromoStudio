@@ -28,6 +28,20 @@ ctx.putImageData(pixels,0,0);canvas.value=image.value;logoCache.set(image,canvas
 }
 function fitText(ctx,text,x,y,max,size,color,font="Arial",weight="bold",align="center"){ctx.textAlign=align;ctx.fillStyle=color;let s=size;ctx.font=weight+" "+s+"px "+font;while(ctx.measureText(text).width>max&&s>12){s-=2;ctx.font=weight+" "+s+"px "+font;}ctx.fillText(text,x,y);}
 function drawPhoto(ctx,img,x,y,w,h){if(!img)return;const s=Math.min(w/img.width,h/img.height);ctx.drawImage(img,x+(w-img.width*s)/2,y+(h-img.height*s)/2,img.width*s,img.height*s);}
+function photoCreditHeight(credits,k){return credits.length?credits.reduce((sum,c)=>sum+(Math.max(14,18*k)+4)*(c.id==="CC-BY-SA-4.0"?3:2),12):0}
+function drawPhotoCredits(ctx,credits,W,H,k){
+if(!credits.length)return;
+const font=Math.max(14,18*k),lineHeight=font+4,height=photoCreditHeight(credits,k);
+ctx.fillStyle="#151515";ctx.fillRect(0,H-height,W,height);
+let y=H-height+font+5;
+credits.forEach(credit=>{
+fitText(ctx,"Foto: "+credit.author+" · "+credit.changes,W/2,y,W-20,font,"#ffffff","Arial","normal");
+const shareAlike=credit.id==="CC-BY-SA-4.0",license=shareAlike?"CC BY-SA 4.0 · creativecommons.org/licenses/by-sa/4.0":credit.id==="PERMISSION"?"Används med tillstånd":"CC BY 2.0 · creativecommons.org/licenses/by/2.0";
+fitText(ctx,license+" · "+(credit.source||"").replace(/^https:\/\//,""),W/2,y+lineHeight,W-20,font,"#ffffff","Arial","normal");
+if(shareAlike)fitText(ctx,"Bearbetning delas under CC BY-SA 4.0",W/2,y+2*lineHeight,W-20,font,"#ffffff","Arial","normal");
+y+=lineHeight*(shareAlike?3:2);
+});
+}
 function drawBackgroundTheme(ctx,theme,W,H,k){
 ctx.save();
 const colors=theme==="country"?["#553521","#1b100d"]:theme==="dansbana"?["#28483a","#101c18"]:["#1b3556","#090f20"];
@@ -52,9 +66,9 @@ function posterDate(date){return new Date(date+"T12:00:00").toLocaleDateString("
 async function renderPoster(canvas,event,band,index,format="Affisch 4:5",backgroundColor=null,scale=1,backgroundImage=null,backgroundTheme=null){
 if(backgroundColor&&!/^#[0-9a-f]{6}$/i.test(backgroundColor))throw Error("Ogiltig bakgrundsfärg.");
 if(backgroundTheme&&!Object.prototype.hasOwnProperty.call(BACKGROUND_THEMES,backgroundTheme))throw Error("Okänt bakgrundstema.");
-const [W,H]=FORMATS[format]||FORMATS["Affisch 4:5"];canvas.width=W*scale;canvas.height=H*scale;const ctx=canvas.getContext("2d");ctx.scale(scale,scale);ctx.imageSmoothingQuality="high";const k=Math.min(W/1080,H/1350);const landscape=W>H;const bandProfiles=Array.isArray(band)?band:[band];const paired=Array.isArray(event.bands)&&event.bands.length===2;const images=[],logos=[],background=await imageLoad(backgroundImage);
-if(paired){for(let i=0;i<2;i++){const profile=bandProfiles[i];if(index===2){const photo=await loadPairAsset(profile,["photo"]),logo=await loadPairAsset(profile,["logo"]),fallback=photo||logo?null:await loadPairAsset(profile,["simonPhoto"]);images.push(photo?.image||fallback?.image||null);logos.push(logo?transparentLogo(logo.image):null)}else{const asset=await loadPairAsset(profile,index===1?["logo","photo","simonPhoto"]:index===3?["simonPhoto","photo","logo"]:["photo","simonPhoto","logo"]);images.push(asset?.key==="logo"?transparentLogo(asset.image):asset?.image||null);logos.push(null)}}}
-else{for(const profile of bandProfiles){images.push(await imageLoad(index===1?null:index===3?profile?.simonPhoto:profile?.photo));logos.push(transparentLogo(await imageLoad(index===0||index===3?null:profile?.logo)))}}
+const [W,H]=FORMATS[format]||FORMATS["Affisch 4:5"];canvas.width=W*scale;canvas.height=H*scale;const ctx=canvas.getContext("2d");ctx.scale(scale,scale);ctx.imageSmoothingQuality="high";const k=Math.min(W/1080,H/1350);const landscape=W>H;const bandProfiles=Array.isArray(band)?band:[band];const paired=Array.isArray(event.bands)&&event.bands.length===2;const images=[],logos=[],credits=[],background=await imageLoad(backgroundImage);
+if(paired){for(let i=0;i<2;i++){const profile=bandProfiles[i];if(index===2){const photo=await loadPairAsset(profile,["photo"]),logo=await loadPairAsset(profile,["logo"]),fallback=photo||logo?null:await loadPairAsset(profile,["simonPhoto"]);images.push(photo?.image||fallback?.image||null);logos.push(logo?transparentLogo(logo.image):null);if(photo&&profile.photoCredit)credits.push(profile.photoCredit)}else{const asset=await loadPairAsset(profile,index===1?["logo","photo","simonPhoto"]:index===3?["simonPhoto","photo","logo"]:["photo","simonPhoto","logo"]);images.push(asset?.key==="logo"?transparentLogo(asset.image):asset?.image||null);logos.push(null);if(asset?.key==="photo"&&profile.photoCredit)credits.push(profile.photoCredit)}}}
+else{for(const profile of bandProfiles){const image=await imageLoad(index===1?null:index===3?profile?.simonPhoto:profile?.photo);images.push(image);logos.push(transparentLogo(await imageLoad(index===0||index===3?null:profile?.logo)));if(image&&index!==3&&profile.photoCredit)credits.push(profile.photoCredit)}}
 const image=images[0],logo=logos[0],A=bandProfiles[0]?.color||"#e5b968";const style=STYLES[index];let color=index===0?A:style.color;let primary="#fff9ea",secondary="#e5e0d7";
 if(backgroundTheme){drawBackgroundTheme(ctx,backgroundTheme,W,H,k);color=backgroundTheme==="natt"?"#c3dfff":"#f2cd91"}else if(background){const s=Math.max(W/background.width,H/background.height),w=background.width*s,h=background.height*s;ctx.fillStyle="#101419";ctx.fillRect(0,0,W,H);ctx.drawImage(background,(W-w)/2,(H-h)/2,w,h);ctx.fillStyle="rgba(0,0,0,0.68)";ctx.fillRect(0,0,W,H)}else{if(backgroundColor){const rgb=[1,3,5].map(i=>parseInt(backgroundColor.slice(i,i+2),16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);const light=rgb[0]*.2126+rgb[1]*.7152+rgb[2]*.0722>.179;color=light?"#171717":"#ffffff";primary=light?"#171717":"#fff9ea";secondary=light?"#171717":"#e5e0d7";ctx.fillStyle=backgroundColor}else{const bg=ctx.createLinearGradient(0,0,W,H);if(index===0){bg.addColorStop(0,"#382c1e");bg.addColorStop(.5,"#151310");bg.addColorStop(1,"#07090b")}else if(index===1){bg.addColorStop(0,"#121c4e");bg.addColorStop(.55,"#170e38");bg.addColorStop(1,"#06121c")}else if(index===3){bg.addColorStop(0,"#27362e");bg.addColorStop(.5,"#17201b");bg.addColorStop(1,"#090d0b")}else{bg.addColorStop(0,"#623a2a");bg.addColorStop(.5,"#321c22");bg.addColorStop(1,"#101a1e")}ctx.fillStyle=bg}ctx.fillRect(0,0,W,H)}
 if(!backgroundTheme)for(let n=0;n<12;n++){const x=((n*317+101)%W),y=((n*197+60)%H),r=W*(.1+(n%4)*.06);const g=ctx.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,index===1?"#5d85ed24":index===2?"#edb76516":"#dfaf481b");g.addColorStop(1,"#0000");ctx.fillStyle=g;ctx.fillRect(0,0,W,H)}
@@ -71,5 +85,7 @@ if(paired){for(let i=0;i<2;i++){const sx=landscape?px:px+pw*i/2,sy=landscape?py+
 const y=landscape?H*.50:H*.735;const retro=index===2&&!landscape;const bluePanel=index===1&&!landscape;const infoColor=retro?"#6a392a":bluePanel&&!backgroundTheme?style.color:color;ctx.fillStyle=infoColor;ctx.fillRect(x-max*.45,y-H*.055,max*.9,2*k);fitText(ctx,posterDate(event.date).toLocaleUpperCase("sv-SE"),x,y,max,43*k,infoColor,"Arial","bold");
 fitText(ctx,event.venue,x,y+H*.077,max,64*k,retro?"#512a20":bluePanel?"#fff9ea":primary,f,"bold");
 fitText(ctx,[event.city,event.time].filter(Boolean).join("  •  "),x,y+H*.134,max,35*k,retro?"#6a392a":bluePanel?"#e5e0d7":secondary,"Arial","600");
-fitText(ctx,event.status==="cancelled"?"INSTÄLLD":event.demo?"EXEMPEL · EJ VERKLIG SPELNING":"SIMONS DANSMEDIA  ·  AUTOPROMO",x,landscape?H*.90:H*.945,max,21*k,color,"Arial","600");
+const creditHeight=photoCreditHeight(credits,k);
+fitText(ctx,event.status==="cancelled"?"INSTÄLLD":event.demo?"EXEMPEL · EJ VERKLIG SPELNING":"SIMONS DANSMEDIA  ·  AUTOPROMO",x,Math.min(landscape?H*.90:H*.945,H-creditHeight-12*k),max,21*k,color,"Arial","600");
+drawPhotoCredits(ctx,credits,W,H,k);
 }

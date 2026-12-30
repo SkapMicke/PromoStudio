@@ -23,7 +23,9 @@
       "original_name": "thumbnail_Tomas_&_Co_WolframVectorV2HOG.png",
       "archive_member": null,
       "explicit_press": false,
-      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true,
+      "material_kind": "logo"
     },
     {
       "file": "Presentationsmaterial_EJ_bekraftat_press/TomazoGunnar_v5___serialized3.png",
@@ -39,7 +41,8 @@
       "original_name": "TomazoGunnar_v5___serialized3.png",
       "archive_member": null,
       "explicit_press": false,
-      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
     }
   ],
   "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."

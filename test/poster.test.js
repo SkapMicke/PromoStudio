@@ -84,6 +84,28 @@ test("poster designs draw only their assigned press material",async()=>{
   }
 });
 
+test("licensed photos are credited in single and double posters only when shown",async()=>{
+  const credit={author:"Anders Henrikson",changes:"Beskuren av Luca Lindholm",source:"https://commons.wikimedia.org/?curid=166122458"};
+  const band={photo:"photo",logo:"logo",photoCredit:credit};
+  for(const [index,expected] of [[0,true],[1,false],[2,true]]){
+    const {render,texts}=renderer();
+    await render(band,index,"Facebook");
+    assert.equal(texts.some(([text])=>text.includes("Anders Henrikson")),expected);
+    assert.equal(texts.some(([text])=>text.includes("creativecommons.org/licenses/by/2.0")),expected);
+  }
+  const {render,texts}=renderer();
+  await render([{photo:"photo",photoCredit:credit},{logo:"other-logo"}],1,"Affisch 4:5",null,1,{band:"A + B",bands:["A","B"],date:"2027-01-01",venue:"Parken"});
+  assert.ok(texts.some(([text])=>text.includes("Anders Henrikson")));
+});
+
+test("share-alike photos include their license and adaptation notice",async()=>{
+  const credit={id:"CC-BY-SA-4.0",author:"AleWi",changes:"Beskuren",source:"https://commons.wikimedia.org/?curid=123"};
+  const {render,texts}=renderer();
+  await render({photo:"photo",photoCredit:credit},0);
+  assert.ok(texts.some(([text])=>text.includes("creativecommons.org/licenses/by-sa/4.0")));
+  assert.ok(texts.some(([text])=>text.includes("Bearbetning delas under CC BY-SA 4.0")));
+});
+
 test("white logo backgrounds become transparent without removing interior white details",async()=>{
   const {render,prepared}=renderer({logoPixels:true});
   await render({logo:"logo"},1);

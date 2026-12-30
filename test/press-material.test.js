@@ -5,7 +5,7 @@ import {tmpdir} from "node:os";
 import path from "node:path";
 import {buildPressMaterial,selectMaterial} from "../lib/press-material.js";
 
-test("selects only confirmed press assets and prefers a PNG logo",()=>{
+test("selects confirmed press or user-authorized assets and prefers a PNG logo",()=>{
   const files=[
     {file:"Presentationsmaterial_EJ_bekraftat_press/image.jpg",category:"Presentationsmaterial_EJ_bekraftat_press",explicit_press:false},
     {file:"Pressbilder/image.jpg",category:"Pressbilder",explicit_press:true},
@@ -15,6 +15,55 @@ test("selects only confirmed press assets and prefers a PNG logo",()=>{
   assert.equal(selectMaterial(files,"Pressbilder").file,"Pressbilder/image.jpg");
   assert.equal(selectMaterial(files,"Logotyper").file,"Logotyper/logo.png");
   assert.equal(selectMaterial(files.slice(0,1),"Pressbilder"),undefined);
+  assert.equal(selectMaterial([{file:"Pressbilder/user.jpg",category:"Pressbilder",user_authorized:true}],"Pressbilder").file,"Pressbilder/user.jpg");
+  assert.equal(selectMaterial([{file:"Pressbilder/user.jpg",category:"Pressbilder",user_authorized:false}],"Pressbilder"),undefined);
+  assert.equal(selectMaterial([{file:"Pressbilder/free.jpg",category:"Pressbilder",license:{id:"CC-BY-2.0"}}],"Pressbilder").file,"Pressbilder/free.jpg");
+});
+
+test("records attribution for licensed photos and rejects missing credit",async t=>{
+  const root=await mkdtemp(path.join(tmpdir(),"sdm-press-license-test-"));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  await mkdir(path.join(root,"dist"));
+  for(const name of ["SDM-Pressmaterial-20271","SDM-Pressmaterial-20272","SDM-Pressmaterial-20273"])await mkdir(path.join(root,"Bandfoton",name),{recursive:true});
+  const dir=path.join(root,"Bandfoton","SDM-Pressmaterial-20271","Testband");
+  await mkdir(path.join(dir,"Pressbilder"),{recursive:true});
+  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"}]}));
+  await writeFile(path.join(dir,"Pressbilder","foto.jpg"),"photo");
+  const license={id:"CC-BY-2.0",author:"Fotograf",changes:"Beskuren",source:"https://commons.wikimedia.org/?curid=123"};
+  const manifest=()=>writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[{file:"Pressbilder/foto.jpg",category:"Pressbilder",license}]}));
+  await manifest();await buildPressMaterial(root);
+  const text=await readFile(path.join(root,"dist","pressmaterial-data.js"),"utf8");
+  const data=JSON.parse(text.slice("globalThis.PRESSMATERIAL=".length,-2));
+  assert.deepEqual(data.bands.testband.photoCredit,{author:license.author,changes:license.changes,source:license.source,id:license.id});
+  license.author="";await manifest();
+  await assert.rejects(buildPressMaterial(root),/licensuppgifter/);
+});
+
+test("keeps the original photo and exposes authorized alternatives with their own credits",async t=>{
+  const root=await mkdtemp(path.join(tmpdir(),"sdm-photo-variants-"));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  await mkdir(path.join(root,"dist"));
+  for(const name of ["SDM-Pressmaterial-20271","SDM-Pressmaterial-20272","SDM-Pressmaterial-20273"])await mkdir(path.join(root,"Bandfoton",name),{recursive:true});
+  const dir=path.join(root,"Bandfoton","SDM-Pressmaterial-20271","Testband");
+  await mkdir(path.join(dir,"Pressbilder"),{recursive:true});
+  await mkdir(path.join(dir,"Presentationsmaterial_EJ_bekraftat_press"));
+  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"}]}));
+  for(const [folder,name] of [["Pressbilder","first.jpg"],["Pressbilder","commons.jpg"],["Presentationsmaterial_EJ_bekraftat_press","second.jpg"]])await writeFile(path.join(dir,folder,name),name);
+  const license={id:"CC-BY-SA-4.0",author:"Fotograf",changes:"Beskuren",source:"https://commons.wikimedia.org/?curid=123"};
+  await writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[
+    {file:"Presentationsmaterial_EJ_bekraftat_press/second.jpg",category:"Presentationsmaterial_EJ_bekraftat_press",user_authorized:true},
+    {file:"Pressbilder/first.jpg",category:"Pressbilder",explicit_press:true},
+    {file:"Pressbilder/commons.jpg",category:"Pressbilder",license},
+    {file:"Presentationsmaterial_EJ_bekraftat_press/no.jpg",category:"Presentationsmaterial_EJ_bekraftat_press"}
+  ]}));
+  await buildPressMaterial(root);
+  const text=await readFile(path.join(root,"dist","pressmaterial-data.js"),"utf8");
+  const band=JSON.parse(text.slice("globalThis.PRESSMATERIAL=".length,-2)).bands.testband;
+  assert.deepEqual(band.photos.map(item=>item.name),["first.jpg","commons.jpg","second.jpg"]);
+  assert.equal(band.photo,band.photos[0].src);
+  assert.equal(band.photoCredit,undefined);
+  assert.equal(band.photos[1].photoCredit.id,"CC-BY-SA-4.0");
+  assert.equal(band.photos[2].photoCredit,undefined);
 });
 
 test("builds and updates copies without changing original or modified files",async t=>{

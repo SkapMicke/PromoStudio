@@ -24,7 +24,26 @@
       "original_name": "olaojag-webbild.jpg",
       "archive_member": null,
       "explicit_press": false,
-      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Begär tillstånd innan användning."
+      "note": "Presentationsbild från bandets eller arrangörens sida, INTE verifierad som fri pressbild. Användningsrätten har bekräftats av användaren; inte verifierat pressmaterial.",
+      "user_authorized": true
+    },
+    {
+      "file": "Logotyper/olaojaglogofarg.jpg",
+      "category": "Logotyper",
+      "explicit_press": true,
+      "user_authorized": true,
+      "source_page": "https://www.olaojag.se/press.html",
+      "download_url": "https://www.olaojag.se/olaojaglogofarg.jpg",
+      "note": "Logotyp publicerad för annonsering på bandets pressida."
+    },
+    {
+      "file": "Logotyper/olaojaglogosvvit.jpg",
+      "category": "Logotyper",
+      "explicit_press": true,
+      "user_authorized": true,
+      "source_page": "https://www.olaojag.se/press.html",
+      "download_url": "https://www.olaojag.se/olaojaglogosvvit.jpg",
+      "note": "Logotyp publicerad för annonsering på bandets pressida."
     }
   ],
   "note": "Ingen verifierad nedladdningsbar pressfil hittades vid denna genomgång. Kontakta bandet eller bokningsbolaget om du behöver originalpressmaterial."

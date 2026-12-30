@@ -15,13 +15,27 @@ function renderer(){
   const context=vm.createContext({
     loadPairAsset:async(band,keys)=>{const key=keys.find(key=>band[key]);return key?{image:band[key],key}:null},
     transparentLogo:image=>"transparent:"+image,drawPhoto:(_ctx,image)=>drawn.push(image),
-    fitText:(_ctx,text,x,y)=>texts.push({text,x,y})
+    fitText:(_ctx,text,x,y)=>texts.push({text,x,y}),
+    photoCreditHeight:credits=>credits.length?60:0,
+    drawPhotoCredits:(_ctx,credits)=>credits.forEach(credit=>texts.push({text:credit.author}))
   });
+
   vm.runInContext(source,context);
   return {context,canvas,texts,drawn};
 }
 
 function event(date,venue,extra={}){return {band:"Sounders",date,venue,city:"",time:"",status:"active",...extra}}
+
+test("schedule posters credit licensed photos but not unused photos",async()=>{
+  const {context,canvas,texts}=renderer();
+  const band={name:"Nick Borgen",photo:"photo",logo:"logo",photoCredit:{author:"Anders Henrikson"}};
+  const events=[event("2027-01-27","Folkets Park")],period={label:"JANUARI 2027"};
+  await context.renderSchedulePoster(canvas,band,period,events,"photo");
+  assert.ok(texts.some(item=>item.text==="Anders Henrikson"));
+  texts.length=0;
+  await context.renderSchedulePoster(canvas,band,period,events,"logo");
+  assert.ok(!texts.some(item=>item.text==="Anders Henrikson"));
+});
 
 test("period boundaries include the complete week, month, summer and year",()=>{
   const {context}=renderer();
