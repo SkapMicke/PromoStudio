@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import {createHash} from "node:crypto";
 import {mkdtemp,mkdir,readFile,rm,writeFile} from "node:fs/promises";
 import {tmpdir} from "node:os";
 import path from "node:path";
@@ -24,4 +25,13 @@ test("builds one group-photo copy per band and ignores unrelated images",async t
   const copied=path.join(root,"dist",manifest.bands.mickeahlgrens);
   assert.equal(await readFile(copied,"utf8"),"group image");
   assert.deepEqual(await buildSimonPhotos(root),expected);
+});
+
+test("maps the supplied Wahlströms photo to its band profile",async()=>{
+  const text=await readFile(new URL("../dist/simonphotos-data.js",import.meta.url),"utf8");
+  const manifest=JSON.parse(text.slice("globalThis.SIMONPHOTOS=".length,-2));
+  const photo=manifest.bands.wahlstroms;
+  assert.equal(photo,"simonphotos/wahlströms.png");
+  const bytes=await readFile(new URL("../dist/"+photo,import.meta.url));
+  assert.equal(createHash("sha256").update(bytes).digest("hex"),manifest.files[photo]);
 });

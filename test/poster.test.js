@@ -5,13 +5,13 @@ import vm from "node:vm";
 
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
 
-function renderer(){
-  const drawn=[],loaded=[],requests=[],fills=[],texts=[],scales=[];
+function renderer(options={}){
+  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[];
   class Image {
     set src(value){
       this.value=value;
-      this.width=100;
-      this.height=100;
+      this.width=options.logoPixels?5:value==="background"?400:100;
+      this.height=options.logoPixels?5:value==="background"?200:100;
       loaded.push(value);
       requests.push({src:value,crossOrigin:this.crossOrigin});
       queueMicrotask(()=>value==="broken"?this.onerror():this.onload());
@@ -21,14 +21,19 @@ function renderer(){
   const gradient={addColorStop:noop};
   const ctx={
     createLinearGradient:()=>gradient,createRadialGradient:()=>gradient,
-    measureText:()=>({width:0}),drawImage:image=>drawn.push(image.value),
+    measureText:()=>({width:0}),drawImage:(image,x,y,w,h)=>{drawn.push(image.value);drawPositions.push({x,y,w,h})},
     fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,fillText:text=>texts.push([text,ctx.fillStyle]),save:noop,restore:noop,
     beginPath:noop,moveTo:noop,lineTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
   };
+  const createCanvas=()=>{const canvas={getContext:()=>({
+    drawImage:image=>{canvas.value=image.value},
+    getImageData:(x,y,width,height)=>{if(options.pixelError)throw options.pixelError;const data=new Uint8ClampedArray(width*height*4);if(options.logoPixels){for(let i=0;i<width*height;i++){data[i*4]=255;data[i*4+1]=255;data[i*4+2]=255;data[i*4+3]=255}for(let y=1;y<4;y++)for(let x=1;x<4;x++){const i=(y*width+x)*4;data[i]=230;data[i+1]=100;data[i+2]=10}const center=(2*width+2)*4;data[center]=255;data[center+1]=255;data[center+2]=255}return {data}},
+    putImageData:imageData=>{canvas.pixels=imageData.data}
+  })};prepared.push(canvas);return canvas};
   const canvas={getContext:()=>ctx};
-  const context=vm.createContext({Image,URL,document:{baseURI:"https://example.com/"}});
+  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(source,context);
-  return {drawn,loaded,requests,fills,texts,scales,canvas,ctx,render:(band,index,format,background,scale)=>context.renderPoster(canvas,{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale)};
+  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,render:(band,index,format,background,scale,event,backgroundImage)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage)};
 }
 
 test("high-resolution rendering preserves all designs and formats",async()=>{
@@ -79,6 +84,76 @@ test("poster designs draw only their assigned press material",async()=>{
   }
 });
 
+test("white logo backgrounds become transparent without removing interior white details",async()=>{
+  const {render,prepared}=renderer({logoPixels:true});
+  await render({logo:"logo"},1);
+  const pixels=prepared[0].pixels;
+  assert.equal(pixels[3],0);
+  assert.equal(pixels[(2*5+2)*4+3],255);
+});
+
+test("inaccessible logo pixels keep the original visible and report the restriction",async()=>{
+  const error=new Error("Tainted canvas");error.name="SecurityError";
+  const {render,drawn,prepared,warnings}=renderer({pixelError:error});
+  await render({logo:"logo"},1);
+  await render({logo:"logo"},2);
+  assert.deepEqual(drawn,["logo","logo"]);
+  assert.equal(prepared.length,1);
+  assert.equal(warnings.length,1);
+  assert.match(warnings[0][0],/localhost:3000.*CORS/);
+});
+
+test("unexpected errors reading logo pixels are not suppressed",async()=>{
+  const error=new Error("Unexpected failure");
+  await assert.rejects(renderer({pixelError:error}).render({logo:"logo"},1),error);
+});
+
+test("double-dance posters combine both band names and matching media",async()=>{
+  const bands=[{photo:"photo-a",logo:"logo-a"},{photo:"photo-b",logo:"logo-b"}];
+  const event={band:"Band A + Band B",bands:["Band A","Band B"],date:"2027-01-01",venue:"Parken"};
+  for(const [index,expected] of [[0,["photo-a","photo-b"]],[1,["logo-a","logo-b"]],[2,["photo-a","logo-a","photo-b","logo-b"]]]){
+    const {drawn,texts,render}=renderer();
+    await render(bands,index,"Affisch 4:5",null,1,event);
+    assert.deepEqual(drawn,expected);
+    assert.ok(texts.some(([text])=>text==="BAND A"));
+    assert.ok(texts.some(([text])=>text==="BAND B"));
+    assert.ok(texts.some(([text])=>text==="D U B B E L D A N S  ·  NONSTOP"));
+  }
+});
+
+test("double-dance designs use each band's available material when preferred images are missing",async()=>{
+  const event={band:"Band A + Band B",bands:["Band A","Band B"],date:"2027-01-01",venue:"Parken"};
+  const cases=[
+    [0,[{logo:"logo-a"},{photo:"photo-b"}],["logo-a","photo-b"]],
+    [1,[{photo:"photo-a"},{simonPhoto:"simon-b"}],["photo-a","simon-b"]],
+    [2,[{simonPhoto:"simon-a"},{logo:"logo-b"}],["simon-a","logo-b"]],
+    [3,[{simonPhoto:"simon-a"},{photo:"photo-b",logo:"logo-b"}],["simon-a","photo-b"]]
+  ];
+  for(const format of ["Affisch 4:5","Facebook"])for(const [index,bands,expected] of cases){
+    const {drawn,drawPositions,render}=renderer();
+    await render(bands,index,format,null,1,event);
+    assert.deepEqual(drawn,expected);
+    if(format==="Facebook")assert.ok(drawPositions[0].y<drawPositions[1].y);
+    else assert.ok(drawPositions[0].x<drawPositions[1].x);
+  }
+});
+
+test("double-dance missing or broken assets use a fallback or a named placeholder",async()=>{
+  const event={band:"Band A + Band B",bands:["Band A","Band B"],date:"2027-01-01",venue:"Parken"};
+  for(const format of ["Affisch 4:5","Facebook"])for(const index of [0,1,2,3]){
+    const {drawn,texts,warnings,render}=renderer();
+    await render([{simonPhoto:"broken",photo:"photo-a"},{}],index,format,null,1,event);
+    assert.deepEqual(drawn,["photo-a"]);
+    assert.equal(texts.filter(([text])=>text==="BAND B").length,2);
+    if(index===3)assert.equal(warnings.length,1);
+  }
+  const {drawn,texts,render}=renderer();
+  await render([{},{}],3,"Affisch 4:5",null,1,event);
+  assert.deepEqual(drawn,[]);
+  assert.equal(texts.filter(([text])=>text==="BAND A").length,2);
+  assert.equal(texts.filter(([text])=>text==="BAND B").length,2);
+});
+
 test("Simon design uses only its matched group photo",async()=>{
   const {drawn,loaded,render}=renderer();
   await render({photo:"press-photo",logo:"logo",simonPhoto:"simon-photo"},3,"Facebook");
@@ -111,4 +186,20 @@ test("custom backgrounds apply to each design with readable text",async()=>{
     }
   }
   await assert.rejects(renderer().render({},0,"Affisch 4:5","invalid"),/Ogiltig bakgrundsfärg/);
+});
+
+test("background images fill each poster format without distortion or blank edges",async()=>{
+  for(const [format,width,height] of [["Affisch 4:5",1080,1350],["Instagram",1080,1080],["Story",1080,1920],["Facebook",1200,630],["Liggande",1920,1080]]){
+    for(const index of [0,1,2,3]){
+      const {render,drawn,drawPositions,fills}=renderer();
+      await render({photo:"photo",logo:"logo",simonPhoto:"simon"},index,format,null,3,undefined,"background");
+      assert.equal(drawn[0],"background");
+      const {x,y,w,h}=drawPositions[0];
+      assert.equal(w/h,2);
+      assert.ok(x<=0&&y<=0&&x+w>=width&&y+h>=height);
+      assert.ok(Math.abs(x+(w-width)/2)<1e-8&&Math.abs(y+(h-height)/2)<1e-8);
+      assert.equal(fills[1],"rgba(0,0,0,0.68)");
+    }
+  }
+  await assert.rejects(renderer().render({},0,"Facebook",null,1,undefined,"broken"),/bild kunde inte läsas/);
 });
