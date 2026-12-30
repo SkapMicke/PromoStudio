@@ -29,15 +29,21 @@ test("builds and updates copies without changing original or modified files",asy
   await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"},{band:"Saknas"}]}));
   await writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[
     {file:"Pressbilder/bild.jpg",category:"Pressbilder",explicit_press:true},
+    {file:"Logotyper/logo.jpg",category:"Logotyper",explicit_press:true},
     {file:"Logotyper/logo.png",category:"Logotyper",explicit_press:true},
+    {file:"Logotyper/unconfirmed.png",category:"Logotyper",explicit_press:false},
     {file:"Presentationsmaterial_EJ_bekraftat_press/ej.jpg",category:"Presentationsmaterial_EJ_bekraftat_press",explicit_press:false}
   ]}));
   const original=path.join(dir,"Pressbilder","bild.jpg");
   await writeFile(original,"original");
   await writeFile(path.join(dir,"Logotyper","logo.png"),"logo");
+  await writeFile(path.join(dir,"Logotyper","logo.jpg"),"alternate logo");
   assert.deepEqual(await buildPressMaterial(root),{photos:1,logos:1});
   const readManifest=async()=>JSON.parse((await readFile(path.join(root,"dist","pressmaterial-data.js"),"utf8")).slice("globalThis.PRESSMATERIAL=".length,-2));
   const first=await readManifest();
+  assert.deepEqual(first.bands.testband.logos.map(item=>item.name),["logo.png","logo.jpg"]);
+  assert.equal(first.bands.testband.logo,first.bands.testband.logos[0].src);
+  assert.equal(await readFile(path.join(root,"dist",first.bands.testband.logos[1].src),"utf8"),"alternate logo");
   const old=path.join(root,"dist",first.bands.testband.photo);
   assert.equal(await readFile(old,"utf8"),"original");
   assert.equal(first.bands.saknas,undefined);

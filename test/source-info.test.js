@@ -20,6 +20,7 @@ test("indexes event pages and the exact selected image sources",async t=>{
   await writeFile(path.join(pressDir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[
     {file:"Pressbilder/press.jpg",category:"Pressbilder",explicit_press:true,source_page:"https://source.example/press",download_url:"https://source.example/press.jpg"},
     {file:"Logotyper/logo.png",category:"Logotyper",explicit_press:true,source_page:"https://source.example/logo"},
+    {file:"Logotyper/alternativ.jpg",category:"Logotyper",explicit_press:true,source_page:"https://source.example/alternate"},
     {file:"Pressbilder/unconfirmed.jpg",category:"Pressbilder",explicit_press:false,source_page:"https://source.example/unused"}
   ]}));
   await writeFile(path.join(simonDir,"testgrupp.jpg"),"group photo");
@@ -28,14 +29,14 @@ test("indexes event pages and the exact selected image sources",async t=>{
     events:[{band:"Testband",source_url:"https://www.danslogen.se/dansprogram/lan/test"}]
   }));
 
-  assert.deepEqual(await buildSourceInfo(root),{events:1,pressImages:2,simonPhotos:1});
+  assert.deepEqual(await buildSourceInfo(root),{events:1,pressImages:3,simonPhotos:1});
   const text=await readFile(path.join(root,"dist","source-info-data.js"),"utf8");
   const info=JSON.parse(text.slice("globalThis.SOURCEINFO=".length,-2));
   assert.deepEqual(info.events.pages,[
     "https://www.danslogen.se/dansprogram",
     "https://www.danslogen.se/dansprogram/lan/test"
   ]);
-  assert.deepEqual(info.pressImages.map(image=>image.filename),["logo.png","press.jpg"]);
+  assert.deepEqual(info.pressImages.map(image=>image.filename),["logo.png","alternativ.jpg","press.jpg"]);
   assert.equal(info.pressImages.find(image=>image.kind==="Pressbild").downloadUrl,"https://source.example/press.jpg");
   assert.deepEqual(info.simonPhotos,[{band:"Testband",filename:"Testband/testgrupp.jpg"}]);
 });
