@@ -1,4 +1,8 @@
 # SimonsDansStudio
+
+## Tillfälligt pausad webbplats
+Webbplatsen är för närvarande helt dold av regeln `body>*{display:none!important}` längst ned i `dist/vintage.css`. Spelningar, band, bilder och övriga filer är kvar; ta bort regeln för att visa webbplatsen igen.
+
 En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Designerna skapas direkt vid visning och export, inte som förlagrade PNG-filer.
 
 ## Spelprogram
