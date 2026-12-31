@@ -25,18 +25,17 @@ test("indexes event pages and the exact selected image sources",async t=>{
     {file:"Pressbilder/unconfirmed.jpg",category:"Pressbilder",explicit_press:false,source_page:"https://source.example/unused"}
   ]}));
   await writeFile(path.join(simonDir,"testgrupp.jpg"),"group photo");
-  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({
-    source:"Danslogen",source_url:"https://www.danslogen.se/dansprogram",retrieved_on:"2026-12-29",year:2027,
-    events:[{band:"Testband",source_url:"https://www.danslogen.se/dansprogram/lan/test"}]
+  await writeFile(path.join(root,"New.json"),JSON.stringify({
+    researched_at:"2026-12-31",year:2027,bands:[{name:"Testband"}],
+    events:[{band:"Testband",source_url:"https://testband.example/events"}]
   }));
 
   assert.deepEqual(await buildSourceInfo(root),{events:1,pressImages:4,simonPhotos:1});
   const text=await readFile(path.join(root,"dist","source-info-data.js"),"utf8");
   const info=JSON.parse(text.slice("globalThis.SOURCEINFO=".length,-2));
-  assert.deepEqual(info.events.pages,[
-    "https://www.danslogen.se/dansprogram",
-    "https://www.danslogen.se/dansprogram/lan/test"
-  ]);
+  assert.equal(info.events.provider,"New.json");
+  assert.equal(info.events.retrievedOn,"2026-12-31");
+  assert.deepEqual(info.events.pages,["https://testband.example/events"]);
   assert.deepEqual(info.pressImages.map(image=>image.filename),["logo.png","alternativ.jpg","user.jpg","press.jpg"]);
   assert.match(info.pressImages.find(image=>image.filename==="user.jpg").origin,/användaren/);
   assert.equal(info.pressImages.find(image=>image.kind==="Pressbild").downloadUrl,"https://source.example/press.jpg");

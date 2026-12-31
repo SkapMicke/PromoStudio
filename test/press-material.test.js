@@ -27,7 +27,7 @@ test("records attribution for licensed photos and rejects missing credit",async 
   for(const name of ["SDM-Pressmaterial-20271","SDM-Pressmaterial-20272","SDM-Pressmaterial-20273"])await mkdir(path.join(root,"Bandfoton",name),{recursive:true});
   const dir=path.join(root,"Bandfoton","SDM-Pressmaterial-20271","Testband");
   await mkdir(path.join(dir,"Pressbilder"),{recursive:true});
-  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"}]}));
+  await writeFile(path.join(root,"New.json"),JSON.stringify({events:[{band:"Testband"}],bands:[{name:"Testband"}]}));
   await writeFile(path.join(dir,"Pressbilder","foto.jpg"),"photo");
   const license={id:"CC-BY-2.0",author:"Fotograf",changes:"Beskuren",source:"https://commons.wikimedia.org/?curid=123"};
   const manifest=()=>writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[{file:"Pressbilder/foto.jpg",category:"Pressbilder",license}]}));
@@ -47,7 +47,7 @@ test("keeps the original photo and exposes authorized alternatives with their ow
   const dir=path.join(root,"Bandfoton","SDM-Pressmaterial-20271","Testband");
   await mkdir(path.join(dir,"Pressbilder"),{recursive:true});
   await mkdir(path.join(dir,"Presentationsmaterial_EJ_bekraftat_press"));
-  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"}]}));
+  await writeFile(path.join(root,"New.json"),JSON.stringify({events:[{band:"Testband"}],bands:[{name:"Testband"}]}));
   for(const [folder,name] of [["Pressbilder","first.jpg"],["Pressbilder","commons.jpg"],["Presentationsmaterial_EJ_bekraftat_press","second.jpg"]])await writeFile(path.join(dir,folder,name),name);
   const license={id:"CC-BY-SA-4.0",author:"Fotograf",changes:"Beskuren",source:"https://commons.wikimedia.org/?curid=123"};
   await writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[
@@ -75,7 +75,7 @@ test("builds and updates copies without changing original or modified files",asy
   const dir=path.join(base,"SDM-Pressmaterial-20271","Testband");
   await mkdir(path.join(dir,"Pressbilder"),{recursive:true});
   await mkdir(path.join(dir,"Logotyper"));
-  await writeFile(path.join(root,"SDM-Danslogen-Spelningar-2027.json"),JSON.stringify({events:[{band:"Testband"},{band:"Saknas"}]}));
+  await writeFile(path.join(root,"New.json"),JSON.stringify({events:[{band:"Testband"},{band:"Saknas"}],bands:[{name:"Testband"},{name:"Saknas"}]}));
   await writeFile(path.join(dir,"KALLOR.json"),JSON.stringify({band:"Testband",files:[
     {file:"Pressbilder/bild.jpg",category:"Pressbilder",explicit_press:true},
     {file:"Logotyper/logo.jpg",category:"Logotyper",explicit_press:true},

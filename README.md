@@ -1,12 +1,12 @@
 # SimonsDansStudio
 
-## Tillfälligt pausad webbplats
-Webbplatsen är för närvarande helt dold av regeln `body>*{display:none!important}` längst ned i `dist/vintage.css`. Spelningar, band, bilder och övriga filer är kvar; ta bort regeln för att visa webbplatsen igen.
+## Webbplatsens visning
+Pausläget är borttaget i projektet, så sidorna visar nu spelningar och band från `New.json`. För att pausa visningen igen kan regeln `body>*{display:none!important}` läggas till längst ned i `dist/vintage.css`.
 
 En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Designerna skapas direkt vid visning och export, inte som förlagrade PNG-filer.
 
 ## Spelprogram
-Sidan visar spelningarna från `SDM-Danslogen-Spelningar-2027.json` utan manuell import. För att sidan även ska fungera öppnad direkt som en lokal fil används en genererad kopia i `dist/spelningar-data.js`. När JSON-filen ändras, kör `npm run generate:events` och ladda om sidan. Vercel kör kommandot vid varje ny driftsättning. Ändringar i JSON-filen syns inte förrän kopian har genererats om.
+`New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Den tidigare `SDM-Danslogen-Spelningar-2027.json`-filen lämnas orörd. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
 
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
 
@@ -16,7 +16,7 @@ När webbplatsen är publicerad på en HTTPS-adress kan den läggas till som en 
 Appen hämtar sidan och bilderna över internet och fungerar inte garanterat offline. Lokalt sparade bandprofiler synkroniseras inte mellan enheter och kan vara separata mellan webbläsaren och en installerad webbapp.
 
 ## Spelningar och reklambilder
-Spelningarna redigeras i JSON-filen, inte på sidan. Bandprofiler och bilder sparas separat lokalt i webbläsaren; befintliga lokala spelningar skrivs inte över. Spelprogrammet är en ögonblicksbild och uppdateras inte automatiskt från Danslogen. Vid publicering ingår spelningarnas band, datum, plats, ort och tid i den offentliga webbplatsen.
+Spelningarna och banden hämtas från `New.json`, inte från sidans lokala lagring. Lokalt sparade bandprofiler och bilder bevaras; nya band från JSON-filen läggs till utan att befintliga profiler skrivs över.
 
 Vyn **Dubbeldanser** samlar spelningar där exakt två olika band har samma datum, dansställe, ort och speltid. Varje nonstopkväll visas med en gemensam affisch där båda bandens namn och tillgängliga bilder/logotyper ingår. Saknas en designs bild för ett band används bandets övriga bildmaterial; i Simon-designen väljs i första hand bandets vanliga bild. Om inget bildmaterial finns visas bandets namn i en markerad ruta. Spelningar med olika tider, fler än två band eller utan angiven tid grupperas inte.
 

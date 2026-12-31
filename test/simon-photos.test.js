@@ -35,3 +35,17 @@ test("maps the supplied Wahlströms photo to its band profile",async()=>{
   const bytes=await readFile(new URL("../dist/"+photo,import.meta.url));
   assert.equal(createHash("sha256").update(bytes).digest("hex"),manifest.files[photo]);
 });
+
+test("keeps generated photo mappings when their original folder is unavailable",async t=>{
+  const root=await mkdtemp(path.join(tmpdir(),"sdm-simon-photo-preserve-"));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  await mkdir(path.join(root,"Bandfoton"));
+  await mkdir(path.join(root,"dist"));
+  const manifest={bands:{wahlstroms:"simonphotos/wahlströms.png"},files:{},sources:[{band:"Wahlströms",filename:"Wahlströms/grupp.png"}]};
+  const manifestPath=path.join(root,"dist","simonphotos-data.js");
+  const contents="globalThis.SIMONPHOTOS="+JSON.stringify(manifest)+";\n";
+  await writeFile(manifestPath,contents);
+
+  assert.deepEqual(await buildSimonPhotos(root),{photos:1,sources:manifest.sources});
+  assert.equal(await readFile(manifestPath,"utf8"),contents);
+});
