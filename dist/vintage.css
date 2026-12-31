@@ -126,6 +126,19 @@ p{color:var(--muted)}
   border-radius:4px;
 }
 .notice p{color:#67432a}
+.missingBand{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px 25px;
+  padding:21px 24px;
+  margin-bottom:28px;
+}
+.missingBand h2{margin-bottom:5px;font-size:21px}
+.missingBand p{margin:0}
+.missingBand .gold{text-decoration:none}
+.missingBand a:focus-visible{outline:3px solid #b45a25;outline-offset:3px}
 .sectionHead{border-bottom:1px solid #a97a4a;padding-bottom:9px}
 .sectionHead h2{color:#492817}
 .filters input,.filters select,input,select,textarea{
