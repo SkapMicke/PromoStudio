@@ -137,8 +137,6 @@ p{color:var(--muted)}
 }
 .missingBand h2{margin-bottom:5px;font-size:21px}
 .missingBand p{margin:0}
-.missingBand .gold{text-decoration:none}
-.missingBand a:focus-visible{outline:3px solid #b45a25;outline-offset:3px}
 .sectionHead{border-bottom:1px solid #a97a4a;padding-bottom:9px}
 .sectionHead h2{color:#492817}
 .filters input,.filters select,input,select,textarea{
