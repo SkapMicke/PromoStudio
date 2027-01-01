@@ -1,0 +1,23 @@
+.promohub-shell {
+  position: fixed;
+  z-index: 2;
+  top: 70px;
+  right: 0;
+  bottom: 0;
+  left: 235px;
+  background: #111217;
+}
+
+.promohub-shell iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 700px) {
+  .promohub-shell {
+    top: 59px;
+    left: 0;
+  }
+}

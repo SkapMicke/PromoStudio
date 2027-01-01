@@ -1,0 +1,9 @@
+const test=require('node:test');
+const assert=require('node:assert/strict');
+const snapshot=require('../gallery-snapshot');
+const {extractAlbums,parseLiteral}=require('../lib/gallery-catalog');
+const imageProxy=require('../api/simon-image');
+test('verified snapshot contains 24 albums and 1051 unique image references',()=>{let images=snapshot.flatMap(x=>x.images);assert.equal(snapshot.length,24);assert.equal(images.length,1051);assert.equal(new Set(images).size,1051);assert.ok(images.every(x=>/^[a-f0-9]{24}$/.test(x)));assert.equal(snapshot.find(a=>a.id==='sounders').images.length,40)});
+test('public JS literal parser merges new images and albums without losing old ones',()=>{let result=extractAlbums("window.galleryData = [{id:'sounders', name:'Sounders', photos:[{thumb:'assets/portfolio-previews/v1/aaaaaaaaaaaaaaaaaaaaaaaa-480.webp'},],}, {id:'new-band',name:'New Band',images:['assets/portfolio-previews/v1/bbbbbbbbbbbbbbbbbbbbbbbb-1600.webp']}];",snapshot);assert.equal(result.matched,2);assert.equal(result.albums.length,25);assert.equal(result.albums.find(x=>x.id==='sounders').images.length,41);assert.equal(result.albums.at(-1).images[0],'bbbbbbbbbbbbbbbbbbbbbbbb')});
+test('parser does not execute remote JS or accept computed expressions',()=>{global.pwned=false;assert.throws(()=>parseLiteral('{ value: (global.pwned=true) }',0));assert.equal(global.pwned,false);assert.equal(extractAlbums('(()=>{ console.log("anything") })()',snapshot).matched,0)});
+test('image endpoint rejects arbitrary URLs or traversal',async()=>{let res={statusCode:200,end(){},setHeader(){}};await imageProxy({method:'GET',url:'/api/simon-image?file=https://bad.example/x.webp'},res);assert.equal(res.statusCode,400);await imageProxy({method:'GET',url:'/api/simon-image?file=../private.webp'},res);assert.equal(res.statusCode,400)});

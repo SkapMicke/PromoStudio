@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#29180f"><title>SDM PromoStudio — Simons DansMedia</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="topbar">
+  <div class="brand"><img class="brand-logo" src="assets/simons-dansmedia-logo.png" alt="Simons DansMedia – Route 66-logotyp"><div><strong>SDM<span class="accent">.</span> PromoStudio</strong><small>SIMONS DANSMEDIA</small></div></div>
+  <div class="project-name"><input id="projectName" aria-label="Projektnamn" value="Danskväll – ny affisch"><span id="saveStatus">✓ Sparad på enheten</span></div>
+  <div class="head-actions"><button class="btn quiet" id="undo" title="Ångra (Ctrl+Z)">↶</button><button class="btn quiet" id="redo" title="Gör om (Ctrl+Shift+Z)">↷</button><span class="divider"></span><button class="btn" id="projectsBtn">Mina projekt</button><button class="btn primary" id="exportBtn">Exportera</button></div>
+</header>
+<main class="workspace">
+  <nav class="toolrail" aria-label="Projektverktyg">
+    <button class="navbtn" data-tab="create"><span>✦</span>Skapa</button>
+    <button class="navbtn active" data-tab="templates"><span>▦</span>Mallar</button>
+    <button class="navbtn" data-tab="text"><span>T</span>Text</button>
+    <button class="navbtn" data-tab="uploads"><span>▧</span>Bilder</button>
+    <button class="navbtn" data-tab="simon"><span>▣</span>Simons bilder</button>
+    <button class="navbtn" data-tab="elements"><span>◇</span>Former</button>
+    <button class="navbtn" data-tab="background"><span>◩</span>Bakgrund</button>
+    <button class="navbtn" data-tab="brand"><span>✦</span>Bandprofil</button>
+    <div class="rail-bottom"><button class="navbtn" id="helpBtn"><span>?</span>Hjälp</button></div>
+  </nav>
+  <aside class="leftpanel"><div id="leftContent"></div></aside>
+  <section class="stage">
+    <div class="stage-toolbar"><div class="flex"><button id="formatsBtn" class="btn">▣ <span id="formatLabel">Instagram-inlägg</span> <span class="muted">⌄</span></button><button id="fitBtn" class="btn quiet" title="Anpassa till ytan">⛶</button><button id="gridBtn" class="btn quiet" title="Stödlinjer">#</button></div><div class="flex"><button id="mobileToolsBtn" class="btn quiet">Verktyg</button><button id="mobileEditBtn" class="btn quiet">Redigera</button><button id="previewBtn" class="btn quiet">◉ Förhandsvisa</button></div></div>
+    <div class="stage-area" id="stageArea"><div id="canvasWrap"><canvas id="artboard" aria-label="Affischredigerare"></canvas></div></div>
+    <footer class="stage-footer"><span id="canvasInfo">1080 × 1080 px</span><div class="flex"><button class="btn quiet" id="zoomOut">−</button><input id="zoomRange" type="range" min="10" max="125" value="50" aria-label="Zoom"><span id="zoomLabel">50%</span><button class="btn quiet" id="zoomIn">+</button><button class="btn quiet" id="zoomFit">Anpassa</button></div></footer>
+  </section>
+  <aside class="rightpanel">
+    <div class="side-tabs"><button id="inspectorTab" class="side-active">Redigera</button><button id="layerTab">Lager <span id="layerCount">0</span></button></div>
+    <div id="inspector" class="inspector"></div><div id="layers" class="inspector" hidden></div>
+    <div class="side-footer"><span class="green-dot"></span> Ändringar sparas automatiskt</div>
+  </aside>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal-layer" id="modalLayer" hidden><div class="modal" id="modal"></div></div>
+<input type="file" id="imageFile" accept="image/*" multiple hidden><input type="file" id="projectFile" accept=".json,application/json" hidden>
+<script src="gallery-snapshot.js"></script>
+<script src="app.js"></script>
+<script src="studio-plus.js"></script>
+<script src="lib/raster-pdf.js"></script>
+<script src="lib/local-image-prompt.js"></script>
+<script src="creation-tools.js"></script>
+</body></html>

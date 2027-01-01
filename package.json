@@ -4,8 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node lib/serve.js",
+    "start": "npm run build:promohub && node lib/serve.js",
     "test": "node --test",
+    "pretest": "npm run build:promohub",
+    "build:promohub": "node lib/build-promohub.js",
     "generate:events": "node lib/build-events.js",
     "generate:press": "node lib/build-press.js",
     "generate:simon-photos": "node lib/build-simon-photos.js",

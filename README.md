@@ -3,7 +3,7 @@
 ## Webbplatsens visning
 Pausläget är borttaget i projektet, så sidorna visar nu spelningar och band från `New.json`. För att pausa visningen igen kan regeln `body>*{display:none!important}` läggas till längst ned i `dist/vintage.css`.
 
-En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Designerna skapas direkt vid visning och export, inte som förlagrade PNG-filer.
+En webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Spelningarnas reklambilder skapas i webbläsaren; uppladdade original förblir oförändrade. PromoHub innehåller dessutom ett separat designverktyg och valfri bildgenerering.
 
 ## Spelprogram
 `New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
@@ -11,6 +11,11 @@ En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Ve
 Spelningar döljs automatiskt när sluttiden har passerat i tidszonen Europe/Stockholm. Saknas sluttid används starttiden; saknas klockslag döljs spelningen efter dagens slut. Övernattningsspelningar använder angivet slutdatum eller dagsskifte. Uppgifterna ligger kvar i `New.json`, och en öppen sida uppdateras automatiskt.
 
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
+
+## PromoHub
+Öppna **PromoHub** i menyn under **Arbetsplats** för hela designstudion: mallar, lager, format, bild- och logotypverktyg, Simons bildgalleri, PDF-export och lokal SDXL-bildgenerering. PromoHub visas i en egen vy så dess redigerare och utseende inte påverkar övriga sidor. Projekt och bilder sparas separat i webbläsarens lokala lagring.
+
+På Windows kan lokal bildgenerering installeras med `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\promohub\setup-local-image-ai.ps1`. Den kräver Python 3.13, en NVIDIA-GPU med CUDA-stöd och ungefär 8–12 GB ledigt diskutrymme. Utan den installationen fungerar resten av PromoHub som vanligt. På Vercel kan valfri bildtjänst ställas in med `SDM_AI_GENERATE_URL` och `SDM_AI_API_KEY`; den lokala GPU-modellen körs inte i Vercel.
 
 ## Installera på telefonen
 När webbplatsen är publicerad på en HTTPS-adress kan den läggas till som en webbapp på hemskärmen. Tryck på **Installera appen** på sidan eller använd webbläsarens meny. På iPhone och iPad öppnas sidan i Safari: tryck på Dela och välj **Lägg till på hemskärmen**; välj även Öppna som webbapp om alternativet visas. På Android används webbläsarens alternativ **Installera app** eller **Lägg till på startskärmen**.
