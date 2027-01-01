@@ -110,6 +110,19 @@
       "archive_member": null,
       "explicit_press": true,
       "note": "Publicerat som press-/arrangörsmaterial; rättigheter och aktualitet behöver kontrolleras."
+    },
+    {
+      "file": "Logotyper/logotyp.png",
+      "category": "Logotyper",
+      "bytes": 1617517,
+      "dimensions": [
+        2170,
+        725
+      ],
+      "sha256": "3b9c0d9aeb2909d8ab5f7da654811004ed91dcabd3f73248cae741c040092f2c",
+      "original_name": "logotyp.png",
+      "user_authorized": true,
+      "note": "Tillhandahållen av användaren för användning som Blenders logotyp."
     }
   ],
   "note": "Material hämtat från offentliga press- eller bokningskällor. Kontrollera tillstånd, fotografens kreditering och att bandbilden är aktuell."

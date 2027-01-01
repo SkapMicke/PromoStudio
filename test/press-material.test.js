@@ -20,6 +20,15 @@ test("selects confirmed press or user-authorized assets and prefers a PNG logo",
   assert.equal(selectMaterial([{file:"Pressbilder/free.jpg",category:"Pressbilder",license:{id:"CC-BY-2.0"}}],"Pressbilder").file,"Pressbilder/free.jpg");
 });
 
+test("uses the supplied PNG as Blender's user-authorized logo",async()=>{
+  const dir=path.join(process.cwd(),"Bandfoton","SDM-Pressmaterial-20271","Blender");
+  const info=JSON.parse(await readFile(path.join(dir,"KALLOR.json"),"utf8"));
+  const logo=selectMaterial(info.files,"Logotyper");
+  assert.equal(logo.file,"Logotyper/logotyp.png");
+  assert.equal(logo.user_authorized,true);
+  assert.equal((await stat(path.join(dir,logo.file))).size,logo.bytes);
+});
+
 test("records attribution for licensed photos and rejects missing credit",async t=>{
   const root=await mkdtemp(path.join(tmpdir(),"sdm-press-license-test-"));
   t.after(()=>rm(root,{recursive:true,force:true}));
