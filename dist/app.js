@@ -146,4 +146,7 @@ render=()=>{
     renderPoster(canvas,e,posterBand(e),0,"Facebook",posterColors.get(e.id+":facebook"),1,posterImages.get(e.id+":facebook"),posterThemes.get(e.id+":facebook")).catch(error=>{console.error(error);toast(error.message)});
   }
 };
+function removeExpiredEvents(){const previous=state.events.length;state.events=state.events.filter(event=>!eventHasPassed(event));return state.events.length!==previous}
+removeExpiredEvents();
+setInterval(()=>{if(removeExpiredEvents())render()},15000);
 render();

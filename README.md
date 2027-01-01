@@ -8,6 +8,8 @@ En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Ve
 ## Spelprogram
 `New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
 
+Spelningar döljs automatiskt när sluttiden har passerat i tidszonen Europe/Stockholm. Saknas sluttid används starttiden; saknas klockslag döljs spelningen efter dagens slut. Övernattningsspelningar använder angivet slutdatum eller dagsskifte. Uppgifterna ligger kvar i `New.json`, och en öppen sida uppdateras automatiskt.
+
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
 
 ## Installera på telefonen

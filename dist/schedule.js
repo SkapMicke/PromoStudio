@@ -25,10 +25,58 @@ function scheduleRange(type,value){
   return {start:iso(start),end:iso(end),label};
 }
 
-function scheduleEvents(events,band,type,value){
+function parseEventTime(value){
+  const match=/^(\d{1,2})[.:](\d{2})(?::(\d{2}))?$/.exec(String(value??"").trim());
+  if(!match)return null;
+  const hour=Number(match[1]),minute=Number(match[2]),second=Number(match[3]||0);
+  if(minute>59||second>59||hour>24||hour===24&&(minute!==0||second!==0))return null;
+  return {time:hour===24?"00:00":`${String(hour).padStart(2,"0")}:${match[2]}`,nextDay:hour===24};
+}
+
+function validEventDate(value){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(String(value||"")))return false;
+  const date=new Date(value+"T00:00:00Z");
+  return !Number.isNaN(date.getTime())&&date.toISOString().slice(0,10)===value;
+}
+
+function nextEventDate(value){
+  const date=new Date(value+"T00:00:00Z");
+  date.setUTCDate(date.getUTCDate()+1);
+  return date.toISOString().slice(0,10);
+}
+
+function eventExpiry(event){
+  if(!event||!validEventDate(event.date))return null;
+  const range=String(event.time||"").split(/\s*[-–—]\s*/);
+  const start=parseEventTime(event.start_time)||parseEventTime(range[0]);
+  const end=parseEventTime(event.end_time)||(range.length>1?parseEventTime(range[1]):null)||start||parseEventTime(range[0]);
+  if(!end)return {date:nextEventDate(event.date),time:"00:00"};
+
+  const explicitEndDate=validEventDate(event.end_date)&&event.end_date>=event.date?event.end_date:null;
+  const overnight=end.nextDay||Number(event.end_day_offset)>0||Boolean(start&&end.time<=start.time);
+  return {date:explicitEndDate|| (overnight?nextEventDate(event.date):event.date),time:end.time};
+}
+
+function eventHasPassed(event,now=new Date()){
+  const expiry=eventExpiry(event);
+  if(!expiry)return false;
+  const parts=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{
+    timeZone:"Europe/Stockholm",
+    year:"numeric",
+    month:"2-digit",
+    day:"2-digit",
+    hour:"2-digit",
+    minute:"2-digit",
+    hourCycle:"h23"
+  }).formatToParts(now).map(part=>[part.type,part.value]));
+  const currentDate=`${parts.year}-${parts.month}-${parts.day}`,currentTime=`${parts.hour}:${parts.minute}`;
+  return currentDate>expiry.date||currentDate===expiry.date&&currentTime>=expiry.time;
+}
+
+function scheduleEvents(events,band,type,value,now=new Date()){
   if(!band)throw Error("Välj ett band.");
   const range=scheduleRange(type,value),name=band.trim().toLocaleLowerCase("sv-SE");
-  const selected=events.filter(event=>event.band.trim().toLocaleLowerCase("sv-SE")===name&&event.date>=range.start&&event.date<range.end);
+  const selected=events.filter(event=>!eventHasPassed(event,now)&&event.band.trim().toLocaleLowerCase("sv-SE")===name&&event.date>=range.start&&event.date<range.end);
   selected.sort((a,b)=>a.date.localeCompare(b.date)||a.time.localeCompare(b.time)||a.venue.localeCompare(b.venue,"sv"));
   return {range,events:selected};
 }

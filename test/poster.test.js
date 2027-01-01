@@ -6,7 +6,7 @@ import vm from "node:vm";
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
 
 function renderer(options={}){
-  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[];
+  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[],pixelReads=[];
   class Image {
     set src(value){
       this.value=value;
@@ -18,7 +18,7 @@ function renderer(options={}){
     }
   }
   const noop=()=>{};
-  const gradient=()=>{const stops=[];gradients.push(stops);return {addColorStop:(position,color)=>stops.push([position,color])}};
+  const gradient=()=>{const stops=[];gradients.push(stops);return {stops,addColorStop:(position,color)=>stops.push([position,color])}};
   const ctx={
     createLinearGradient:gradient,createRadialGradient:gradient,
     measureText:()=>({width:0}),drawImage:(image,x,y,w,h)=>{drawn.push(image.value);drawPositions.push({x,y,w,h})},
@@ -27,13 +27,14 @@ function renderer(options={}){
   };
   const createCanvas=()=>{const canvas={getContext:()=>({
     drawImage:image=>{canvas.value=image.value},
-    getImageData:(x,y,width,height)=>{if(options.pixelError)throw options.pixelError;const data=new Uint8ClampedArray(width*height*4);if(options.logoPixels){for(let i=0;i<width*height;i++){data[i*4]=255;data[i*4+1]=255;data[i*4+2]=255;data[i*4+3]=255}for(let y=1;y<4;y++)for(let x=1;x<4;x++){const i=(y*width+x)*4;data[i]=230;data[i+1]=100;data[i+2]=10}const center=(2*width+2)*4;data[center]=255;data[center+1]=255;data[center+2]=255}return {data}},
+    createLinearGradient:gradient,fillRect:noop,
+    getImageData:(x,y,width,height)=>{pixelReads.push(canvas);if(options.pixelError)throw options.pixelError;const data=new Uint8ClampedArray(width*height*4);if(options.logoPixels){for(let i=0;i<width*height;i++){data[i*4]=255;data[i*4+1]=255;data[i*4+2]=255;data[i*4+3]=255}for(let y=1;y<4;y++)for(let x=1;x<4;x++){const i=(y*width+x)*4;data[i]=230;data[i+1]=100;data[i+2]=10}const center=(2*width+2)*4;data[center]=255;data[center+1]=255;data[center+2]=255}return {data}},
     putImageData:imageData=>{canvas.pixels=imageData.data}
   })};prepared.push(canvas);return canvas};
   const canvas={getContext:()=>ctx};
   const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(source,context);
-  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
+  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }
 
 test("high-resolution rendering preserves all designs and formats",async()=>{
@@ -84,6 +85,24 @@ test("poster designs draw only their assigned press material",async()=>{
   }
 });
 
+test("all poster designs blend the edges of every displayed photo and logo",async()=>{
+  for(const [band,index,expectedImages] of [
+    [{photo:"photo",logo:"logo"},0,1],
+    [{photo:"photo",logo:"logo"},1,1],
+    [{photo:"photo",logo:"logo"},2,2],
+    [{simonPhoto:"simon-photo"},3,1]
+  ]){
+    const {render,gradients}=renderer();
+    await render(band,index,"Affisch 4:5");
+    assert.equal(gradients.filter(stops=>stops.some(([,color])=>color==="rgba(0, 0, 0, 1)")).length,expectedImages*4);
+  }
+
+  const pair={band:"Band A + Band B",bands:["Band A","Band B"],date:"2027-01-01",venue:"Parken"};
+  const {render,gradients}=renderer();
+  await render([{photo:"photo-a",logo:"logo-a"},{photo:"photo-b",logo:"logo-b"}],2,"Affisch 4:5",null,1,pair);
+  assert.equal(gradients.filter(stops=>stops.some(([,color])=>color==="rgba(0, 0, 0, 1)")).length,16);
+});
+
 test("licensed photos are credited in single and double posters only when shown",async()=>{
   const credit={author:"Anders Henrikson",changes:"Beskuren av Luca Lindholm",source:"https://commons.wikimedia.org/?curid=166122458"};
   const band={photo:"photo",logo:"logo",photoCredit:credit};
@@ -116,11 +135,11 @@ test("white logo backgrounds become transparent without removing interior white 
 
 test("inaccessible logo pixels keep the original visible and report the restriction",async()=>{
   const error=new Error("Tainted canvas");error.name="SecurityError";
-  const {render,drawn,prepared,warnings}=renderer({pixelError:error});
+  const {render,drawn,pixelReads,warnings}=renderer({pixelError:error});
   await render({logo:"logo"},1);
   await render({logo:"logo"},2);
   assert.deepEqual(drawn,["logo","logo"]);
-  assert.equal(prepared.length,1);
+  assert.equal(pixelReads.length,1);
   assert.equal(warnings.length,1);
   assert.match(warnings[0][0],/localhost:3000.*CORS/);
 });

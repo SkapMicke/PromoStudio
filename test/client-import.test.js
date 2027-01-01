@@ -50,6 +50,7 @@ test("the bundled program matches the source file",()=>{
   }));
   assert.equal(JSON.stringify(imported.map(fields)),JSON.stringify(expected.map(fields)),"Kör npm run generate:events för att uppdatera kopian.");
   assert.equal(JSON.stringify(bundled.bands.map(band=>band.name)),JSON.stringify(source.bands.map(band=>band.name)));
+  assert.equal(imported.find(event=>event.id==="blender-2027-01-03-folkets-park").end_day_offset,1);
 });
 
 test("loads all New.json bands without replacing saved profile data",()=>{

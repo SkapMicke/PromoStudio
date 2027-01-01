@@ -27,7 +27,17 @@ while(head<tail){const p=queue[head++],x=p%width,y=(p-x)/width;if(x>0)add((p-1)*
 ctx.putImageData(pixels,0,0);canvas.value=image.value;logoCache.set(image,canvas);return canvas
 }
 function fitText(ctx,text,x,y,max,size,color,font="Arial",weight="bold",align="center"){ctx.textAlign=align;ctx.fillStyle=color;let s=size;ctx.font=weight+" "+s+"px "+font;while(ctx.measureText(text).width>max&&s>12){s-=2;ctx.font=weight+" "+s+"px "+font;}ctx.fillText(text,x,y);}
-function drawPhoto(ctx,img,x,y,w,h){if(!img)return;const s=Math.min(w/img.width,h/img.height);ctx.drawImage(img,x+(w-img.width*s)/2,y+(h-img.height*s)/2,img.width*s,img.height*s);}
+function drawPhoto(ctx,img,x,y,w,h){
+if(!img)return;
+const s=Math.min(w/img.width,h/img.height),photoWidth=img.width*s,photoHeight=img.height*s,photoX=x+(w-photoWidth)/2,photoY=y+(h-photoHeight)/2,edge=Math.min(photoWidth,photoHeight)*.13,canvas=document.createElement("canvas");
+canvas.width=photoWidth;canvas.height=photoHeight;const photoCtx=canvas.getContext("2d");photoCtx.drawImage(img,0,0,photoWidth,photoHeight);photoCtx.globalCompositeOperation="destination-out";
+const fade=(x1,y1,x2,y2,fillX,fillY,fillW,fillH,reverse=false)=>{const gradient=photoCtx.createLinearGradient(x1,y1,x2,y2);gradient.addColorStop(0,reverse?"rgba(0, 0, 0, 0)":"rgba(0, 0, 0, 1)");gradient.addColorStop(1,reverse?"rgba(0, 0, 0, 1)":"rgba(0, 0, 0, 0)");photoCtx.fillStyle=gradient;photoCtx.fillRect(fillX,fillY,fillW,fillH)};
+fade(0,0,0,edge,0,0,photoWidth,edge);
+fade(0,photoHeight,0,photoHeight-edge,0,photoHeight-edge,photoWidth,edge);
+fade(0,0,edge,0,0,0,edge,photoHeight);
+fade(photoWidth,0,photoWidth-edge,0,photoWidth-edge,0,edge,photoHeight);
+ctx.drawImage(canvas,photoX,photoY,photoWidth,photoHeight);
+}
 function photoCreditHeight(credits,k){return credits.length?credits.reduce((sum,c)=>sum+(Math.max(14,18*k)+4)*(c.id==="CC-BY-SA-4.0"?3:2),12):0}
 function drawPhotoCredits(ctx,credits,W,H,k){
 if(!credits.length)return;

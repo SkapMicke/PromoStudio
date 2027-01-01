@@ -54,6 +54,32 @@ test("period boundaries include the complete week, month, summer and year",()=>{
   assert.throws(()=>context.scheduleRange("year",""),/giltigt år/);
 });
 
+test("events expire at their end time in Sweden, including overnight and date-only events",()=>{
+  const {context}=renderer(),passed=(event,now)=>context.eventHasPassed(event,new Date(now));
+  const sameDay=event("2027-07-01","Sommarkväll",{time:"18.00-20.00"});
+  assert.equal(passed(sameDay,"2027-07-01T19:59:00+02:00"),false);
+  assert.equal(passed(sameDay,"2027-07-01T20:00:00+02:00"),true);
+
+  const overnight=event("2027-07-01","Nattdans",{time:"23.00-01.00"});
+  assert.equal(passed(overnight,"2027-07-02T00:59:00+02:00"),false);
+  assert.equal(passed(overnight,"2027-07-02T01:00:00+02:00"),true);
+  const nextDay=event("2027-07-01","Heldag",{start_time:"20:00",end_time:"22:00",end_day_offset:1});
+  assert.equal(passed(nextDay,"2027-07-01T23:59:00+02:00"),false);
+  assert.equal(passed(nextDay,"2027-07-02T22:00:00+02:00"),true);
+  assert.equal(passed(event("2027-07-01","Utan tid"),"2027-07-01T23:59:00+02:00"),false);
+  assert.equal(passed(event("2027-07-01","Utan tid"),"2027-07-02T00:00:00+02:00"),true);
+});
+
+test("schedule selection hides events whose end time has passed",()=>{
+  const {context}=renderer();
+  const events=[
+    event("2027-06-01","Har passerat",{time:"18.00-19.59"}),
+    event("2027-06-01","Pågår snart",{time:"20.00-21.00"})
+  ];
+  const selected=context.scheduleEvents(events,"sounders","summer","2027",new Date("2027-06-01T20:00:00+02:00"));
+  assert.deepEqual(selected.events.map(item=>item.venue),["Pågår snart"]);
+});
+
 test("selection sorts every matching event and includes marked cancellations",()=>{
   const {context}=renderer();
   const events=[
@@ -64,7 +90,7 @@ test("selection sorts every matching event and includes marked cancellations",()
     event("2027-07-01","Annat band",{band:"Andra"}),
     event("2027-05-31","Före")
   ];
-  const selected=context.scheduleEvents(events,"sounders","summer","2027");
+  const selected=context.scheduleEvents(events,"sounders","summer","2027",new Date("2027-01-01T12:00:00+01:00"));
   assert.equal(JSON.stringify(selected.events.map(e=>e.venue)),JSON.stringify(["Tidigt","Sent","Inställd plats"]));
   assert.equal(selected.events[2].status,"cancelled");
   assert.throws(()=>context.scheduleEvents(events,"","year","2027"),/Välj ett band/);
