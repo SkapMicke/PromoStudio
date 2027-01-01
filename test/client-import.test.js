@@ -5,8 +5,8 @@ import {runInNewContext} from "node:vm";
 
 const {parseCsv,validateRows,mergeRows}=runInNewContext(readFileSync(new URL("../dist/import-data.js",import.meta.url),"utf8")+"\n({parseCsv,validateRows,mergeRows})",{crypto});
 
-test("imports a Danslogen snapshot and updates the same event on reimport",()=>{
-  const snapshot={source:"Danslogen",events:[
+test("imports a JSON snapshot and updates the same event on reimport",()=>{
+  const snapshot={source:"External",events:[
     {id:"dl_1",band:"Bandet",date:"2027-01-03",venue:"Parken",time:null,county:"Skåne",notes:"Information"},
     {id:"dl_2",band:"Bandet",date:"2027-01-04",venue:"Parken"}
   ]};
@@ -29,9 +29,9 @@ test("preserves ordinary CSV and JSON imports and rejects invalid snapshots",()=
   assert.equal(row.source_id,"");
   assert.equal(validateRows([{band:"Band",date:"2027-02-01",venue:"Park",source_id:"original"}])[0].source_id,"original");
   assert.throws(()=>validateRows(null));
-  assert.throws(()=>validateRows({source:"Danslogen",events:[{band:"Band",date:"2027-02-31",venue:"Park"}]}));
-  assert.throws(()=>validateRows({source:"Danslogen",events:[]}));
-  assert.equal(validateRows({source:"Danslogen",events:[{id:"old-id",band:"Band",date:"2027-02-01",venue:"Park"}]})[0].source_id,"danslogen-snapshot:old-id");
+  assert.throws(()=>validateRows({source:"External",events:[{band:"Band",date:"2027-02-31",venue:"Park"}]}));
+  assert.throws(()=>validateRows({source:"External",events:[]}));
+  assert.equal(validateRows({source:"External",events:[{id:"old-id",band:"Band",date:"2027-02-01",venue:"Park"}]})[0].source_id,"old-id");
 });
 
 test("the bundled program matches the source file",()=>{

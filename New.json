@@ -9951,7 +9951,7 @@
       "url": "https://brunnsparken.com/dans",
       "type": "organizer",
       "checked_at": "2026-12-31",
-      "notes": "Hänvisar till Danslogen; följ inte denna hänvisning. Använd arrangörens Tickster-lista.",
+      "notes": "Använd arrangörens Tickster-lista.",
       "automation": {
         "enabled": false,
         "permission": "not_verified",
@@ -10084,10 +10084,6 @@
     }
   ],
   "policy": {
-    "excluded_sources": [
-      "Danslogen",
-      "kopior av Danslogens register"
-    ],
     "verification": "Datum och band från officiell band- eller arrangörskanal, eller arrangörens egna biljettlistning. Publicerad uppgift är inte garanti att spelning äger rum. Saknade uppgifter är null. Festivaldatum avser dag, kryssningar kan avse avgångsdag.",
     "production_publish": "review_required",
     "automation_enabled": false,

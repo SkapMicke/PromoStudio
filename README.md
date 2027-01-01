@@ -6,7 +6,7 @@ Pausläget är borttaget i projektet, så sidorna visar nu spelningar och band f
 En fristående webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functions. Ingen AI används för bildkomposition; uppladdade original förblir oförändrade. Designerna skapas direkt vid visning och export, inte som förlagrade PNG-filer.
 
 ## Spelprogram
-`New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Den tidigare `SDM-Danslogen-Spelningar-2027.json`-filen lämnas orörd. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
+`New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
 
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
 
@@ -37,7 +37,7 @@ Bilderna av Bhonus, Boogart och Erik Lihm från Wikimedia Commons är historiska
 
 Godkända gruppbilder från `Bandfoton/Simonsdansmedia` kan också användas i en separat design för band med en gruppbild. Kommandot `npm run generate:simon-photos` väljer en bild vars filnamn innehåller `grupp` eller `group` per bandmapp, kopierar den till `dist/simonphotos` och skapar `dist/simonphotos-data.js`. Endast de utvalda kopiorna behöver ingå i publiceringen.
 
-Kontakt-sidan visar källsidor för spelprogrammet och varje vald pressbild/logotyp, samt filnamn för Simons gruppbilder. Kör `npm run generate:sources` efter ändringar i källmaterialet; det uppdaterar `dist/source-info-data.js` och bygger om Simon-bildernas källista och kopior. Ta med den genererade källfilen och bildfilerna i `dist` vid publicering.
+Kontakt-sidan visar källsidor för spelprogrammet, även extra källor angivna med `source_ids`, och varje vald pressbild/logotyp samt filnamn för Simons gruppbilder. Kör `npm run generate:sources` efter ändringar i källmaterialet; det uppdaterar `dist/source-info-data.js` och bygger om Simon-bildernas källista och kopior. Ta med den genererade källfilen och bildfilerna i `dist` vid publicering.
 
 Vid publicering måste den genererade förteckningen och alla dess bildfiler följa med projektet: de blir offentligt tillgängliga. Vercels byggkommando genererar bara spelprogrammet, inte pressmaterialet; kör därför `npm run generate:press` före varje publicering med ändrat pressmaterial och inkludera de genererade filerna. Kontrollera även plattformens uppladdnings- och lagringsgränser.
 
@@ -46,13 +46,5 @@ Vid publicering måste den genererade förteckningen och alla dess bildfiler fö
 2. Skapa eller använd ett befintligt Supabase-projekt. Kör `supabase/schema.sql` i SQL Editor. Tabellen har RLS, inga anon/authenticated-rättigheter. Skapa en privat bucket för bilder eller ange namnet på din befintliga privata SDM-bucket.
 3. Lägg till miljövariablerna från `.env.example` under Vercel Settings → Environment Variables. Använd två olika starka slumpmässiga nycklar (minst 16 tecken). Supabase service role-nyckeln är endast server-side. Deploya om.
 4. Gränssnittet använder webbläsarens lokala data. Anslutning till produktionsarbetsytan, filimport och det privata bildarkivet är inte tillgängliga från sidan. Befintliga lokala data påverkas inte av att dessa funktioner har tagits bort från gränssnittet.
-5. Vercel Cron anropar /api/cron dagligen 05:00 UTC. CRON_SECRET krävs. Cron är avstängd funktionellt tills tillstånd och källa är konfigurerade. En konfigurerad server kan fortsätta synka sin databas oberoende av gränssnittet, men sidan visar inte den datan.
-
-## Danslogen
-Kontrollerat 29 december 2026: https://www.danslogen.se/dansprogram har dansprogram och information om inställda danser. https://www.danslogen.se/kontakta har kontaktuppgifter. Inget dokumenterat öppet API eller tillstånd för automatisk hämtning/återpublicering kunde bekräftas. Kontakta Danslogen för skriftligt tillstånd och ett godkänt CSV/JSON-flöde. Automatisk HTML-skrapning av webbplatsens privata/odokumenterade struktur är inte implementerad. Inga anrop görs innan DANSLOGEN_ALLOWED=true samt DANSLOGEN_SOURCE_URL är satta. URL måste vara HTTPS på danslogen.se, inga redirects. Den godkända källan behöver ha CSV/JSON-fält:
-band,date,venue,city,time,status,source_id
-Datum ÅÅÅÅ-MM-DD, status active eller cancelled. Stabilt source_id krävs för pålitlig korrigering av datum/plats; utan det används band+datum+plats. Explicit inställd dans döljer affischer; frånvaro i flöde tolkas inte som inställd.
-Om Danslogen erbjuder en annan struktur, anpassa lib/import.js med deras godkända format. Integrationen är inte liveverifierad.
- 
 ## Begränsningar
 Servern har en gemensam arbetsyta skyddad med administratörsnyckel, men gränssnittet ansluter inte till den. Lokala bilder är max 2 MB per fil och begränsas av webbläsarens lagringskvot. Inga PNG:er förlagras på servern, de renderas när en spelning visas och när en PNG hämtas.
