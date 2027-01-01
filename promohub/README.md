@@ -31,6 +31,9 @@ För molnbaserad AI-bildgenerering lägger du till dessa environment variables i
 
 Galleriindexet och den begränsade bildproxyn använder `/api/promohub/simon-gallery` respektive `/api/promohub/simon-image`.
 
+## Konton och projektsynk
+Inbjudna användare kan logga in och spara sina projekt mellan enheter. Affischer i PromoStudios **Översikt** är gratis med en centrerad vattenstämpel; en inbjudan som skickas efter manuell betalning ger ett konto där den tas bort. Skicka därför inbjudningar från kontovyn med `ADMIN_TOKEN` först efter betalning. Konfigurera Supabase Auth e-post/SMTP, stäng av öppen registrering och tillåt `PROMOHUB_SITE_URL` som redirect-URL. Kör `supabase/promohub-projects.sql` i SQL Editor och ange `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_TOKEN` och `PROMOHUB_SITE_URL`. Service-role-nyckeln är server-only. Enskilda bilder fortsätter vara gratis och kräver inget konto.
+
 ## Nyheter i 1.1
 - Simons bilder: 24 album och 1 051 bildreferenser från den offentliga portfolion på https://www.simonsdansmedia.com/portfolio, kontrollerat 28 december 2026.
 - Välj ett album, förhandsvisa en bild och använd den som bakgrund eller separat bildlager. Bara referenser sparas i indexet; bilderna hämtas från hemsidan när de används. Försök att använda 1600 px-versionen före eventuell 480 px-fallback.

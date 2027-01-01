@@ -50,3 +50,27 @@ test("integrated image endpoints keep their input validation",async()=>{
   await simonImage({method:"GET",url:"/api/promohub/simon-image?file=../private.webp"},proxy);
   assert.equal(proxy.statusCode,400);
 });
+
+test("PromoHub account controls and bundled client are included",async()=>{
+  const [html,app]=await Promise.all([
+    readFile(join(root,"dist","promohub","index.html"),"utf8"),
+    readFile(join(root,"dist","promohub","app.js"),"utf8")
+  ]);
+  await access(join(root,"dist","promohub","auth-client.js"));
+  assert.match(html,/id="accountBtn"/);
+  assert.match(html,/src="auth-client\.js"/);
+  assert.match(app,/syncCloudProjects/);
+  assert.match(app,/Synkronisera mina projekt/);
+});
+
+test("main poster exports load Supabase-verified paid access",async()=>{
+  const [html,auth]=await Promise.all([
+    readFile(join(root,"dist","index.html"),"utf8"),
+    readFile(join(root,"promohub","auth-client.mjs"),"utf8")
+  ]);
+  assert.match(html,/<script src="promohub\/auth-client\.js"><\/script>/);
+  assert.match(auth,/getUser\(session\.access_token\)/);
+  assert.match(auth,/app_metadata\?\.promo_studio_paid===true/);
+  await access(join(root,"dist","promohub","auth-client.js"));
+  await access(join(root,"dist","promohub","assets","simons-dansmedia-logo.png"));
+});

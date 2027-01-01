@@ -32,7 +32,7 @@ function renderer(options={}){
     putImageData:imageData=>{canvas.pixels=imageData.data}
   })};prepared.push(canvas);return canvas};
   const canvas={getContext:()=>ctx};
-  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},document:{baseURI:"https://example.com/",createElement:createCanvas}});
+  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},PromoHubAuth:{hasPaidAccess:async()=>options.paid!==false},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(source,context);
   return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }
@@ -57,6 +57,21 @@ test("high-resolution rendering preserves all designs and formats",async()=>{
   assert.equal(canvas.width,1200);
   assert.equal(canvas.height,630);
   assert.deepEqual(scales,[[1,1]]);
+});
+
+test("free poster previews and exports carry the watermark while paid exports do not",async()=>{
+  const watermark="/promohub/assets/simons-dansmedia-logo.png";
+  for(const format of ["Affisch 4:5","Facebook"]){
+    for(const scale of [1,3]){
+      const free=renderer({paid:false});
+      await free.render({photo:"photo"},0,format,null,scale);
+      assert.ok(free.drawn.includes(watermark));
+      const paid=renderer();
+      await paid.render({photo:"photo"},0,format,null,scale);
+      assert.ok(!paid.drawn.includes(watermark));
+      assert.ok(!paid.loaded.includes(watermark));
+    }
+  }
 });
 
 test("HTTP images use CORS even with relative or protocol-relative URLs",async()=>{

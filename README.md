@@ -17,6 +17,9 @@ För lokal användning och säker PNG-export, kör `npm start` i projektmappen o
 
 På Windows kan lokal bildgenerering installeras med `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\promohub\setup-local-image-ai.ps1`. Den kräver Python 3.13, en NVIDIA-GPU med CUDA-stöd och ungefär 8–12 GB ledigt diskutrymme. Utan den installationen fungerar resten av PromoHub som vanligt. På Vercel kan valfri bildtjänst ställas in med `SDM_AI_GENERATE_URL` och `SDM_AI_API_KEY`; den lokala GPU-modellen körs inte i Vercel.
 
+### Användarkonton och projektsynk
+Enskilda bilder är gratis utan konto. Affischer i **Översikt** kan förhandsvisas och laddas ned gratis med en centrerad vattenstämpel; en inbjudan som skickas efter manuell betalning ger ett konto där vattenstämpeln tas bort. Inbjudna användare kan också logga in via **Logga in** i PromoHub och synka sina sparade projekt mellan enheter; projektets inlagda bilder följer med, medan bildbibliotek och bandprofil ligger lokalt i webbläsaren. Skicka inbjudan från kontovyn med `ADMIN_TOKEN` först efter betalning. Supabase Auth måste ha e-postutskick/SMTP konfigurerat och `PROMOHUB_SITE_URL` tillagd bland tillåtna redirect-URL:er. Stäng av öppen registrering i Supabase Auth-inställningarna. Kör `supabase/promohub-projects.sql` i Supabase SQL Editor och konfigurera `SUPABASE_URL`, `SUPABASE_ANON_KEY` samt server-only `SUPABASE_SERVICE_ROLE_KEY`. Lägg aldrig service-role-nyckeln i klientkod. Konton är inbjudningsbaserade.
+
 ## Installera på telefonen
 När webbplatsen är publicerad på en HTTPS-adress kan den läggas till som en webbapp på hemskärmen. Tryck på **Installera appen** på sidan eller använd webbläsarens meny. På iPhone och iPad öppnas sidan i Safari: tryck på Dela och välj **Lägg till på hemskärmen**; välj även Öppna som webbapp om alternativet visas. På Android används webbläsarens alternativ **Installera app** eller **Lägg till på startskärmen**.
 
