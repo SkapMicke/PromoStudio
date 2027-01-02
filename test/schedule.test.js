@@ -9,7 +9,7 @@ const branding=await readFile(new URL("../dist/studio-branding.js",import.meta.u
 function renderer(options={}){
   const texts=[],drawn=[],grad={addColorStop(){}};
   const ctx={
-    measureText:text=>({width:text.length*14}),fillRect(){},strokeRect(){},save(){},restore(){},
+    measureText:text=>({width:text.length*14}),fillRect(){},strokeRect(){},strokeText(){},save(){},restore(){},
     createLinearGradient:()=>grad,fillText:(text,x,y)=>texts.push({text,x,y})
   };
   const canvas={getContext:()=>ctx};
@@ -29,8 +29,10 @@ function renderer(options={}){
 
 test("open mode adds text branding to schedule posters",async()=>{
   const {context,canvas,texts}=renderer({newMode:true});
-  await context.renderSchedulePoster(canvas,{name:"Band"},{label:"JANUARI 2027"},[event("2027-01-27","Folkets Park")]);
-  assert.ok(texts.some(item=>item.text==="Skapad med SimonsDansStudio.se"));
+  const band={name:"Band",photo:"photo",photoCredit:{author:"Fotograf"}};
+  await context.renderSchedulePoster(canvas,band,{label:"JANUARI 2027"},[event("2027-01-27","Folkets Park")]);
+  const watermark=texts.find(item=>item.text==="Skapad med SimonsDansStudio.se");
+  assert.ok(watermark.y<canvas.height-60);
 });
 
 function event(date,venue,extra={}){return {band:"Sounders",date,venue,city:"",time:"",status:"active",...extra}}

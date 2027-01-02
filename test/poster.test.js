@@ -23,7 +23,7 @@ function renderer(options={}){
   const ctx={
     createLinearGradient:gradient,createRadialGradient:gradient,
     measureText:()=>({width:0}),drawImage:(image,x,y,w,h)=>{drawn.push(image.value);drawPositions.push({x,y,w,h})},
-    fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,fillText:text=>texts.push([text,ctx.fillStyle]),save:noop,restore:noop,
+    fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,strokeText:noop,fillText:(text,x,y)=>texts.push([text,ctx.fillStyle,x,y]),save:noop,restore:noop,
     beginPath:noop,moveTo:noop,lineTo:noop,quadraticCurveTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
   };
   const createCanvas=()=>{const canvas={getContext:()=>({
@@ -44,10 +44,18 @@ test("open mode adds visible text branding without checking account access",asyn
     const result=renderer({newMode:true});
     await result.render({photo:"photo"},0,format,null,scale);
     assert.ok(result.texts.some(([text,color])=>text==="Skapad med SimonsDansStudio.se"&&color==="#ffffff"));
-    assert.ok(result.fills.includes("rgba(0,0,0,0.78)"));
+    assert.ok(!result.fills.includes("rgba(0,0,0,0.78)"));
     assert.equal(result.accountCalls.length,0);
     assert.ok(!result.loaded.includes("/promohub/assets/simons-dansmedia-logo.png"));
   }
+});
+
+test("branding stays above required photo credits",async()=>{
+  const result=renderer({newMode:true});
+  await result.render({photo:"photo",photoCredit:{author:"Fotograf",changes:"Beskuren",source:"https://example.com"}},0,"Affisch 4:5");
+  const watermark=result.texts.find(([text])=>text==="Skapad med SimonsDansStudio.se");
+  const credit=result.texts.find(([text])=>text.includes("Fotograf"));
+  assert.ok(watermark[3]<credit[3]);
 });
 
 test("high-resolution rendering preserves all designs and formats",async()=>{
