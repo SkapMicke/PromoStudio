@@ -52,15 +52,20 @@ test("integrated image endpoints keep their input validation",async()=>{
 });
 
 test("PromoHub account controls and bundled client are included",async()=>{
-  const [html,app]=await Promise.all([
+  const [html,app,studio]=await Promise.all([
     readFile(join(root,"dist","promohub","index.html"),"utf8"),
-    readFile(join(root,"dist","promohub","app.js"),"utf8")
+    readFile(join(root,"dist","promohub","app.js"),"utf8"),
+    readFile(join(root,"dist","index.html"),"utf8")
   ]);
   await access(join(root,"dist","promohub","auth-client.js"));
   assert.match(html,/id="accountBtn"/);
   assert.match(html,/src="auth-client\.js"/);
   assert.match(app,/syncCloudProjects/);
   assert.match(app,/Synkronisera mina projekt/);
+  assert.doesNotMatch(app,/sendInvite|adminToken/);
+  assert.match(studio,/id="studioAccountBtn"/);
+  await access(join(root,"dist","account.js"));
+  await access(join(root,"dist","account.css"));
 });
 
 test("main poster exports load Supabase-verified paid access",async()=>{

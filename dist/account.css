@@ -1,0 +1,10 @@
+.accountTrigger{margin-left:auto;display:inline-flex;align-items:center;gap:8px;max-width:min(42vw,260px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#studioAccountDialog{width:min(460px,calc(100% - 28px))}
+#studioAccountDialog .accountIntro{margin-bottom:18px}
+#studioAccountDialog .accountFields{display:grid;gap:13px}
+#studioAccountDialog .accountActions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}
+#studioAccountDialog .accountInvite{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+#studioAccountDialog .accountInvite h3{margin-bottom:10px}
+#studioAccountDialog .accountStatus{min-height:1.4em;margin-top:12px;color:#ebcc96}
+#studioAccountDialog .accountStatus[role=alert]{color:#f4a69e}
+#studioAccountDialog .accountIdentity{color:var(--text);overflow-wrap:anywhere}

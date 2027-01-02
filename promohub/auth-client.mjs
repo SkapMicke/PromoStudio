@@ -1,17 +1,27 @@
 import {createClient} from "@supabase/supabase-js";
 
-let clientPromise;
+let configPromise,clientPromise;
+
+async function authConfig(){
+  if(!configPromise){
+    configPromise=(async()=>{
+      const response=await fetch("/api/promohub/auth-config",{cache:"no-store"});
+      const config=await response.json();
+      if(!response.ok||!config.configured)throw Error(config.error||"Inloggning är inte konfigurerad ännu.");
+      return config;
+    })().catch(error=>{configPromise=null;throw error});
+  }
+  return configPromise;
+}
 
 async function client(){
   if(!clientPromise){
     clientPromise=(async()=>{
-      const response=await fetch("/api/promohub/auth-config",{cache:"no-store"});
-      const config=await response.json();
-      if(!response.ok||!config.configured)throw Error(config.error||"Inloggning är inte konfigurerad ännu.");
+      const config=await authConfig();
       return createClient(config.url,config.anonKey,{
         auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:"implicit"}
       });
-    })();
+    })().catch(error=>{clientPromise=null;throw error});
   }
   return clientPromise;
 }
@@ -51,6 +61,13 @@ async function currentUser(){
   return data.user||null;
 }
 
+async function isAdmin(user){
+  const account=user||await currentUser();
+  const email=account?.email?.trim().toLowerCase();
+  const allowed=(await authConfig()).adminEmail?.trim().toLowerCase();
+  return Boolean(email&&allowed&&email===allowed);
+}
+
 function hasStoredSession(){
   return typeof localStorage!=="undefined"&&Object.keys(localStorage).some(key=>/^sb-.+-auth-token$/.test(key));
 }
@@ -60,7 +77,7 @@ async function hasPaidAccess(){
   const {instance,session}=await requireClient();
   const {data,error}=await instance.auth.getUser(session.access_token);
   if(error)throw error;
-  return data.user?.app_metadata?.promo_studio_paid===true;
+  return data.user?.app_metadata?.promo_studio_paid===true||await isAdmin(data.user);
 }
 
 async function listProjects(){
@@ -89,10 +106,11 @@ async function deleteProject(id){
   if(error)throw error;
 }
 
-async function invite(email,adminToken){
+async function invite(email){
+  const {session}=await requireClient();
   const response=await fetch("/api/promohub/invite",{
     method:"POST",
-    headers:{"Content-Type":"application/json","Authorization":"Bearer "+adminToken},
+    headers:{"Content-Type":"application/json","Authorization":"Bearer "+session.access_token},
     body:JSON.stringify({email})
   });
   const result=await response.json();
@@ -100,4 +118,4 @@ async function invite(email,adminToken){
   return result;
 }
 
-globalThis.PromoHubAuth={client,signIn,signOut,updatePassword,currentUser,hasPaidAccess,listProjects,saveProject,deleteProject,invite};
+globalThis.PromoHubAuth={client,signIn,signOut,updatePassword,currentUser,isAdmin,hasStoredSession,hasPaidAccess,listProjects,saveProject,deleteProject,invite};
