@@ -32,7 +32,9 @@ För molnbaserad AI-bildgenerering lägger du till dessa environment variables i
 Galleriindexet och den begränsade bildproxyn använder `/api/promohub/simon-gallery` respektive `/api/promohub/simon-image`.
 
 ## Konton och projektsynk
-Konton skapas manuellt av administratören på startsidan. Samma Supabase-inloggning styr vattenstämpeln i **Översikt** och projektsynken. Kör `supabase/promohub-projects.sql` och `supabase/promohub-customers-migration.sql`; stäng av öppen registrering och konfigurera `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` och `PROMOHUB_ADMIN_EMAIL`. Kundhanteringen kräver inte SMTP. Den hemliga nyckeln är server-only. Befintliga lokala projekt ligger kvar separat och laddas inte automatiskt upp till ett annat konto.
+Som standard är konton avstängda och affischer får texten **Skapad med SimonsDansStudio.se**. Projekt sparas lokalt. Sätt `STUDIO_ACCOUNTS_ENABLED=true` och deploya om för att återställa kontoläget och den tidigare vattenstämpeln.
+
+I kontoläget skapas konton manuellt av administratören på startsidan. Samma Supabase-inloggning styr vattenstämpeln i **Översikt** och projektsynken. Kör `supabase/promohub-projects.sql` och `supabase/promohub-customers-migration.sql`; stäng av öppen registrering och konfigurera `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY` och `PROMOHUB_ADMIN_EMAIL`. Kundhanteringen kräver inte SMTP. Den hemliga nyckeln är server-only. Befintliga lokala projekt ligger kvar separat och laddas inte automatiskt upp till ett annat konto.
 
 ## Nyheter i 1.1
 - Simons bilder: 24 album och 1 051 bildreferenser från den offentliga portfolion på https://www.simonsdansmedia.com/portfolio, kontrollerat 28 december 2026.

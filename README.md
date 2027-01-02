@@ -17,7 +17,12 @@ För lokal användning och säker PNG-export, kör `npm start` i projektmappen o
 
 På Windows kan lokal bildgenerering installeras med `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\promohub\setup-local-image-ai.ps1`. Den kräver Python 3.13, en NVIDIA-GPU med CUDA-stöd och ungefär 8–12 GB ledigt diskutrymme. Utan den installationen fungerar resten av PromoHub som vanligt. På Vercel kan valfri bildtjänst ställas in med `SDM_AI_GENERATE_URL` och `SDM_AI_API_KEY`; den lokala GPU-modellen körs inte i Vercel.
 
-### Användarkonton och projektsynk
+### Vattenstämpel och valfritt kontoläge
+Som standard är inloggning och kontoadministration avstängda. Affischer i Översikt, spelplansaffischer och affischer från PromoHub får texten **Skapad med SimonsDansStudio.se** i förhandsvisning och export. Projekt sparas lokalt på enheten. Befintliga konton, molnprojekt och lokala kontoprojekt raderas inte; de visas igen när kontoläget återaktiveras.
+
+För att återställa inloggning, projektsynk och den tidigare vattenstämpeln: ange `STUDIO_ACCOUNTS_ENABLED=true` i Vercels miljövariabler för Production och deploya om. Ta bort variabeln eller sätt den till `false` och deploya om för att återgå till standardläget. För lokal utveckling måste variabeln anges innan `npm start` körs. Inställningen stänger webbplatsens kontofunktioner och kund-API, men ändrar inte Supabase Auth-inställningarna eller återkallar redan utfärdade Supabase-sessioner.
+
+### Användarkonton och projektsynk i kontoläget
 Affischer i **Översikt** är gratis med vattenstämpel. Logga in på startsidan som administratör och välj **Skapa användare** efter betalning. Ange e-post, tillfälligt lösenord och kunduppgifter; skicka inloggningsuppgifterna till kunden på ett säkert sätt. Kunden måste välja ett nytt lösenord vid första inloggningen. Administratören kan söka, redigera, avaktivera, förlänga och radera kunder samt återställa lösenord. Radering tar också bort kundens molnprojekt.
 
 Kör först `supabase/promohub-projects.sql` och därefter `supabase/promohub-customers-migration.sql` i Supabase SQL Editor. Migreringen bevarar befintliga projekt och Auth-användare, men konton utan en kundpost (utom administratören) får inte tillgång till molnprojekt förrän de lagts in som kunder. Stäng av öppen registrering i Supabase Auth. Skapa och bekräfta administratörskontot i Supabase Authentication och ange dess e-post i `PROMOHUB_ADMIN_EMAIL`. Konfigurera även `SUPABASE_URL`, `SUPABASE_ANON_KEY` och server-only `SUPABASE_SERVICE_ROLE_KEY` i Vercel och deploya om. Variabelnamnen accepterar både nya `sb_publishable_`/`sb_secret_`-nycklar och äldre `anon`/`service_role`-nycklar. Ingen SMTP eller e-postinbjudan behövs. Lägg aldrig den hemliga nyckeln i klienten eller versionshantering.

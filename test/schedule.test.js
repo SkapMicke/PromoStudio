@@ -4,11 +4,12 @@ import {readFile} from "node:fs/promises";
 import vm from "node:vm";
 
 const source=await readFile(new URL("../dist/schedule.js",import.meta.url),"utf8");
+const branding=await readFile(new URL("../dist/studio-branding.js",import.meta.url),"utf8");
 
-function renderer(){
+function renderer(options={}){
   const texts=[],drawn=[],grad={addColorStop(){}};
   const ctx={
-    measureText:text=>({width:text.length*14}),fillRect(){},strokeRect(){},
+    measureText:text=>({width:text.length*14}),fillRect(){},strokeRect(){},save(){},restore(){},
     createLinearGradient:()=>grad,fillText:(text,x,y)=>texts.push({text,x,y})
   };
   const canvas={getContext:()=>ctx};
@@ -17,12 +18,20 @@ function renderer(){
     transparentLogo:image=>"transparent:"+image,drawPhoto:(_ctx,image)=>drawn.push(image),
     fitText:(_ctx,text,x,y)=>texts.push({text,x,y}),
     photoCreditHeight:credits=>credits.length?60:0,
-    drawPhotoCredits:(_ctx,credits)=>credits.forEach(credit=>texts.push({text:credit.author}))
+    drawPhotoCredits:(_ctx,credits)=>credits.forEach(credit=>texts.push({text:credit.author})),
+    StudioConfig:{accountsEnabled:!options.newMode}
   });
 
+  vm.runInContext(branding,context);
   vm.runInContext(source,context);
   return {context,canvas,texts,drawn};
 }
+
+test("open mode adds text branding to schedule posters",async()=>{
+  const {context,canvas,texts}=renderer({newMode:true});
+  await context.renderSchedulePoster(canvas,{name:"Band"},{label:"JANUARI 2027"},[event("2027-01-27","Folkets Park")]);
+  assert.ok(texts.some(item=>item.text==="Skapad med SimonsDansStudio.se"));
+});
 
 function event(date,venue,extra={}){return {band:"Sounders",date,venue,city:"",time:"",status:"active",...extra}}
 

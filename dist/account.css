@@ -1,4 +1,5 @@
 .accountTrigger{margin-left:auto;display:inline-flex;align-items:center;gap:8px;max-width:min(42vw,260px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.accountTrigger[hidden]{display:none}
 #studioAccountDialog{width:min(680px,calc(100% - 28px))}
 #studioAccountDialog .accountIntro{margin-bottom:18px}
 #studioAccountDialog .accountFields{display:grid;gap:13px}

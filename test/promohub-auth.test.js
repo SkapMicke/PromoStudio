@@ -16,9 +16,9 @@ function response(){
 }
 
 test("public configuration exposes a publishable key but refuses a secret",async()=>{
-  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL"];
+  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL","STUDIO_ACCOUNTS_ENABLED"];
   const previous=Object.fromEntries(keys.map(key=>[key,process.env[key]]));
-  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"Admin@Example.com"});
+  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"Admin@Example.com",STUDIO_ACCOUNTS_ENABLED:"true"});
   try{
     const res=response();
     await authConfig({method:"GET"},res);
@@ -29,6 +29,11 @@ test("public configuration exposes a publishable key but refuses a secret",async
     await authConfig({method:"GET"},secret);
     assert.doesNotMatch(secret.body,/sb_secret_fake/);
     assert.equal(JSON.parse(secret.body).configured,false);
+    delete process.env.STUDIO_ACCOUNTS_ENABLED;
+    const disabled=response();
+    await authConfig({method:"GET"},disabled);
+    assert.equal(disabled.statusCode,403);
+    assert.doesNotMatch(disabled.body,/sb_secret_fake/);
   }finally{for(const [key,value] of Object.entries(previous))if(value===undefined)delete process.env[key];else process.env[key]=value}
 });
 
@@ -39,10 +44,10 @@ test("invitations are disabled without sending mail",async()=>{
 });
 
 test("customer operations require a verified admin and enforce account status",async()=>{
-  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL"];
+  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL","STUDIO_ACCOUNTS_ENABLED"];
   const previous=Object.fromEntries(keys.map(key=>[key,process.env[key]]));
   const originalFetch=global.fetch;
-  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"admin@example.com"});
+  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"admin@example.com",STUDIO_ACCOUNTS_ENABLED:"true"});
   const rows=new Map();
   const passwords=new Map();
   let adminWrites=0;
@@ -91,6 +96,9 @@ test("customer operations require a verified admin and enforce account status",a
   };
   const fields={band_name:"Band",company_name:"Företag",contact_details:"Kontakt",active:true,expires_at:null};
   try{
+    delete process.env.STUDIO_ACCOUNTS_ENABLED;
+    assert.equal((await call("admin-token","GET",undefined,"?view=status")).status,403);
+    process.env.STUDIO_ACCOUNTS_ENABLED="true";
     assert.equal((await call(null)).status,401);
     assert.equal((await call("invalid")).status,401);
     assert.equal((await call("customer-token")).status,403);

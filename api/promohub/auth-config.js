@@ -15,6 +15,7 @@ function isSecretKey(key){
 
 export default async function handler(req,res){
   if(req.method!=="GET")return send(res,405,{error:"Use GET to load authentication settings."});
+  if(process.env.STUDIO_ACCOUNTS_ENABLED!=="true")return send(res,403,{error:"Inloggning är avstängd."});
   const url=process.env.SUPABASE_URL||"";
   const anonKey=process.env.SUPABASE_ANON_KEY||"";
   const adminEmail=(process.env.PROMOHUB_ADMIN_EMAIL||"").trim().toLowerCase();

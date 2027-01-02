@@ -5,7 +5,7 @@
 <header class="topbar">
   <div class="brand"><img class="brand-logo" src="assets/simons-dansmedia-logo.png" alt="Simons DansMedia – Route 66-logotyp"><div><strong>SDM<span class="accent">.</span> PromoStudio</strong><small>SIMONS DANSMEDIA</small></div></div>
   <div class="project-name"><input id="projectName" aria-label="Projektnamn" value="Danskväll – ny affisch"><span id="saveStatus">✓ Sparad på enheten</span></div>
-  <div class="head-actions"><button class="btn quiet" id="undo" title="Ångra (Ctrl+Z)">↶</button><button class="btn quiet" id="redo" title="Gör om (Ctrl+Shift+Z)">↷</button><span class="divider"></span><button class="btn" id="accountBtn">Logga in</button><button class="btn" id="projectsBtn">Mina projekt</button><button class="btn primary" id="exportBtn">Exportera</button></div>
+  <div class="head-actions"><button class="btn quiet" id="undo" title="Ångra (Ctrl+Z)">↶</button><button class="btn quiet" id="redo" title="Gör om (Ctrl+Shift+Z)">↷</button><span class="divider"></span><button class="btn" id="accountBtn" hidden>Logga in</button><button class="btn" id="projectsBtn">Mina projekt</button><button class="btn primary" id="exportBtn">Exportera</button></div>
 </header>
 <main class="workspace">
   <nav class="toolrail" aria-label="Projektverktyg">
@@ -35,6 +35,8 @@
 <div class="modal-layer" id="modalLayer" hidden><div class="modal" id="modal"></div></div>
 <input type="file" id="imageFile" accept="image/*" multiple hidden><input type="file" id="projectFile" accept=".json,application/json" hidden>
 <script src="gallery-snapshot.js"></script>
+<script src="../studio-mode.js"></script>
+<script src="../studio-branding.js"></script>
 <script src="auth-client.js"></script>
 <script src="app.js"></script>
 <script src="studio-plus.js"></script>

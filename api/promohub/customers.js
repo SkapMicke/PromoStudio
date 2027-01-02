@@ -86,6 +86,7 @@ async function changeCustomerPassword(admin,id,version,password,firstChange){
 
 export default async function handler(req,res){
   if(!["GET","POST"].includes(req.method))return send(res,405,{error:"Metoden stöds inte."});
+  if(process.env.STUDIO_ACCOUNTS_ENABLED!=="true")return send(res,403,{error:"Inloggning är avstängd."});
   const url=process.env.SUPABASE_URL||"";
   const anon=process.env.SUPABASE_ANON_KEY||"";
   const secret=process.env.SUPABASE_SERVICE_ROLE_KEY||"";

@@ -149,4 +149,5 @@ async function renderSchedulePoster(canvas,band,period,events,media="auto",logo=
   });
   fitText(ctx,"SIMONS DANSMEDIA  ·  SPELPLAN",W/2,H-creditHeight-42,W-2*margin,20,"#c7a77a","Arial","600");
   drawPhotoCredits(ctx,credits,W,H,1);
+  if(!StudioConfig.accountsEnabled)StudioBranding.draw(ctx,W,H);
 }

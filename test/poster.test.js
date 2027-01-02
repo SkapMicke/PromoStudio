@@ -4,9 +4,10 @@ import {readFile} from "node:fs/promises";
 import vm from "node:vm";
 
 const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8");
+const branding=await readFile(new URL("../dist/studio-branding.js",import.meta.url),"utf8");
 
 function renderer(options={}){
-  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[],pixelReads=[];
+  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[],pixelReads=[],accountCalls=[];
   class Image {
     set src(value){
       this.value=value;
@@ -32,10 +33,22 @@ function renderer(options={}){
     putImageData:imageData=>{canvas.pixels=imageData.data}
   })};prepared.push(canvas);return canvas};
   const canvas={getContext:()=>ctx};
-  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},StudioAuth:{hasPaidAccess:async()=>options.paid!==false},document:{baseURI:"https://example.com/",createElement:createCanvas}});
+  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},StudioConfig:{accountsEnabled:!options.newMode},StudioAuth:{hasPaidAccess:async()=>{accountCalls.push(true);return options.paid!==false}},document:{baseURI:"https://example.com/",createElement:createCanvas}});
+  vm.runInContext(branding,context);
   vm.runInContext(source,context);
-  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
+  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,accountCalls,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }
+
+test("open mode adds visible text branding without checking account access",async()=>{
+  for(const format of ["Affisch 4:5","Facebook"])for(const scale of [1,3]){
+    const result=renderer({newMode:true});
+    await result.render({photo:"photo"},0,format,null,scale);
+    assert.ok(result.texts.some(([text,color])=>text==="Skapad med SimonsDansStudio.se"&&color==="#ffffff"));
+    assert.ok(result.fills.includes("rgba(0,0,0,0.78)"));
+    assert.equal(result.accountCalls.length,0);
+    assert.ok(!result.loaded.includes("/promohub/assets/simons-dansmedia-logo.png"));
+  }
+});
 
 test("high-resolution rendering preserves all designs and formats",async()=>{
   for(const [format,width,height] of [

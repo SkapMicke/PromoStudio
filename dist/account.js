@@ -1,6 +1,7 @@
 (()=>{
   const button=document.getElementById("studioAccountBtn");
-  if(!button)return;
+  if(!button||!StudioConfig.accountsEnabled)return;
+  button.hidden=false;
   const dialog=document.createElement("dialog");
   dialog.id="studioAccountDialog";
   dialog.innerHTML='<div class="dialogHead"><h2 id="studioAccountTitle">Konto</h2><button class="iconBtn" type="button" id="studioAccountClose" aria-label="Stäng">×</button></div><div id="studioAccountContent"></div>';
