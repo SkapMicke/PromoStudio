@@ -5,108 +5,128 @@ import {dirname,join} from "node:path";
 import {fileURLToPath} from "node:url";
 import authConfig from "../api/promohub/auth-config.js";
 import inviteUser from "../api/promohub/invite.js";
+import customers from "../api/promohub/customers.js";
 
 const root=join(dirname(fileURLToPath(import.meta.url)),"..");
+const customerId="00000000-0000-4000-8000-000000000002";
+const adminId="00000000-0000-4000-8000-000000000001";
 
 function response(){
-  return {
-    headers:{},
-    setHeader(name,value){this.headers[name]=value},
-    end(body){this.body=body},
-    statusCode:200
-  };
+  return {headers:{},setHeader(name,value){this.headers[name]=value},end(body){this.body=body},statusCode:200};
 }
 
-test("public auth settings expose only browser configuration and the admin email",async()=>{
-  const previousUrl=process.env.SUPABASE_URL,previousAnon=process.env.SUPABASE_ANON_KEY,previousRole=process.env.SUPABASE_SERVICE_ROLE_KEY,previousAdmin=process.env.PROMOHUB_ADMIN_EMAIL;
-  process.env.SUPABASE_URL="https://studio.supabase.co";
-  process.env.SUPABASE_ANON_KEY="public-anon-key";
-  process.env.SUPABASE_SERVICE_ROLE_KEY="server-only-service-key";
-  process.env.PROMOHUB_ADMIN_EMAIL="Admin@Example.com";
+test("public configuration exposes a publishable key but refuses a secret",async()=>{
+  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL"];
+  const previous=Object.fromEntries(keys.map(key=>[key,process.env[key]]));
+  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"Admin@Example.com"});
   try{
     const res=response();
     await authConfig({method:"GET"},res);
-    assert.deepEqual(JSON.parse(res.body),{configured:true,url:"https://studio.supabase.co",anonKey:"public-anon-key",adminEmail:"admin@example.com"});
+    assert.deepEqual(JSON.parse(res.body),{configured:true,url:"https://studio.supabase.co",anonKey:"sb_publishable_fake",adminEmail:"admin@example.com"});
     assert.equal(res.headers["Cache-Control"],"no-store");
-  }finally{
-    if(previousUrl===undefined)delete process.env.SUPABASE_URL;else process.env.SUPABASE_URL=previousUrl;
-    if(previousAnon===undefined)delete process.env.SUPABASE_ANON_KEY;else process.env.SUPABASE_ANON_KEY=previousAnon;
-    if(previousRole===undefined)delete process.env.SUPABASE_SERVICE_ROLE_KEY;else process.env.SUPABASE_SERVICE_ROLE_KEY=previousRole;
-    if(previousAdmin===undefined)delete process.env.PROMOHUB_ADMIN_EMAIL;else process.env.PROMOHUB_ADMIN_EMAIL=previousAdmin;
-  }
+    process.env.SUPABASE_ANON_KEY="sb_secret_fake";
+    const secret=response();
+    await authConfig({method:"GET"},secret);
+    assert.doesNotMatch(secret.body,/sb_secret_fake/);
+    assert.equal(JSON.parse(secret.body).configured,false);
+  }finally{for(const [key,value] of Object.entries(previous))if(value===undefined)delete process.env[key];else process.env[key]=value}
 });
 
-test("only the verified admin email can send paid invitations",async()=>{
-  const previous={};
-  for(const key of ["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL","PROMOHUB_SITE_URL"])previous[key]=process.env[key];
+test("invitations are disabled without sending mail",async()=>{
+  const res=response();
+  await inviteUser({method:"POST"},res);
+  assert.equal(res.statusCode,410);
+});
+
+test("customer operations require a verified admin and enforce account status",async()=>{
+  const keys=["SUPABASE_URL","SUPABASE_ANON_KEY","SUPABASE_SERVICE_ROLE_KEY","PROMOHUB_ADMIN_EMAIL"];
+  const previous=Object.fromEntries(keys.map(key=>[key,process.env[key]]));
   const originalFetch=global.fetch;
-  process.env.SUPABASE_URL="https://studio.supabase.co";
-  process.env.SUPABASE_ANON_KEY="public-anon-key";
-  process.env.SUPABASE_SERVICE_ROLE_KEY="server-only-key";
-  process.env.PROMOHUB_ADMIN_EMAIL="admin@example.com";
-  process.env.PROMOHUB_SITE_URL="https://studio.example";
-  let calls=0;
-  let failEntitlement=false;
-  let signedInEmail="ADMIN@example.com";
-  global.fetch=async(url,options)=>{
-    calls++;
-    assert.equal(new URL(url).origin,"https://studio.supabase.co");
-    if(new URL(url).pathname==="/auth/v1/user"){
-      assert.equal(options.headers.apikey,"public-anon-key");
-      assert.equal(options.headers.Authorization,"Bearer admin-session-token");
-      return {ok:true,json:async()=>({email:signedInEmail})};
+  Object.assign(process.env,{SUPABASE_URL:"https://studio.supabase.co",SUPABASE_ANON_KEY:"sb_publishable_fake",SUPABASE_SERVICE_ROLE_KEY:"sb_secret_fake",PROMOHUB_ADMIN_EMAIL:"admin@example.com"});
+  const rows=new Map();
+  const passwords=new Map();
+  let adminWrites=0;
+  global.fetch=async(input,init={})=>{
+    const url=new URL(String(input)),headers=new Headers(init.headers);
+    assert.equal(url.origin,"https://studio.supabase.co");
+    const method=init.method||"GET",body=init.body?JSON.parse(init.body):null;
+    const reply=(value,status=200)=>new Response(JSON.stringify(value),{status,headers:{"Content-Type":"application/json"}});
+    if(url.pathname==="/auth/v1/user"){
+      assert.equal(headers.get("apikey"),"sb_publishable_fake");
+      const token=headers.get("authorization");
+      if(token==="Bearer admin-token")return reply({id:adminId,email:"admin@example.com",email_confirmed_at:"2024-01-01T00:00:00Z"});
+      if(token==="Bearer customer-token")return reply({id:customerId,email:"customer@example.com",email_confirmed_at:"2024-01-01T00:00:00Z"});
+      return reply({message:"Invalid token"},401);
     }
-    assert.equal(options.headers.apikey,"server-only-key");
-    if(options.method==="POST"){
-      assert.equal(new URL(url).searchParams.get("redirect_to"),"https://studio.example/promohub/index.html?invite=1");
-      assert.equal(JSON.parse(options.body).email,"dancer@example.com");
-      return {ok:true,json:async()=>({id:"auth-user-id"})};
+    assert.equal(headers.get("apikey"),"sb_secret_fake");
+    assert.equal(headers.get("authorization"),null);
+    if(url.pathname==="/rest/v1/studio_admin"){adminWrites++;return reply(null,201)}
+    if(url.pathname==="/auth/v1/admin/users"&&method==="POST"){
+      passwords.set(customerId,body.password);
+      return reply({id:customerId,email:body.email},200);
     }
-    assert.equal(options.method,"PUT");
-    assert.equal(new URL(url).pathname,"/auth/v1/admin/users/auth-user-id");
-    assert.deepEqual(JSON.parse(options.body),{app_metadata:{promo_studio_paid:true}});
-    return failEntitlement?{ok:false,status:500,json:async()=>({message:"update failed"})}:{ok:true};
+    if(url.pathname===`/auth/v1/admin/users/${customerId}`){
+      if(method==="GET")return reply({id:customerId,email:"customer@example.com"});
+      if(method==="PUT"){passwords.set(customerId,body.password);return reply({id:customerId,email:"customer@example.com"})}
+      if(method==="DELETE"){passwords.delete(customerId);rows.delete(customerId);return reply({})}
+    }
+    if(url.pathname==="/rest/v1/studio_customers"){
+      const id=url.searchParams.get("user_id")?.replace(/^eq\./,"");
+      if(method==="POST"){rows.set(body.user_id,{password_version:0,password_in_progress:false,created_at:"2024-01-01",...body});return reply(null,201)}
+      if(method==="GET")return reply(id?(rows.has(id)?[rows.get(id)]:[]):[...rows.values()]);
+      if(method==="PATCH"){
+        const row=rows.get(id),version=url.searchParams.get("password_version")?.replace(/^eq\./,"");
+        const busy=url.searchParams.get("password_in_progress")?.replace(/^eq\./,"");
+        if(!row||(version!==undefined&&String(row.password_version)!==version)||(busy!==undefined&&String(row.password_in_progress)!==busy))return reply([]);
+        Object.assign(row,body);
+        return reply([{user_id:id}]);
+      }
+    }
+    throw Error(`Unexpected request: ${method} ${url}`);
   };
+  const call=async(token,method="GET",body,query="")=>{
+    const res=response();
+    await customers({method,url:"/api/promohub/customers"+query,headers:token?{authorization:"Bearer "+token}:{},body},res);
+    return {status:res.statusCode,data:JSON.parse(res.body)};
+  };
+  const fields={band_name:"Band",company_name:"Företag",contact_details:"Kontakt",active:true,expires_at:null};
   try{
-    const denied=response();
-    await inviteUser({method:"POST",headers:{},body:{email:"dancer@example.com"}},denied);
-    assert.equal(denied.statusCode,401);
-    assert.equal(calls,0);
-
-    const invalid=response();
-    await inviteUser({method:"POST",headers:{authorization:"Bearer admin-session-token"},body:{email:"not-an-email"}},invalid);
-    assert.equal(invalid.statusCode,400);
-    assert.equal(calls,0);
-
-    signedInEmail="other@example.com";
-    const nonAdmin=response();
-    await inviteUser({method:"POST",headers:{authorization:"Bearer admin-session-token"},body:{email:"dancer@example.com"}},nonAdmin);
-    assert.equal(nonAdmin.statusCode,403);
-    assert.equal(calls,1);
-
-    signedInEmail="ADMIN@example.com";
-    const sent=response();
-    await inviteUser({method:"POST",headers:{authorization:"Bearer admin-session-token"},body:{email:" Dancer@Example.com "}},sent);
-    assert.equal(sent.statusCode,200);
-    assert.deepEqual(JSON.parse(sent.body),{sent:true,paidAccess:true});
-    assert.equal(calls,4);
-
-    failEntitlement=true;
-    const incomplete=response();
-    await inviteUser({method:"POST",headers:{authorization:"Bearer admin-session-token"},body:{email:"dancer@example.com"}},incomplete);
-    assert.equal(incomplete.statusCode,502);
-    assert.match(JSON.parse(incomplete.body).error,/betalåtkomsten kunde inte aktiveras/);
-    assert.equal(calls,7);
+    assert.equal((await call(null)).status,401);
+    assert.equal((await call("invalid")).status,401);
+    assert.equal((await call("customer-token")).status,403);
+    assert.equal(adminWrites,0);
+    assert.equal((await call("admin-token","GET",undefined,"?view=status")).data.user.isAdmin,true);
+    assert.equal((await call("customer-token","POST",{action:"create",email:"x@example.com",password:"temporary",...fields})).status,403);
+    assert.equal((await call("admin-token","POST",{action:"create",email:"customer@example.com",password:"temporary",...fields})).status,201);
+    assert.equal((await call("admin-token")).data.customers.length,1);
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).data.user.mustChangePassword,true);
+    rows.get(customerId).password_in_progress=true;
+    assert.equal((await call("customer-token","POST",{action:"changePassword",password:"new-password"})).status,409);
+    assert.equal((await call("admin-token","POST",{action:"resetPassword",user_id:customerId,password:"another-password"})).status,409);
+    rows.get(customerId).password_in_progress=false;
+    assert.equal((await call("customer-token","POST",{action:"changePassword",password:"new-password"})).status,200);
+    assert.equal(passwords.get(customerId),"new-password");
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).data.user.access,true);
+    assert.equal((await call("admin-token","POST",{action:"update",user_id:customerId,...fields,active:false})).status,200);
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).status,403);
+    assert.equal((await call("customer-token","POST",{action:"changePassword",password:"new-password"})).status,403);
+    assert.equal((await call("admin-token","POST",{action:"update",user_id:customerId,...fields,expires_at:"2020-01-01T00:00:00Z"})).status,200);
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).status,403);
+    assert.equal((await call("admin-token","POST",{action:"update",user_id:customerId,...fields,expires_at:"2099-01-01T00:00:00Z"})).status,200);
+    assert.equal((await call("admin-token","POST",{action:"resetPassword",user_id:customerId,password:"another-password"})).status,200);
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).data.user.mustChangePassword,true);
+    assert.equal((await call("admin-token","POST",{action:"delete",user_id:customerId})).status,200);
+    assert.equal((await call("customer-token","GET",undefined,"?view=status")).status,403);
   }finally{
     global.fetch=originalFetch;
     for(const [key,value] of Object.entries(previous))if(value===undefined)delete process.env[key];else process.env[key]=value;
   }
 });
 
-test("PromoHub project rows are restricted to the signed-in owner",async()=>{
-  const sql=await readFile(join(root,"supabase","promohub-projects.sql"),"utf8");
-  assert.match(sql,/enable row level security/i);
-  assert.match(sql,/grant select, insert, update, delete on public\.promohub_projects to authenticated/i);
+test("project policies require the owner and active, unexpired access",async()=>{
+  const sql=await readFile(join(root,"supabase","promohub-customers-migration.sql"),"utf8");
+  assert.match(sql,/as restrictive/i);
   assert.match(sql,/owner_id = \(select auth\.uid\(\)\)/i);
-  assert.match(sql,/revoke all on public\.promohub_projects from anon/i);
+  assert.match(sql,/c\.active[\s\S]*c\.expires_at > now\(\)[\s\S]*not c\.must_change_password/i);
+  assert.match(sql,/revoke all on public\.studio_customers, public\.studio_admin from public, anon, authenticated/i);
 });
