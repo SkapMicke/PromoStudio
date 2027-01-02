@@ -50,9 +50,9 @@ function eventExpiry(event){
   const range=String(event.time||"").split(/\s*[-–—]\s*/);
   const start=parseEventTime(event.start_time)||parseEventTime(range[0]);
   const end=parseEventTime(event.end_time)||(range.length>1?parseEventTime(range[1]):null)||start||parseEventTime(range[0]);
-  if(!end)return {date:nextEventDate(event.date),time:"00:00"};
-
   const explicitEndDate=validEventDate(event.end_date)&&event.end_date>=event.date?event.end_date:null;
+  if(!end)return {date:nextEventDate(explicitEndDate||event.date),time:"00:00"};
+
   const overnight=end.nextDay||Number(event.end_day_offset)>0||Boolean(start&&end.time<=start.time);
   return {date:explicitEndDate|| (overnight?nextEventDate(event.date):event.date),time:end.time};
 }

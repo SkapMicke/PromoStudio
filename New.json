@@ -5,8 +5,8 @@
   "researched_at": "2026-12-31",
   "scope": "Dansband och dansrelaterade artister, publikt annonserade spelningar i Sverige, nordiska gästspel och kryssningar. Inte en komplett nationell kalender.",
   "stats": {
-    "events": 322,
-    "bands": 64,
+    "events": 335,
+    "bands": 63,
     "bands_with_events": 47,
     "bands_with_website": 23,
     "organizers": 17,
@@ -955,6 +955,30 @@
       ],
       "source_url": "https://sundsparlan.se/event/",
       "verified_at": "2026-12-31",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-01-27-folkets-park-falkoping",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-01-27",
+      "venue": "Folkets Park",
+      "city": "Falköping",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "18:00",
+      "end_time": "21:30",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
       "status": "published_by_primary_source",
       "publication_status": "review_required",
       "notes": []
@@ -3051,6 +3075,30 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-02-21-folkets-park-hedemora",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-02-21",
+      "venue": "Folkets Park",
+      "city": "Hedemora",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": null,
+      "end_time": null,
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
       "id": "black-jack-2027-02-22-medborgarhuset",
       "band_id": "black-jack",
       "band": "Black Jack",
@@ -3070,6 +3118,30 @@
       ],
       "source_url": "https://www.blackjackband.se/?option=com_easybook",
       "verified_at": "2026-12-31",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-02-22-tibroparken",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-02-22",
+      "venue": "Tibroparken",
+      "city": "Tibro",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "18:00",
+      "end_time": "21:30",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
       "status": "published_by_primary_source",
       "publication_status": "review_required",
       "notes": []
@@ -5337,6 +5409,55 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-04-10-hotell-arkipelag",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-04-10",
+      "venue": "Hotell Arkipelag",
+      "city": "Mariehamn",
+      "country": "AX",
+      "timezone": "Europe/Helsinki",
+      "start_time": "21:00",
+      "end_time": "01:00",
+      "end_day_offset": 1,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-04-11-12-ms-birka-gotland",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-04-11",
+      "venue": "M/S Birka Gotland",
+      "city": "Stockholm",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": null,
+      "end_time": null,
+      "end_day_offset": 1,
+      "end_date": "2027-04-12",
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
       "id": "rignells-2027-04-13-sundsparlan",
       "band_id": "rignells",
       "band": "Rignells",
@@ -6699,26 +6820,24 @@
       "band_id": "sounders",
       "band": "Sounders",
       "date": "2027-05-22",
-      "venue": "Ljungsbro Folkets Park",
+      "venue": "Folkets Park",
       "city": "Ljungsbro",
       "country": "SE",
       "timezone": "Europe/Stockholm",
-      "start_time": null,
-      "end_time": null,
-      "end_day_offset": null,
+      "start_time": "19:00",
+      "end_time": "00:00",
+      "end_day_offset": 1,
       "event_type": "festival",
       "organizer_id": "ljungsbro",
       "ticket_url": null,
       "source_ids": [
-        "ljungsbro-festival"
+        "sounders"
       ],
-      "source_url": "https://ljungsbrofolketspark.se/dansfesten-2026",
-      "verified_at": "2026-12-31",
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
       "status": "published_by_primary_source",
       "publication_status": "review_required",
-      "notes": [
-        "Kvällstid 19:00–00:00; exakt bandtid ej publicerad."
-      ]
+      "notes": []
     },
     {
       "id": "streaplers-2027-05-22-ljungsbro-folkets-park",
@@ -6746,6 +6865,30 @@
       "notes": [
         "Kvällstid 19:00–00:00; exakt bandtid ej publicerad."
       ]
+    },
+    {
+      "id": "sounders-2027-05-23-folkets-park-hedemora",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-05-23",
+      "venue": "Folkets Park",
+      "city": "Hedemora",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": null,
+      "end_time": null,
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
     },
     {
       "id": "rignells-2027-05-27-granbacken",
@@ -7180,6 +7323,30 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-06-29-liljekonvaljholmen",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-06-29",
+      "venue": "Liljekonvaljholmen",
+      "city": "Uppsala",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": null,
+      "end_time": null,
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
       "id": "larz-kristerz-2027-07-01-hedevi-ip",
       "band_id": "larz-kristerz",
       "band": "Larz-Kristerz",
@@ -7492,6 +7659,30 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-07-14-saik-bredasjon-ip",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-07-14",
+      "venue": "SAIK Bredasjön IP",
+      "city": "Bredasjön",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "18:30",
+      "end_time": "22:00",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
       "id": "sandraz-2027-07-17-tvallen",
       "band_id": "sandraz",
       "band": "Sandraz",
@@ -7642,6 +7833,54 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-08-21-utangens-loge",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-08-21",
+      "venue": "Utängens loge",
+      "city": "Tanumshede",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": null,
+      "end_time": null,
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-08-26-angby-park",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-08-26",
+      "venue": "Ängby park",
+      "city": "Knivsta",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "13:00",
+      "end_time": "17:00",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
       "id": "black-jack-2027-08-27-korsangen",
       "band_id": "black-jack",
       "band": "Black Jack",
@@ -7709,6 +7948,30 @@
       ],
       "source_url": "https://www.ilovedansband.se/",
       "verified_at": "2026-12-31",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-08-27-bergviksparken",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-08-27",
+      "venue": "Bergviksparken",
+      "city": "Bergvik",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "20:00",
+      "end_time": "00:00",
+      "end_day_offset": 1,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
       "status": "published_by_primary_source",
       "publication_status": "review_required",
       "notes": []
@@ -7786,6 +8049,33 @@
       "notes": []
     },
     {
+      "id": "sounders-2027-09-05-polketten-liseberg",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-09-05",
+      "venue": "Polketten, Liseberg",
+      "city": "Göteborg",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "19:00",
+      "end_time": "23:00",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "time": "19:00–22:00/23:00",
+      "notes": [
+        "Angiven speltid: 19:00–22:00/23:00."
+      ]
+    },
+    {
       "id": "rignells-2027-09-11-ljungsbro-folkets-park",
       "band_id": "rignells",
       "band": "Rignells",
@@ -7829,6 +8119,30 @@
       ],
       "source_url": "https://ljungsbrofolketspark.se/danser-2026",
       "verified_at": "2026-12-31",
+      "status": "published_by_primary_source",
+      "publication_status": "review_required",
+      "notes": []
+    },
+    {
+      "id": "sounders-2027-10-06-folkets-park-falkoping",
+      "band_id": "sounders",
+      "band": "Sounders",
+      "date": "2027-10-06",
+      "venue": "Folkets Park",
+      "city": "Falköping",
+      "country": "SE",
+      "timezone": "Europe/Stockholm",
+      "start_time": "18:00",
+      "end_time": "21:30",
+      "end_day_offset": null,
+      "event_type": "dance",
+      "organizer_id": null,
+      "ticket_url": null,
+      "source_ids": [
+        "sounders"
+      ],
+      "source_url": "https://www.sounders.se/spelplan/",
+      "verified_at": "2027-01-02",
       "status": "published_by_primary_source",
       "publication_status": "review_required",
       "notes": []
@@ -8734,10 +9048,8 @@
       "booking_agency_ids": [
         "ls-tonart"
       ],
-      "notes": [
-        "2026-plan vid kontroll."
-      ],
-      "verified_event_count": 3
+      "notes": [],
+      "verified_event_count": 16
     },
     {
       "id": "streaks",
@@ -8798,20 +9110,6 @@
       "booking_agency_ids": [],
       "notes": [],
       "verified_event_count": 1
-    },
-    {
-      "id": "thor-gorans",
-      "name": "Thor Görans",
-      "website": null,
-      "calendar_url": null,
-      "source_ids": [
-        "artistkontoret"
-      ],
-      "booking_agency_ids": [
-        "artistkontoret"
-      ],
-      "notes": [],
-      "verified_event_count": 0
     },
     {
       "id": "titanix",

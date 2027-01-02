@@ -7,7 +7,7 @@ const source=await readFile(new URL("../dist/poster.js",import.meta.url),"utf8")
 const branding=await readFile(new URL("../dist/studio-branding.js",import.meta.url),"utf8");
 
 function renderer(options={}){
-  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[],pixelReads=[],accountCalls=[];
+  const drawn=[],drawPositions=[],loaded=[],requests=[],fills=[],fillFilters=[],texts=[],scales=[],prepared=[],warnings=[],gradients=[],pixelReads=[],accountCalls=[];
   class Image {
     set src(value){
       this.value=value;
@@ -23,7 +23,7 @@ function renderer(options={}){
   const ctx={
     createLinearGradient:gradient,createRadialGradient:gradient,
     measureText:()=>({width:0}),drawImage:(image,x,y,w,h)=>{drawn.push(image.value);drawPositions.push({x,y,w,h})},
-    fillRect:()=>fills.push(ctx.fillStyle),strokeRect:noop,strokeText:noop,fillText:(text,x,y)=>texts.push([text,ctx.fillStyle,x,y]),save:noop,restore:noop,
+    fillRect:()=>{fills.push(ctx.fillStyle);fillFilters.push(ctx.filter||"none")},strokeRect:noop,strokeText:noop,fillText:(text,x,y)=>texts.push([text,ctx.fillStyle,x,y]),save:noop,restore:noop,
     beginPath:noop,moveTo:noop,lineTo:noop,quadraticCurveTo:noop,fill:noop,ellipse:noop,stroke:noop,scale:(x,y)=>scales.push([x,y])
   };
   const createCanvas=()=>{const canvas={getContext:()=>({
@@ -36,8 +36,14 @@ function renderer(options={}){
   const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},StudioConfig:{accountsEnabled:!options.newMode},StudioAuth:{hasPaidAccess:async()=>{accountCalls.push(true);return options.paid!==false}},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(branding,context);
   vm.runInContext(source,context);
-  return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,accountCalls,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
+  return {drawn,drawPositions,loaded,requests,fills,fillFilters,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,accountCalls,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }
+
+test("posters show the full date range for multi-day events",async()=>{
+  const result=renderer();
+  await result.render({},0,"Affisch 4:5",null,1,{band:"Sounders",date:"2027-04-11",end_date:"2027-04-12",venue:"M/S Birka Gotland"});
+  assert.ok(result.texts.some(([text])=>text==="11–12 APRIL 2027"));
+});
 
 test("open mode adds visible text branding without checking account access",async()=>{
   for(const format of ["Affisch 4:5","Facebook"])for(const scale of [1,3]){
@@ -265,6 +271,26 @@ test("custom backgrounds apply to each design with readable text",async()=>{
   await assert.rejects(renderer().render({},0,"Affisch 4:5","invalid"),/Ogiltig bakgrundsfärg/);
 });
 
+test("poster backgrounds are brightened without washing out their colors",async()=>{
+  for(const index of [0,1,2,3]){
+    const {fills,fillFilters,ctx,render}=renderer();
+    await render({},index);
+    assert.equal(fillFilters[0],"brightness(1.22)",`style ${index} should be brightened`);
+    assert.ok(!fills.includes("rgba(255,255,255,0.18)"),"background colors should not be washed out");
+    assert.equal(ctx.filter,"none","background filter should not affect poster text or photos");
+  }
+  for(const options of [
+    {backgroundImage:"background"},
+    {theme:"country"},
+    {color:"#666666"}
+  ]){
+    const {fillFilters,texts,render}=renderer();
+    await render({},0,"Affisch 4:5",options.color||null,1,null,options.backgroundImage||null,options.theme||null);
+    assert.equal(fillFilters[0],"brightness(1.22)");
+    if(options.color)assert.equal(texts.find(([text])=>text==="Parken")[1],"#171717");
+  }
+});
+
 test("background images fill each poster format without distortion or blank edges",async()=>{
   for(const [format,width,height] of [["Affisch 4:5",1080,1350],["Instagram",1080,1080],["Story",1080,1920],["Facebook",1200,630],["Liggande",1920,1080]]){
     for(const index of [0,1,2,3]){
@@ -275,7 +301,7 @@ test("background images fill each poster format without distortion or blank edge
       assert.equal(w/h,2);
       assert.ok(x<=0&&y<=0&&x+w>=width&&y+h>=height);
       assert.ok(Math.abs(x+(w-width)/2)<1e-8&&Math.abs(y+(h-height)/2)<1e-8);
-      assert.equal(fills[1],"rgba(0,0,0,0.68)");
+      assert.equal(fills[1],"rgba(0,0,0,0.62)");
     }
   }
   await assert.rejects(renderer().render({},0,"Facebook",null,1,undefined,"broken"),/bild kunde inte läsas/);

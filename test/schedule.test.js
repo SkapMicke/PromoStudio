@@ -77,6 +77,9 @@ test("events expire at their end time in Sweden, including overnight and date-on
   const nextDay=event("2027-07-01","Heldag",{start_time:"20:00",end_time:"22:00",end_day_offset:1});
   assert.equal(passed(nextDay,"2027-07-01T23:59:00+02:00"),false);
   assert.equal(passed(nextDay,"2027-07-02T22:00:00+02:00"),true);
+  const multiDay=event("2027-04-11","Kryssning",{end_date:"2027-04-12"});
+  assert.equal(passed(multiDay,"2027-04-12T23:59:00+02:00"),false);
+  assert.equal(passed(multiDay,"2027-04-13T00:00:00+02:00"),true);
   assert.equal(passed(event("2027-07-01","Utan tid"),"2027-07-01T23:59:00+02:00"),false);
   assert.equal(passed(event("2027-07-01","Utan tid"),"2027-07-02T00:00:00+02:00"),true);
 });

@@ -45,7 +45,7 @@ test("the bundled program matches the source file",()=>{
     city:event.city||"",
     id:event.id,
     source_id:event.id,
-    time:[event.start_time,event.end_time].filter(Boolean).join("-"),
+    time:event.time||[event.start_time,event.end_time].filter(Boolean).join("-"),
     status:event.status==="cancelled"?"cancelled":"active"
   }));
   assert.equal(JSON.stringify(imported.map(fields)),JSON.stringify(expected.map(fields)),"Kör npm run generate:events för att uppdatera kopian.");
