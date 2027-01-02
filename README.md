@@ -8,6 +8,14 @@ En webbapp med statisk HTML/CSS/JavaScript, Canvas PNG-export och Vercel Functio
 ## Spelprogram
 `New.json` är den aktiva källan för spelningar och bandprofiler. `npm run generate:events` skapar `dist/spelningar-data.js` från dess spelningar och bandlista; kommandot körs vid Vercel-driftsättning. Poster vars `publication_status` är `review_required` behåller den markeringen i den genererade kopian.
 
+Översikten beskriver var spelinformationen sammanställs och länkar till källförteckningen i Kundportalen. Besökare uppmanas kontrollera aktuella uppgifter hos arrangören.
+
+I **Kundportal** kan besökaren lämna förslag eller be om specialdesign via ett formulär. Uppgifterna skickas till en Discord-kanal och innehåller e-postadressen så att Simon kan svara. Formuläret tar inte emot bilagor. Vanliga frågor öppnar besökarens e-postapp; ingen e-post skickas automatiskt från webbplatsen.
+
+För att ta emot formulären: skapa en **privat** Discord-kanal, välj kanalens **Redigera kanal → Integrationer → Webhooks**, skapa en webhook och kopiera dess webbadress. Lägg den som `CUSTOMER_DISCORD_WEBHOOK_URL` i Vercels miljövariabler för Production och deploya om. Webhook-adressen är hemlig och ska aldrig läggas i klientkod, versionshantering eller delas. Om den läcker, ta bort webhooken i Discord och skapa en ny. Testa formuläret efter driftsättning. Utan en giltig webhook visas ett fel och besökaren kan istället använda e-post eller telefon.
+
+Formuläret är offentligt och kan utsättas för skräppost. Ställ in hastighetsbegränsning för `/api/customer-request` i Vercel Firewall innan funktionen används offentligt. För lokal körning behöver `CUSTOMER_DISCORD_WEBHOOK_URL` vara satt i terminalens miljö innan `npm start` körs.
+
 Spelningar döljs automatiskt när sluttiden har passerat i tidszonen Europe/Stockholm. Saknas sluttid används starttiden; saknas klockslag döljs spelningen efter dagens slut. Övernattningsspelningar använder angivet slutdatum eller dagsskifte. Uppgifterna ligger kvar i `New.json`, och en öppen sida uppdateras automatiskt.
 
 För lokal användning och säker PNG-export, kör `npm start` i projektmappen och öppna http://localhost:3000. Låt terminalen vara öppen medan du använder sidan. Vissa webbläsare blockerar bildexport när sidan öppnas direkt från disk. Webbläsarens lokalt sparade bandprofiler är separata för filadressen och localhost. Externa bildadresser måste tillåta CORS; annars kan bilden laddas upp direkt i bandprofilen.
@@ -33,11 +41,6 @@ Samma inloggning gäller i PromoHub. Projekt skyddas med RLS för ägare med akt
 
 Om Supabase eller servern avbryts mitt i ett lösenordsbyte kan kontot av säkerhetsskäl förbli låst för fler lösenordsändringar. Kontrollera först att ingen ändring fortfarande pågår och återställ sedan `password_in_progress` till `false` för just den berörda raden i `studio_customers` via Supabase Table Editor. Återställ därefter kundens tillfälliga lösenord i adminpanelen. Kundens projektåtkomst är blockerad tills ett nytt lösenord valts.
 
-## Installera på telefonen
-När webbplatsen är publicerad på en HTTPS-adress kan den läggas till som en webbapp på hemskärmen. Tryck på **Installera appen** på sidan eller använd webbläsarens meny. På iPhone och iPad öppnas sidan i Safari: tryck på Dela och välj **Lägg till på hemskärmen**; välj även Öppna som webbapp om alternativet visas. På Android används webbläsarens alternativ **Installera app** eller **Lägg till på startskärmen**.
-
-Appen hämtar sidan och bilderna över internet och fungerar inte garanterat offline. Lokalt sparade bandprofiler synkroniseras inte mellan enheter och kan vara separata mellan webbläsaren och en installerad webbapp.
-
 ## Spelningar och reklambilder
 Spelningarna och banden hämtas från `New.json`, inte från sidans lokala lagring. Lokalt sparade bandprofiler och bilder bevaras; nya band från JSON-filen läggs till utan att befintliga profiler skrivs över.
 
@@ -60,7 +63,7 @@ Bilderna av Bhonus, Boogart och Erik Lihm från Wikimedia Commons är historiska
 
 Godkända gruppbilder från `Bandfoton/Simonsdansmedia` kan också användas i en separat design för band med en gruppbild. Kommandot `npm run generate:simon-photos` väljer en bild vars filnamn innehåller `grupp` eller `group` per bandmapp, kopierar den till `dist/simonphotos` och skapar `dist/simonphotos-data.js`. Endast de utvalda kopiorna behöver ingå i publiceringen.
 
-Kontakt-sidan visar källsidor för spelprogrammet, även extra källor angivna med `source_ids`, och varje vald pressbild/logotyp samt filnamn för Simons gruppbilder. Kör `npm run generate:sources` efter ändringar i källmaterialet; det uppdaterar `dist/source-info-data.js` och bygger om Simon-bildernas källista och kopior. Ta med den genererade källfilen och bildfilerna i `dist` vid publicering.
+Kundportalen visar källsidor för spelprogrammet, även extra källor angivna med `source_ids`, och varje vald pressbild/logotyp samt filnamn för Simons gruppbilder. Kör `npm run generate:sources` efter ändringar i källmaterialet; det uppdaterar `dist/source-info-data.js` och bygger om Simon-bildernas källista och kopior. Ta med den genererade källfilen och bildfilerna i `dist` vid publicering.
 
 Vid publicering måste den genererade förteckningen och alla dess bildfiler följa med projektet: de blir offentligt tillgängliga. Vercels byggkommando genererar bara spelprogrammet, inte pressmaterialet; kör därför `npm run generate:press` före varje publicering med ändrat pressmaterial och inkludera de genererade filerna. Kontrollera även plattformens uppladdnings- och lagringsgränser.
 
