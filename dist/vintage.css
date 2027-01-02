@@ -363,6 +363,51 @@ a:hover{color:#b05b28}
 }
 .posterEditor p{color:#765739}
 .posterEditor input[type=color]{background:#fff7e6}
+.venuePanel{
+  background:linear-gradient(145deg,#563c28,#402a1c);
+  border-color:#89613a;
+  box-shadow:0 4px 12px #170d0880,inset 0 0 0 3px #f6ddb80a;
+}
+.venuePanel>label{color:#f1d8ab}
+.venuePanel .venueSearch{
+  margin:9px 0 16px;
+  border-color:#a07142;
+  border-radius:6px;
+  background:#39271b;
+  color:#f0dfbd;
+}
+.venueTabs{gap:9px;padding:3px}
+.venueTab{
+  border:1px solid #89613a;
+  border-radius:6px;
+  background:linear-gradient(145deg,#49311f,#352217);
+  color:#f0dfbd;
+  box-shadow:inset 0 1px #f6ddb80a;
+  transition:transform .16s ease,border-color .16s ease,background .16s ease;
+}
+.venueTab:hover{
+  transform:translateY(-1px);
+  border-color:#c38b4c;
+  background:linear-gradient(145deg,#604127,#432a1a);
+}
+.venueTab small{
+  min-width:23px;
+  padding:3px 6px;
+  border-radius:12px;
+  background:#70452a;
+  color:#f6d89f;
+  text-align:center;
+}
+.venueTab[aria-pressed="true"]{
+  border-color:#e5b968;
+  background:linear-gradient(145deg,#bd7832,#8c4e25);
+  color:#fff0d0;
+  box-shadow:0 2px 8px #170d0866,inset 0 1px #fff3d02b;
+}
+.venueTab[aria-pressed="true"] small{
+  background:#75401f;
+  color:#ffe5b4;
+}
 @media(max-width:700px){
   .pageHead{border-bottom:1px solid #9d704455}
   .eventhead{background:#f4e5c7}
