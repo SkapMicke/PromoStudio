@@ -29,6 +29,17 @@ const canvas=$('#artboard'),ctx=canvas.getContext('2d'),imageCache=new Map();
 const getImage=(src)=>{if(!src)return null;if(!imageCache.has(src)){const img=new Image();img.onload=()=>render();img.src=src;imageCache.set(src,img)}const im=imageCache.get(src);return im.complete&&im.naturalWidth?im:null};
 function safeLoad(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}}
 function storage(key,val){try{localStorage.setItem(key,JSON.stringify(val));return true}catch{return false}}
+function projectListKey(){return accountUser?.id?'sdm-projects-'+accountUser.id:'sdm-projects'}
+function currentProjectKey(){return accountUser?.id?'sdm-current-'+accountUser.id:'sdm-current'}
+function setAccountUser(user){
+ const previous=accountUser?.id;
+ if(previous!==user?.id){
+  if(!saveNow())notify('Det aktuella projektet kunde inte sparas lokalt.');
+  accountUser=user;projectList=safeLoad(projectListKey(),[]);
+  try{project=normalizeProject(safeLoad(currentProjectKey(),newProject()))}catch{project=newProject()}
+  selected=null;undoStack=[];redoStack=[];sync();
+ }else accountUser=user;
+}
 function notify(msg){$('#toast').textContent=msg;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),2800)}
 let confirmResolve=null;
 function appConfirm(message){
@@ -49,8 +60,8 @@ function newProject(t=templates[0]){return {id:uid(),name:'Danskväll – ny aff
 function normalizeProject(p){if(!p||!Array.isArray(p.layers)||!Number.isFinite(+p.w)||!Number.isFinite(+p.h)||p.w<100||p.h<100||p.w>6000||p.h>6000)throw Error('Ogiltigt projekt');p.w=+p.w;p.h=+p.h;p.id=p.id||uid();p.name=p.name||'Design';p.bg=p.bg||{a:'#111',b:'#333',style:'solid'};p.layers=p.layers.filter(o=>['text','shape','image'].includes(o.type)).map(o=>({...o,id:o.id||uid(),visible:o.visible!==false,locked:!!o.locked,opacity:o.opacity??1,rotation:o.rotation??0}));return p}
 try{project=normalizeProject(safeLoad('sdm-current',newProject()))}catch{project=newProject()}
 assets=safeLoad('sdm-assets',[]);brand={...brand,...safeLoad('sdm-brand',{})};projectList=safeLoad('sdm-projects',[]);
-function autosave(){clearTimeout(saveTimer);$('#saveStatus').textContent='Sparar…';saveTimer=setTimeout(()=>{project.updated=Date.now();const ok=storage('sdm-current',project);$('#saveStatus').textContent=ok?'✓ Sparad på enheten':'Lagringen är full – exportera projektet';},280)}
-function saveNow(){clearTimeout(saveTimer);project.updated=Date.now();return storage('sdm-current',project)}
+function autosave(){clearTimeout(saveTimer);$('#saveStatus').textContent='Sparar…';saveTimer=setTimeout(()=>{project.updated=Date.now();const ok=storage(currentProjectKey(),project);$('#saveStatus').textContent=ok?'✓ Sparad på enheten':'Lagringen är full – exportera projektet';},280)}
+function saveNow(){clearTimeout(saveTimer);project.updated=Date.now();return storage(currentProjectKey(),project)}
 function commit(){undoStack.push(clone(project));if(undoStack.length>35)undoStack.shift();redoStack=[];updateUndo()}
 function change(fn,{refresh=true}={}){commit();fn();render();if(refresh)refreshInspector();autosave()}
 function updateUndo(){$('#undo').disabled=!undoStack.length;$('#redo').disabled=!redoStack.length}
@@ -133,26 +144,24 @@ const cleanName=s=>String(s||'sdm-design').replace(/[^\p{L}\p{N}_ -]/gu,'').trim
 function downloadImage(p,kind,scale,name){if(p.w*scale>8000||p.h*scale>8000){notify('Välj en lägre upplösning för detta format.');return}try{exportCanvas(p,scale).toBlob(b=>{if(!b)return notify('Exporten misslyckades');download(b,cleanName(name)+'.'+(kind==='image/jpeg'?'jpg':'png'));notify('Bild exporterad')},kind,.94)}catch{notify('Kunde inte exportera bilden')}}
 function openExport(){modal('Exportera design','<p class="sub">Hämta en färdig bild utan redigeringsmarkeringar eller spara ett redigerbart projekt.</p><div class="two"><div class="field"><label>Filformat</label><select id="expType"><option value="image/png">PNG – hög kvalitet</option><option value="image/jpeg">JPG – mindre fil</option></select></div><div class="field"><label>Upplösning</label><select id="expScale"><option value="1">Originalstorlek</option><option value="2">2× upplösning</option><option value=".5">50% storlek</option></select></div></div><div class="field"><label>Filnamn</label><input id="expName" value="'+esc(project.name)+'"></div><button class="btn primary full" id="downloadImage">↓ Ladda ner bild</button><p class="section-label">Skapa en variant av samma design</p><div class="format-grid">'+formats.filter(f=>f.w<=2480).map(f=>'<button class="format-item" data-export-format="'+formats.indexOf(f)+'"><span class="format-icon">'+f.icon+'</span><div><strong>'+f.name+'</strong><small>'+f.w+' × '+f.h+' px</small></div></button>').join('')+'</div><div class="section-label">Reklampaket</div><p class="sub">Samla fem storlekar för sociala medier tillsammans med en redigerbar projektfil.</p><button class="btn full" id="downloadCampaign">Ladda ner reklampaket (ZIP)</button><div class="section-label">Redigerbart</div><button class="btn full" id="downloadProject">↓ Exportera projekt (JSON)</button>');$('#downloadImage').onclick=()=>downloadImage(project,$('#expType').value,+$('#expScale').value,$('#expName').value);$$('[data-export-format]').forEach(b=>b.onclick=()=>{const f=formats[+b.dataset.exportFormat],p=adapt(clone(project),f.w,f.h);downloadImage(p,$('#expType').value,1,project.name+'-'+f.w+'x'+f.h)});$('#downloadCampaign').onclick=downloadCampaign;$('#downloadProject').onclick=()=>{download(new Blob([JSON.stringify(project,null,2)],{type:'application/json'}),cleanName(project.name)+'.sdm.json');notify('Projekt exporterat')}}
 async function syncCloudProjects(){
- const rows=await PromoHubAuth.listProjects(),byId=new Map(projectList.map(item=>[item.id,item]));
+ const accountId=accountUser?.id,rows=await PromoHubAuth.listProjects();
+ if(!accountId||accountUser?.id!==accountId)throw Error('Kontot ändrades under synkroniseringen. Försök igen.');
+ const byId=new Map(projectList.map(item=>[item.id,item]));
  for(const row of rows){
   const cloud=normalizeProject(row.project),remoteUpdated=Date.parse(row.updated_at)||0,local=byId.get(cloud.id);
-  if(local&&Number(local.updated||0)>remoteUpdated){
-   await PromoHubAuth.save(local);
-  }else{
+  if(!(local&&Number(local.updated||0)>remoteUpdated)){
    cloud.updated=Math.max(Number(cloud.updated)||0,remoteUpdated);
    byId.set(cloud.id,cloud);
   }
  }
- const remoteIds=new Set(rows.map(row=>row.id));
- for(const local of byId.values())if(!remoteIds.has(local.id))await PromoHubAuth.save(local);
  projectList=[...byId.values()].sort((a,b)=>(Number(b.updated)||0)-(Number(a.updated)||0));
- if(!storage('sdm-projects',projectList))throw Error('Molnprojekten hämtades men det lokala projektindexet kunde inte sparas.');
+ if(!storage(projectListKey(),projectList))throw Error('Molnprojekten hämtades men det lokala projektindexet kunde inte sparas.');
  return rows.length;
 }
 function saveProjectToList(){
  const p=clone(project);p.updated=Date.now();projectList=projectList.filter(x=>x.id!==p.id);projectList.unshift(p);
- const ok=storage('sdm-projects',projectList);saveNow();
- if(ok&&accountUser)PromoHubAuth.save(p).then(()=>notify('Projekt sparat på den här enheten och i ditt konto')).catch(error=>notify('Projektet sparades lokalt, men molnsparningen misslyckades: '+error.message));
+ const ok=storage(projectListKey(),projectList);saveNow();
+ if(ok&&accountUser)PromoHubAuth.saveProject(p).then(()=>notify('Projekt sparat på den här enheten och i ditt konto')).catch(error=>notify('Projektet sparades lokalt, men molnsparningen misslyckades: '+error.message));
  else notify(ok?'Projekt sparat i Mina projekt':'Lagringen är full – exportera projektet');
  return ok;
 }
@@ -163,28 +172,27 @@ function openProjects(){
  $('#newDesign').onclick=()=>{saveProjectToList();project=newProject();selected=null;undoStack=[];redoStack=[];sync();autosave();closeModal()};
  $('#importProject').onclick=()=>{$('#projectFile').value='';$('#projectFile').click()};
  $$('[data-load]').forEach(b=>b.onclick=()=>{saveProjectToList();project=normalizeProject(clone(projectList.find(p=>p.id===b.dataset.load)));selected=null;undoStack=[];redoStack=[];sync();autosave();closeModal()});
- $$('[data-delete]').forEach(b=>b.onclick=async()=>{if(await appConfirm('Ta bort det sparade projektet?')){const id=b.dataset.delete;projectList=projectList.filter(p=>p.id!==id);storage('sdm-projects',projectList);if(accountUser)try{await PromoHubAuth.deleteProject(id)}catch(error){notify('Projektet togs bort lokalt men kunde inte tas bort från molnet: '+error.message)}openProjects()}});
+ $$('[data-delete]').forEach(b=>b.onclick=async()=>{if(await appConfirm('Ta bort det sparade projektet?')){const id=b.dataset.delete;projectList=projectList.filter(p=>p.id!==id);storage(projectListKey(),projectList);if(accountUser)try{await PromoHubAuth.deleteProject(id)}catch(error){notify('Projektet togs bort lokalt men kunde inte tas bort från molnet: '+error.message)}openProjects()}});
 }
 async function openAccount(){
- const inviteFlow=new URLSearchParams(location.hash.slice(1)).get('type')==='invite'||new URLSearchParams(location.search).has('invite');
  let user=null,configError='',syncNotice='';
  try{user=await PromoHubAuth.currentUser()}catch(error){configError=error.message}
- accountUser=user;
+ setAccountUser(user);
  $('#accountBtn').textContent=user?'Konto · '+user.email:'Logga in';
- if(user&&inviteFlow){
+ if(user&&user.mustChangePassword){
   modal('Välkommen till PromoStudio','<p class="sub">Välj ett lösenord för ditt personliga konto. Dina projekt sparas privat och synkas mellan dina enheter.</p><div class="field"><label for="invitePassword">Lösenord</label><input id="invitePassword" type="password" autocomplete="new-password" minlength="8" required></div><button id="setInvitePassword" class="btn primary full">Spara lösenord</button>');
-  $('#setInvitePassword').onclick=async()=>{const password=$('#invitePassword').value;if(password.length<8)return notify('Lösenordet måste innehålla minst 8 tecken.');try{await PromoHubAuth.updatePassword(password);history.replaceState(null,'',location.pathname);notify('Lösenord sparat. Välkommen!');closeModal();await syncCloudProjects();}catch(error){notify('Lösenordet kunde inte sparas: '+error.message)}};
+  $('#setInvitePassword').onclick=async()=>{const password=$('#invitePassword').value;if(password.length<8)return notify('Lösenordet måste innehålla minst 8 tecken.');try{await PromoHubAuth.updatePassword(password);accountUser=await PromoHubAuth.currentUser();notify('Lösenord sparat. Välkommen!');closeModal();await syncCloudProjects();}catch(error){notify('Lösenordet kunde inte sparas: '+error.message)}};
   return;
  }
  if(user){
   try{const count=await syncCloudProjects();syncNotice='Synkroniserat · '+count+' projekt hämtade.'}catch(error){syncNotice='Synkronisering misslyckades: '+error.message}
   modal('Ditt PromoStudio-konto','<p class="sub">Inloggad som <strong>'+esc(user.email)+'</strong>. Dina sparade projekt synkas mellan enheter. Bilder och reklamaffischer är gratis att använda.</p><p id="accountSyncNotice" class="sub">'+esc(syncNotice)+'</p><button id="syncAccountProjects" class="btn primary full">Synkronisera mina projekt</button><button id="signOutAccount" class="btn full" style="margin-top:9px">Logga ut</button>');
   $('#syncAccountProjects').onclick=async()=>{try{const count=await syncCloudProjects();notify('Synkronisering klar · '+count+' projekt hämtade');closeModal()}catch(error){notify('Synkroniseringen misslyckades: '+error.message)}};
-  $('#signOutAccount').onclick=async()=>{try{await PromoHubAuth.signOut();accountUser=null;$('#accountBtn').textContent='Logga in';notify('Du är utloggad');closeModal()}catch(error){notify('Utloggningen misslyckades: '+error.message)}};
+  $('#signOutAccount').onclick=async()=>{try{await PromoHubAuth.signOut();setAccountUser(null);$('#accountBtn').textContent='Logga in';notify('Du är utloggad');closeModal()}catch(error){notify('Utloggningen misslyckades: '+error.message)}};
   return;
  }
  modal('Logga in','<p class="sub">'+esc(configError||'Logga in för att spara och öppna dina projekt mellan enheter. Bilder och vattenmärkta reklamaffischer är gratis utan konto.')+'</p><div class="field"><label for="accountEmail">E-post</label><input id="accountEmail" type="email" autocomplete="username" required></div><div class="field"><label for="accountPassword">Lösenord</label><input id="accountPassword" type="password" autocomplete="current-password" required></div><button id="signInAccount" class="btn primary full">Logga in</button>');
- $('#signInAccount').onclick=async()=>{try{const user=await PromoHubAuth.signIn($('#accountEmail').value,$('#accountPassword').value);accountUser=user;$('#accountBtn').textContent='Konto · '+user.email;await syncCloudProjects();notify('Inloggad · dina projekt synkas');closeModal()}catch(error){notify('Inloggningen misslyckades: '+error.message)}};
+ $('#signInAccount').onclick=async()=>{try{const user=await PromoHubAuth.signIn($('#accountEmail').value,$('#accountPassword').value);setAccountUser(user);$('#accountBtn').textContent='Konto · '+user.email;if(user.mustChangePassword){await openAccount();return}await syncCloudProjects();notify('Inloggad · dina projekt synkas');closeModal()}catch(error){notify('Inloggningen misslyckades: '+error.message)}};
 }
 function openPreview(){modal('Förhandsvisning','<div id="previewContainer"></div><div class="modal-actions"><button class="btn primary" id="previewExport">Exportera</button></div>',true);const c=exportCanvas();c.className='preview-canvas';$('#previewContainer').append(c);$('#previewExport').onclick=openExport}
 function openGenerator(){modal('Skapa spelannons','<p class="sub">Fyll i uppgifterna, välj mall och låt PromoStudio skapa en redigerbar design med dina detaljer.</p><div class="field"><label>Bandnamn</label><input id="genBand" value="'+esc(brand.name||'')+'" placeholder="Ditt dansband"></div><div class="two"><div class="field"><label>Datum</label><input id="genDate" type="date"></div><div class="field"><label>Speltid</label><input id="genTime" placeholder="20.00–01.00"></div></div><div class="field"><label>Spelplats</label><input id="genVenue" value="'+esc(brand.venue||'')+'" placeholder="Folkets Park"></div><div class="field"><label>Extra information</label><input id="genInfo" placeholder="Biljetter vid entrén"></div><div class="field"><label>Designmall</label><select id="genTemplate">'+templates.filter(t=>t.cat==='Spelning').map(t=>'<option value="'+t.id+'">'+t.name+'</option>').join('')+'</select></div><button class="btn primary full" id="genGo">✦ Generera affisch</button>');$('#genGo').onclick=()=>{const band=$('#genBand').value.trim(),date=$('#genDate').value,venue=$('#genVenue').value.trim(),time=$('#genTime').value.trim(),info=$('#genInfo').value.trim();if(!band||!date||!venue){notify('Fyll i bandnamn, datum och spelplats.');return}let t=templates.find(t=>t.id===$('#genTemplate').value),p=newProject(t),d=new Date(date+'T12:00:00'),dateText=new Intl.DateTimeFormat('sv-SE',{weekday:'long',day:'numeric',month:'long'}).format(d).toUpperCase();let main=p.layers.find(o=>o.type==='text'&&/MIDNATTS/.test(o.text));if(main){main.text=band.toUpperCase();main.name='Bandnamn';let maxSize=main.w/(Math.max(4,band.length)*.60);main.size=Math.min(main.size,Math.max(42,maxSize));main.h=Math.max(main.h,main.size*1.6)}p.layers.forEach(o=>{if(o.type!=='text'||o===main)return;o.text=o.text.replace(/LÖRDAG\s*•?\s*16 JANUARI|16 JANUARI\s*•\s*20\.00|LÖRDAG\s*•\s*20\.00/g,dateText).replace(/FOLKETS PARK|Folkets Park|DANSBANAN|LOGEN/g,venue).replace(/20\.00–01\.00|20\.00/g,time||'20.00');if(/BILJETTER VID ENTRÉN|VÄLKOMMEN TILL DANSGOLVET|VÄLKOMNA!|VÄLKOMNA TILL/.test(o.text)&&info)o.text=info.toUpperCase()});if(info&&!p.layers.some(o=>o.type==='text'&&o.text===info.toUpperCase()))p.layers.push(T(info,90,980,900,60,24,'#fff',{bold:true}));adapt(p,project.w,project.h);change(()=>{project.bg=p.bg;project.layers=p.layers;project.name=band+' – '+venue;selected=null});sync();closeModal();notify('Spelannons skapad')}}
@@ -200,6 +208,12 @@ window.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!$('#modalLayer').
 window.addEventListener('beforeunload',saveNow);
 new ResizeObserver(()=>{if(fit)zoomSet(zoom,true)}).observe($('#stageArea'));
 renderLeft();sync();zoomSet(.5,true);$('#gridBtn').classList.add('active');
+if(PromoHubAuth.hasStoredSession())PromoHubAuth.currentUser().then(async user=>{
+ if(!user)return;
+ setAccountUser(user);$('#accountBtn').textContent='Konto · '+user.email;
+ if(user.mustChangePassword){await openAccount();return}
+ await syncCloudProjects();
+}).catch(error=>{console.error(error);notify('Kontot eller projektsynken kunde inte läsas: '+error.message)});
 const crcTable=Uint32Array.from({length:256},(_,i)=>{let c=i;for(let j=0;j<8;j++)c=c&1?0xedb88320^(c>>>1):c>>>1;return c>>>0});
 function crc32(data){let crc=0xffffffff;for(let i=0;i<data.length;i++)crc=crcTable[(crc^data[i])&255]^(crc>>>8);return (crc^0xffffffff)>>>0}
 function zipStore(files){let locals=[],central=[],offset=0,centralSize=0;const enc=new TextEncoder();for(const f of files){let name=enc.encode(f.name),d=f.data,crc=crc32(d),local=new Uint8Array(30+name.length),l=new DataView(local.buffer);l.setUint32(0,0x04034b50,true);l.setUint16(4,20,true);l.setUint16(6,0x800,true);l.setUint32(14,crc,true);l.setUint32(18,d.length,true);l.setUint32(22,d.length,true);l.setUint16(26,name.length,true);local.set(name,30);let cd=new Uint8Array(46+name.length),c=new DataView(cd.buffer);c.setUint32(0,0x02014b50,true);c.setUint16(4,20,true);c.setUint16(6,20,true);c.setUint16(8,0x800,true);c.setUint32(16,crc,true);c.setUint32(20,d.length,true);c.setUint32(24,d.length,true);c.setUint16(28,name.length,true);c.setUint32(42,offset,true);cd.set(name,46);locals.push(local,d);central.push(cd);offset+=local.length+d.length;centralSize+=cd.length}let end=new Uint8Array(22),e=new DataView(end.buffer);e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);e.setUint32(12,centralSize,true);e.setUint32(16,offset,true);return new Blob([...locals,...central,end],{type:'application/zip'})}

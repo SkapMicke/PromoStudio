@@ -1,5 +1,5 @@
 .accountTrigger{margin-left:auto;display:inline-flex;align-items:center;gap:8px;max-width:min(42vw,260px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#studioAccountDialog{width:min(460px,calc(100% - 28px))}
+#studioAccountDialog{width:min(680px,calc(100% - 28px))}
 #studioAccountDialog .accountIntro{margin-bottom:18px}
 #studioAccountDialog .accountFields{display:grid;gap:13px}
 #studioAccountDialog .accountActions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}
@@ -8,3 +8,9 @@
 #studioAccountDialog .accountStatus{min-height:1.4em;margin-top:12px;color:#ebcc96}
 #studioAccountDialog .accountStatus[role=alert]{color:#f4a69e}
 #studioAccountDialog .accountIdentity{color:var(--text);overflow-wrap:anywhere}
+#studioAccountDialog .studioCustomerHeading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+#studioAccountDialog .studioCustomerList{display:grid;gap:6px;max-height:300px;overflow:auto;margin-top:12px}
+#studioAccountDialog .studioCustomerRow{display:grid;text-align:left;gap:4px;padding:11px;background:transparent;border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere}
+#studioAccountDialog .studioCustomerRow:hover{background:#33343a}
+#studioAccountDialog .studioCustomerRow span{color:var(--muted);font-size:12px}
+#studioAccountDialog textarea{min-height:75px;resize:vertical}

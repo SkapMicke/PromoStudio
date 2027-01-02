@@ -5,6 +5,14 @@ function send(res,status,payload){
   res.end(JSON.stringify(payload));
 }
 
+function isSecretKey(key){
+  if(key.startsWith("sb_secret_"))return true;
+  try{
+    const payload=JSON.parse(Buffer.from(key.split(".")[1],"base64url").toString("utf8"));
+    return payload.role==="service_role";
+  }catch{return false}
+}
+
 export default async function handler(req,res){
   if(req.method!=="GET")return send(res,405,{error:"Use GET to load authentication settings."});
   const url=process.env.SUPABASE_URL||"";
@@ -12,6 +20,6 @@ export default async function handler(req,res){
   const adminEmail=(process.env.PROMOHUB_ADMIN_EMAIL||"").trim().toLowerCase();
   let validUrl=false;
   try{validUrl=new URL(url).protocol==="https:"}catch{}
-  if(!validUrl||!anonKey)return send(res,200,{configured:false,error:"Inloggning är inte konfigurerad ännu. Kontakta administratören."});
+  if(!validUrl||!anonKey||isSecretKey(anonKey))return send(res,200,{configured:false,error:"Inloggningen är inte korrekt konfigurerad. Kontrollera SUPABASE_URL och den publika SUPABASE_ANON_KEY i Vercel."});
   send(res,200,{configured:true,url,anonKey,adminEmail});
 }

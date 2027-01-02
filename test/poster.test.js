@@ -32,7 +32,7 @@ function renderer(options={}){
     putImageData:imageData=>{canvas.pixels=imageData.data}
   })};prepared.push(canvas);return canvas};
   const canvas={getContext:()=>ctx};
-  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},PromoHubAuth:{hasPaidAccess:async()=>options.paid!==false},document:{baseURI:"https://example.com/",createElement:createCanvas}});
+  const context=vm.createContext({Image,URL,console:{warn:(...args)=>warnings.push(args)},StudioAuth:{hasPaidAccess:async()=>options.paid!==false},document:{baseURI:"https://example.com/",createElement:createCanvas}});
   vm.runInContext(source,context);
   return {drawn,drawPositions,loaded,requests,fills,texts,scales,canvas,ctx,prepared,warnings,gradients,pixelReads,render:(band,index,format,background,scale,event,backgroundImage,theme)=>context.renderPoster(canvas,event||{band:"Band",date:"2027-01-01",venue:"Parken"},band,index,format,background,scale,backgroundImage,theme)};
 }

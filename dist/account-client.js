@@ -1,0 +1,1 @@
+globalThis.StudioAuth=globalThis.PromoHubAuth;

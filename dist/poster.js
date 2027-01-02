@@ -5,8 +5,7 @@ const imageCache=new Map();
 const logoCache=new WeakMap();
 function imageLoad(src){if(!src)return Promise.resolve(null);if(imageCache.has(src)){const image=imageCache.get(src);imageCache.delete(src);imageCache.set(src,image);return image}const image=new Promise((resolve,reject)=>{const i=new Image();if(/^https?:$/i.test(new URL(src,document.baseURI).protocol))i.crossOrigin="anonymous";i.onload=()=>resolve(i);i.onerror=()=>{imageCache.delete(src);reject(Error("En bild kunde inte läsas. Externa bilder måste tillåta CORS; prova annars att ladda upp bilden."))};i.src=src});imageCache.set(src,image);if(imageCache.size>12)imageCache.delete(imageCache.keys().next().value);return image}
 let paidAccessPromise;
-if(globalThis.addEventListener)globalThis.addEventListener("storage",event=>{if(event.key&&/^sb-.+-auth-token$/.test(event.key))paidAccessPromise=null});
-async function hasPaidAccess(){if(!globalThis.PromoHubAuth)return false;if(!paidAccessPromise)paidAccessPromise=globalThis.PromoHubAuth.hasPaidAccess().catch(error=>{paidAccessPromise=null;throw error});return paidAccessPromise}
+async function hasPaidAccess(){if(!globalThis.StudioAuth)return false;if(!paidAccessPromise)paidAccessPromise=globalThis.StudioAuth.hasPaidAccess().finally(()=>{paidAccessPromise=null});return paidAccessPromise}
 async function drawPosterWatermark(ctx,W,H){if(await hasPaidAccess())return;const image=await imageLoad("/promohub/assets/simons-dansmedia-logo.png");if(!image)throw Error("Vattenstämpelns logotyp kunde inte läsas.");const scale=Math.min(W*.42/image.width,H*.32/image.height),width=image.width*scale,height=image.height*scale;ctx.save();ctx.globalAlpha=.48;ctx.drawImage(image,(W-width)/2,(H-height)/2,width,height);ctx.restore()}
 function transparentLogo(image){
 if(!image)return image;

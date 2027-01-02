@@ -68,14 +68,14 @@ test("PromoHub account controls and bundled client are included",async()=>{
   await access(join(root,"dist","account.css"));
 });
 
-test("main poster exports load Supabase-verified paid access",async()=>{
-  const [html,auth]=await Promise.all([
+test("main poster exports use studio account access",async()=>{
+  const [html,auth,poster]=await Promise.all([
     readFile(join(root,"dist","index.html"),"utf8"),
-    readFile(join(root,"promohub","auth-client.mjs"),"utf8")
+    readFile(join(root,"dist","account-client.js"),"utf8"),
+    readFile(join(root,"dist","poster.js"),"utf8")
   ]);
-  assert.match(html,/<script src="promohub\/auth-client\.js"><\/script>/);
-  assert.match(auth,/getUser\(session\.access_token\)/);
-  assert.match(auth,/app_metadata\?\.promo_studio_paid===true/);
-  await access(join(root,"dist","promohub","auth-client.js"));
+  assert.match(html,/<script src="account-client\.js"><\/script>/);
+  assert.match(auth,/StudioAuth=globalThis\.PromoHubAuth/);
+  assert.match(poster,/StudioAuth\.hasPaidAccess\(\)/);
   await access(join(root,"dist","promohub","assets","simons-dansmedia-logo.png"));
 });
